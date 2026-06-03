@@ -1,0 +1,2399 @@
+{
+  "metadata": {
+    "export_date": "2026-03-28T07:35:32.044Z",
+    "app_name": "The Manager's AI Toolkit",
+    "version": "1.0.0",
+    "total_prompts": 60,
+    "total_categories": 6
+  },
+  "categories": [
+    {
+      "id": "cat-1",
+      "slug": "performance-management",
+      "name": "Performance Management",
+      "description": "Prompts for reviews, feedback, difficult conversations, and development",
+      "display_order": 1,
+      "icon": "clipboard-check",
+      "prompt_count": 10
+    },
+    {
+      "id": "cat-2",
+      "slug": "strategic-planning",
+      "name": "Strategic Planning",
+      "description": "Prompts for analysis, planning, OKRs, and resource allocation",
+      "display_order": 2,
+      "icon": "target",
+      "prompt_count": 10
+    },
+    {
+      "id": "cat-3",
+      "slug": "team-communication",
+      "name": "Team Communication",
+      "description": "Prompts for meetings, updates, announcements, and change messages",
+      "display_order": 3,
+      "icon": "message-square",
+      "prompt_count": 10
+    },
+    {
+      "id": "cat-4",
+      "slug": "decision-support",
+      "name": "Decision Support",
+      "description": "Prompts for analysis, documentation, and stakeholder assessment",
+      "display_order": 4,
+      "icon": "git-branch",
+      "prompt_count": 10
+    },
+    {
+      "id": "cat-5",
+      "slug": "project-management",
+      "name": "Project Management",
+      "description": "Prompts for planning, retrospectives, and risk assessment",
+      "display_order": 5,
+      "icon": "kanban",
+      "prompt_count": 10
+    },
+    {
+      "id": "cat-6",
+      "slug": "stakeholder-management",
+      "name": "Stakeholder Management",
+      "description": "Prompts for alignment, executive summaries, and priority navigation",
+      "display_order": 6,
+      "icon": "users",
+      "prompt_count": 10
+    }
+  ],
+  "prompts": [
+    {
+      "id": "pm-1",
+      "title": "Constructive Feedback Delivery",
+      "slug": "constructive-feedback-delivery",
+      "category": "performance-management",
+      "description": "A prompt to structure constructive feedback using the Situation-Behavior-Impact (SBI) model.",
+      "prompt_text": "You are an experienced manager coaching a new team lead. Your goal is to help them deliver constructive feedback effectively. I need to give feedback to a team member named [Team Member Name] regarding [Specific Behavior or Issue].\n\nGenerate a script for me to use that follows the Situation-Behavior-Impact (SBI) model.\n\n1.  **Situation:** Briefly describe the specific context where the behavior occurred.\n2.  **Behavior:** Describe the exact, observable behavior. Avoid generalizations or judgments.\n3.  **Impact:** Explain the concrete impact of the behavior on the team, project, or company.\n\nMy desired outcome is for [Team Member Name] to understand the impact of their actions and agree on a clear path for improvement. The tone should be supportive, direct, and focused on growth.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Situation:** [e.g., During the weekly project sync on Tuesday]\n*   **Behavior:** [e.g., They interrupted the client multiple times and dismissed their concerns.]\n*   **Impact:** [e.g., It damaged our relationship with the client and made us look unprofessional. The client is now hesitant to share their thoughts.]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When you need to address a specific, observable behavior with a team member in a structured and non-confrontational way.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Specific Behavior or Issue]",
+        "[Situation]",
+        "[Behavior]",
+        "[Impact]"
+      ],
+      "tips": [
+        "Deliver the feedback in a private, 1-on-1 setting.",
+        "Focus on the behavior, not the person.",
+        "Listen to their perspective after you deliver the feedback."
+      ],
+      "common_mistakes": [
+        "Using judgmental language.",
+        "Not being specific about the behavior.",
+        "Failing to explain the real-world impact."
+      ],
+      "example_before": "\"Hey, you need to be less rude to clients.\"",
+      "example_with_prompt": "Using the prompt with the SBI inputs to generate a full script.",
+      "example_result": "\"Hi [Name]. In our client meeting on Tuesday (Situation), I noticed you interrupted the client a few times while they were speaking (Behavior). The impact was that it seemed to shut down the conversation, and I'm concerned we missed some important feedback (Impact). Can we talk about that?\"",
+      "related_prompt_ids": [
+        "pm-2"
+      ],
+      "view_count": 150,
+      "copy_count": 45
+    },
+    {
+      "id": "pm-2",
+      "title": "Setting SMART Goals for a Team Member",
+      "slug": "setting-smart-goals",
+      "category": "performance-management",
+      "description": "A prompt to collaboratively define SMART goals for a team member during a performance cycle.",
+      "prompt_text": "You are a management coach specializing in performance development. I am a manager preparing for a goal-setting session with my direct report, [Team Member Name], whose role is [Role Title].\n\nI want to collaboratively define 3-4 performance goals for the upcoming quarter that are aligned with our team objective: \"[Team Objective]\".\n\nGenerate a set of draft goals for [Team Member Name] using the SMART framework:\n- **Specific:** What exactly needs to be accomplished?\n- **Measurable:** How will success be measured?\n- **Achievable:** Is this goal realistic with their skills and resources?\n- **Relevant:** Does this goal contribute to the broader team/company objectives?\n- **Time-bound:** What is the deadline for this goal?\n\nFor each goal, provide a title, a brief description, and a key metric for success. Frame them as discussion starters, not final directives.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Role:** [Role Title, e.g., Senior Software Engineer]\n*   **Team Objective:** [e.g., Improve application performance and reduce bug reports by 20%]\n*   **Areas for Growth:** [e.g., Mentorship, project leadership, technical documentation]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "At the beginning of a performance review cycle, during career development conversations, or when a team member needs more clarity on their priorities.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Role Title]",
+        "[Team Objective]",
+        "[Areas for Growth]"
+      ],
+      "tips": [
+        "Bring this draft to your 1-on-1, don't just send it.",
+        "Ask the team member to come prepared with their own draft goals as well.",
+        "Ensure the goals are a mix of project deliverables and personal development."
+      ],
+      "common_mistakes": [
+        "Making goals too ambitious or too easy.",
+        "Setting vague, unmeasurable goals.",
+        "Dictating goals instead of collaborating."
+      ],
+      "example_before": "\"Your goal is to work on performance stuff.\"",
+      "example_with_prompt": "Using the prompt to generate structured, relevant goals.",
+      "example_result": "Goal: Lead a Performance Task Force. Description: Assemble and lead a small group to identify and fix the top 3 performance bottlenecks by end of Q2. Metric: Reduce average page load time of the dashboard from 3s to 1.5s.",
+      "related_prompt_ids": [
+        "pm-1",
+        "pm-4"
+      ],
+      "view_count": 210,
+      "copy_count": 72
+    },
+    {
+      "id": "pm-3",
+      "title": "Writing a Performance Improvement Plan (PIP)",
+      "slug": "writing-a-performance-improvement-plan",
+      "category": "performance-management",
+      "description": "Structure a formal document to address and correct ongoing performance issues.",
+      "prompt_text": "You are an HR business partner assisting a manager. I need to create a Performance Improvement Plan (PIP) for my team member, [Team Member Name].\n\nThe core performance issue is: [Specific, recurring performance issue].\n\nGenerate a structured PIP document that includes the following sections:\n1.  **Employee Information:** Name, Title, Manager, Date.\n2.  **Purpose of the Plan:** A brief statement explaining that performance has fallen below expectations and the goal is to provide support for improvement.\n3.  **Specific Areas for Improvement:** List 2-3 concrete, observable behaviors or performance gaps with specific examples.\n4.  **Expectations & Goals:** Define what successful performance looks like in clear, measurable terms.\n5.  **Support & Resources:** Outline the support you will provide (e.g., weekly check-ins, training resources, mentoring).\n6.  **Timeline & Review Schedule:** Specify the duration of the PIP (e.g., 60 days) and the dates for check-in meetings.\n7.  **Consequences:** Clearly state the potential outcomes if performance does not improve by the end of the plan.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Performance Issue:** [e.g., Consistently missing project deadlines and delivering incomplete work]\n*   **PIP Duration:** [e.g., 60 days]\n*   **Provided Support:** [e.g., Weekly 30-min check-ins, access to a project management online course]",
+      "complexity": "advanced",
+      "time_saved_minutes": 60,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When informal feedback and coaching have not resolved a persistent performance problem and a formal process is required.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Specific, recurring performance issue]",
+        "[PIP Duration]",
+        "[Provided Support]"
+      ],
+      "tips": [
+        "Consult with HR or legal before delivering a PIP.",
+        "Focus on being supportive and clear, not punitive.",
+        "Document every conversation and check-in related to the PIP."
+      ],
+      "common_mistakes": [
+        "Making the goals vague or unachievable.",
+        "Not providing the promised support.",
+        "Surprising the employee with the PIP without prior feedback."
+      ],
+      "example_before": "\"You need to get better or you're fired.\"",
+      "example_with_prompt": "Generating a formal, structured, and fair PIP document.",
+      "example_result": "A complete PIP document with sections like \"Area for Improvement: Timeliness. Example: On Project X, the final report was delivered 3 days past the agreed-upon deadline. Goal: All assigned tasks for the next 60 days must be completed by the mutually agreed-upon deadline.\"",
+      "related_prompt_ids": [
+        "pm-7",
+        "pm-1"
+      ],
+      "view_count": 95,
+      "copy_count": 25
+    },
+    {
+      "id": "pm-4",
+      "title": "Conducting a Career Development Conversation",
+      "slug": "career-development-conversation",
+      "category": "performance-management",
+      "description": "Create an agenda for a forward-looking conversation about an employee's growth and aspirations.",
+      "prompt_text": "You are a career coach. I want to have a dedicated career development conversation with my direct report, [Team Member Name], who has been with the team for [Tenure].\n\nI want to create an agenda that shifts the focus from past performance to future growth. The goal is to understand their aspirations and co-create a plan to help them get there.\n\nGenerate a 4-part meeting agenda with key questions for each part:\n1.  **Reflection (Looking Back):** Questions about their proudest accomplishments and what they've enjoyed most.\n2.  **Aspirations (Looking Forward):** Questions about their long-term career goals (1-3 years out), skills they want to learn, and experiences they want to gain.\n3.  **Alignment (Connecting to Now):** Questions to bridge their aspirations with current and future team needs.\n4.  **Action Plan (Next Steps):** Questions to define concrete next steps, like finding a mentor, taking a course, or leading a small project.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Tenure:** [e.g., 2 years]\n*   **Known Interests:** [e.g., Shows interest in data analysis and public speaking]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "During a dedicated 1-on-1 (not a performance review) at least once or twice a year with each team member.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Tenure]",
+        "[Known Interests]"
+      ],
+      "tips": [
+        "Ask the employee to think about these topics beforehand.",
+        "Your role is to listen and guide, not to dictate their career path.",
+        "Follow up with a summary of the action plan."
+      ],
+      "common_mistakes": [
+        "Turning it into a performance review.",
+        "Making promises you can't keep.",
+        "Not connecting their aspirations to the reality of the business needs."
+      ],
+      "example_before": "\"So, what do you want to be when you grow up?\"",
+      "example_with_prompt": "Generating a structured, empathetic, and forward-looking conversation guide.",
+      "example_result": "Agenda Part 2: Aspirations. Question 1: \"If we were talking 3 years from now, what would you want to be an expert in?\" Question 2: \"What kind of work gives you the most energy?\"",
+      "related_prompt_ids": [
+        "pm-2",
+        "pm-6"
+      ],
+      "view_count": 120,
+      "copy_count": 40
+    },
+    {
+      "id": "pm-5",
+      "title": "Recognizing High-Performing Team Members",
+      "slug": "recognizing-high-performers",
+      "category": "performance-management",
+      "description": "Craft specific and impactful praise for a top performer, linking their work to company values or goals.",
+      "prompt_text": "You are a senior leader known for giving great recognition. I want to publicly praise a high-performing team member, [Team Member Name], for their excellent work on [Project/Task].\n\nI want the recognition to be specific, highlight the impact, and connect to a company value. Avoid generic praise like \"good job\".\n\nGenerate a short (2-3 sentence) script for me to use in a team meeting or a public Slack channel. The script should cover:\n1.  **The specific action:** What did they do?\n2.  **The positive impact:** What was the result of their action?\n3.  **The connection:** How does this exemplify a team or company value?\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Their Action:** [e.g., Stayed late to fix a critical bug right before a major client demo]\n*   **The Impact:** [e.g., The demo was a huge success and the client was impressed with our stability]\n*   **Company Value:** [e.g., \"Customer Obsession\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 10,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When a team member goes above and beyond and you want to reinforce positive behaviors and motivate the entire team.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Their Action]",
+        "[The Impact]",
+        "[Company Value]"
+      ],
+      "tips": [
+        "Deliver the praise as close to the event as possible.",
+        "Public praise can be highly motivating, but know your team member; some may prefer private recognition.",
+        "Be consistent in recognizing great work."
+      ],
+      "common_mistakes": [
+        "\"Great work, everyone!\" - praise that is too general is not meaningful.",
+        "Only recognizing the \"heroes\" who fix fires, not the ones who prevent them.",
+        "Waiting for the formal review cycle to give praise."
+      ],
+      "example_before": "\"Thanks for your hard work, [Name].\"",
+      "example_with_prompt": "Generating specific, impactful, and value-aligned praise.",
+      "example_result": "\"Quick shout-out to [Name]. She spotted and fixed a critical bug the night before the big demo. Her dedication meant the demo went flawlessly, which is a perfect example of our 'Customer Obsession' value in action. Thank you!\"",
+      "related_prompt_ids": [
+        "tc-10"
+      ],
+      "view_count": 180,
+      "copy_count": 75
+    },
+    {
+      "id": "pm-6",
+      "title": "Preparing for a Promotion Conversation",
+      "slug": "preparing-for-promotion-conversation",
+      "category": "performance-management",
+      "description": "Build a case for promoting a team member, backed by evidence and aligned with company criteria.",
+      "prompt_text": "You are a Director preparing a manager for a promotion calibration meeting. I believe my direct report, [Team Member Name], is ready for a promotion from [Current Role] to [Next Role].\n\nI need to build a strong, evidence-based case to present to the leadership team.\n\nGenerate a structured promotion nomination document based on the following:\n1.  **Executive Summary:** A brief paragraph summarizing why this person is ready for promotion now.\n2.  **Evidence Against Promotion Criteria:** For each of the key promotion criteria, provide 2-3 bullet points with specific examples of how the employee has demonstrated performance at the next level.\n3.  **Impact on the Business:** Quantify the impact of their work (e.g., revenue generated, costs saved, user engagement increased).\n4.  **Addressing Potential Concerns:** Acknowledge and proactively address any potential weaknesses or concerns other leaders might have.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Current & Next Role:** [e.g., from Software Engineer II to Senior Software Engineer]\n*   **Key Promotion Criteria:** [e.g., \"Technical Leadership\", \"Project Impact\", \"Mentorship\"]\n*   **Supporting Evidence:** [Provide a brain dump of their accomplishments, e.g., \"Led the Q1 security audit, mentored our new intern, rewrote the API documentation, their feature increased sign-ups by 5%\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 45,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you are preparing to advocate for a team member's promotion in a formal review or calibration process.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Current Role]",
+        "[Next Role]",
+        "[Key Promotion Criteria]",
+        "[Supporting Evidence]"
+      ],
+      "tips": [
+        "Use the language of the company's career ladder or promotion criteria.",
+        "Data and specific examples are more powerful than general statements.",
+        "Socialize the idea with key leaders before the formal meeting."
+      ],
+      "common_mistakes": [
+        "Relying on feelings (\"she feels senior\") instead of evidence.",
+        "Not aligning the case with the specific criteria for the next level.",
+        "Failing to anticipate and address potential objections."
+      ],
+      "example_before": "\"I think [Name] is doing a great job and deserves a promotion.\"",
+      "example_with_prompt": "Generating a structured, evidence-based document that makes a compelling case for promotion.",
+      "example_result": "Under \"Criterion: Technical Leadership\": \"- Independently designed and implemented the new authentication service. - Authored the technical spec for the Q3 internationalization project, gaining buy-in from 3 other teams. - Identified and fixed a memory leak that was causing a 5% error rate.\"",
+      "related_prompt_ids": [
+        "pm-4",
+        "pm-2"
+      ],
+      "view_count": 110,
+      "copy_count": 30
+    },
+    {
+      "id": "pm-7",
+      "title": "Addressing Underperformance Early",
+      "slug": "addressing-underperformance-early",
+      "category": "performance-management",
+      "description": "A prompt for an informal check-in to address early signs of underperformance before it becomes a major issue.",
+      "prompt_text": "You are a compassionate and direct manager. I've noticed a recent dip in performance from my team member, [Team Member Name]. I want to address it early and supportively before it becomes a bigger problem.\n\nThe issue is: [Early signs of underperformance, e.g., \"They've seemed disengaged in meetings and have missed a couple of small deadlines\"]. It's not yet a PIP-level issue.\n\nGenerate a script for a private, informal 1-on-1 check-in. The script should:\n1.  **Open with a supportive, curious tone:** \"How are things going?\"\n2.  **State your observation neutrally:** Describe the specific behaviors you've noticed without judgment.\n3.  **Create space for their perspective:** Ask an open-ended question to understand their point of view.\n4.  **Collaborate on a solution:** Reiterate expectations and ask how you can help.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Observed Behavior:** [e.g., \"Has been quiet in team meetings for the past two weeks and twice submitted their weekly report after the deadline.\"]\n*   **Desired Outcome:** [e.g., \"To understand what's going on and get them back on track.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "As soon as you notice a negative change in a team member's performance or engagement.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Early signs of underperformance]",
+        "[Observed Behavior]",
+        "[Desired Outcome]"
+      ],
+      "tips": [
+        "Assume good intent. The issue might not be work-related.",
+        "Listen more than you talk.",
+        "The goal is to offer support, not to start a formal disciplinary process."
+      ],
+      "common_mistakes": [
+        "Letting the issue fester for weeks or months.",
+        "Starting the conversation with an accusation.",
+        "Jumping to conclusions without hearing their side."
+      ],
+      "example_before": "Ignoring the problem and hoping it goes away.",
+      "example_with_prompt": "Creating a script for a supportive, proactive, and clear conversation.",
+      "example_result": "\"Hey [Name], I wanted to check in. I've noticed you've been a bit quieter in our team meetings lately, and I wanted to see how you're doing. Is everything alright?\"",
+      "related_prompt_ids": [
+        "pm-1",
+        "pm-3"
+      ],
+      "view_count": 135,
+      "copy_count": 50
+    },
+    {
+      "id": "pm-8",
+      "title": "Writing a Performance Review Self-Assessment",
+      "slug": "writing-performance-review-self-assessment",
+      "category": "performance-management",
+      "description": "A prompt to help an individual structure their accomplishments and development areas for a self-review.",
+      "prompt_text": "You are a career coach helping a professional write their self-assessment for an annual performance review. My role is [Your Role] and the review period is [Review Period].\n\nI need to summarize my accomplishments and identify areas for growth.\n\nTake my brain dump of activities and transform them into a structured self-assessment. The output should have two sections:\n1.  **Key Accomplishments:** For each accomplishment, use the \"Result-Action-Impact\" format. Start with the outcome, describe what you did, and state the business impact. Use bullet points and quantification where possible.\n2.  **Areas for Development:** Identify 2-3 realistic growth areas and propose an action plan for each (e.g., a skill to learn, a course to take, an experience to gain).\n\n**My inputs (brain dump):**\n*   **Role:** [e.g., Product Manager]\n*   **Review Period:** [e.g., The past 12 months]\n*   **Accomplishments/Activities:** [e.g., \"I ran the Q2 user survey, shipped the new settings page, helped the design team with mockups, the new page got good feedback, I want to get better at SQL\"]\n*   **Team/Company Goals:** [e.g., \"Increase user retention by 10%\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 40,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When preparing for a formal performance review to ensure you represent your work accurately and thoughtfully.",
+      "what_to_customize": [
+        "[Your Role]",
+        "[Review Period]",
+        "[Accomplishments/Activities]",
+        "[Team/Company Goals]"
+      ],
+      "tips": [
+        "Review your calendar, sent emails, and project documents to jog your memory.",
+        "Don't be shy about your accomplishments, but be honest about your development areas.",
+        "Frame your growth areas positively, as opportunities rather than failures."
+      ],
+      "common_mistakes": [
+        "Simply listing your job duties.",
+        "Forgetting to connect your work to business impact.",
+        "Being overly critical of yourself or, conversely, claiming you have nothing to improve."
+      ],
+      "example_before": "\"I did my job this year.\"",
+      "example_with_prompt": "Transforming a list of tasks into a compelling, impact-oriented narrative.",
+      "example_result": "Accomplishment: \"Increased user satisfaction with account settings by 15%. I led the redesign of the settings page, from user research to launch. This resulted in a 40% reduction in support tickets related to account management.\"",
+      "related_prompt_ids": [
+        "pm-2"
+      ],
+      "view_count": 165,
+      "copy_count": 65
+    },
+    {
+      "id": "pm-9",
+      "title": "Requesting Peer Feedback for a Team Member",
+      "slug": "requesting-peer-feedback",
+      "category": "performance-management",
+      "description": "Craft a concise and clear request for peer feedback to use in a performance review.",
+      "prompt_text": "You are a manager preparing for performance reviews. I need to request peer feedback for my direct report, [Team Member Name], from several of their colleagues.\n\nI want to send a short email or Slack message that makes it easy for people to provide specific, constructive feedback.\n\nGenerate a feedback request template that includes:\n1.  **A clear subject line:** \"Peer Feedback for [Team Member Name]\".\n2.  **Context:** Briefly explain that you're gathering feedback for the upcoming performance review.\n3.  **Specific Questions:** Ask 2-3 targeted questions that encourage concrete examples, not just general feelings. Focus on strengths and growth areas.\n4.  **Confidentiality and Deadline:** State that the feedback is confidential and provide a clear deadline.\n\n**My inputs:**\n*   **Team Member:** [Team Member Name]\n*   **Feedback Provider:** [Peer's Name]\n*   **Key Project they worked on together:** [e.g., The Q3 reporting dashboard]\n*   **Deadline for feedback:** [e.g., End of day Friday]",
+      "complexity": "beginner",
+      "time_saved_minutes": 10,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "A week or two before writing a performance review, to gather a 360-degree view of an employee's contributions.",
+      "what_to_customize": [
+        "[Team Member Name]",
+        "[Peer's Name]",
+        "[Key Project]",
+        "[Deadline]"
+      ],
+      "tips": [
+        "Choose peers who have worked closely with the employee.",
+        "Ask for feedback on specific projects to get more useful responses.",
+        "Thank the providers for their time and thoughtful input."
+      ],
+      "common_mistakes": [
+        "Asking a vague question like \"How is [Name] doing?\".",
+        "Not giving people enough time to respond.",
+        "Not clarifying how the feedback will be used."
+      ],
+      "example_before": "\"Hey, can you give me some feedback on [Name]?\"",
+      "example_with_prompt": "Generating a professional, structured, and effective feedback request.",
+      "example_result": "Hi [Peer's Name], I'm gathering feedback for [Name]'s performance review. Could you share your perspective by Friday? 1. What is one thing [Name] does that makes the team better? 2. What is one area where [Name] could have a greater impact? Please provide specific examples if possible. This feedback is confidential. Thanks!",
+      "related_prompt_ids": [
+        "pm-1"
+      ],
+      "view_count": 105,
+      "copy_count": 45
+    },
+    {
+      "id": "pm-10",
+      "title": "Calibrating Performance Ratings Across a Team",
+      "slug": "calibrating-performance-ratings",
+      "category": "performance-management",
+      "description": "Prepare for a calibration meeting by documenting performance ratings with evidence to ensure fairness.",
+      "prompt_text": "You are a senior manager preparing for a team-wide performance calibration meeting. The goal is to ensure fairness and consistency in performance ratings across all team members.\n\nFor each of my direct reports, I need to prepare a concise summary to justify my proposed rating.\n\nGenerate a template for one employee that I can reuse for the whole team. The template should include:\n1.  **Employee Name & Proposed Rating:** e.g., \"Exceeds Expectations\".\n2.  **Summary Justification:** A 2-3 sentence overview of their performance this cycle.\n3.  **Key Accomplishments (Evidence):** 3 bullet points with specific, data-driven examples of their impact.\n4.  **Areas for Development:** 1-2 points on their growth areas, showing you have a balanced view.\n\n**My inputs:**\n*   **Employee Name:** [Employee Name]\n*   **Proposed Rating:** [e.g., \"Meets Expectations\"]\n*   **Brain dump of their performance:** [e.g., \"Finished the data migration project on time. Is a good team player, always helps others. Sometimes their documentation is not very detailed. They presented their work at the last team demo.\" ]",
+      "complexity": "advanced",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "Before a manager round-table or calibration meeting where you need to advocate for and defend your team's performance ratings.",
+      "what_to_customize": [
+        "[Employee Name]",
+        "[Proposed Rating]",
+        "[Brain dump of their performance]"
+      ],
+      "tips": [
+        "Be prepared to discuss your lowest-rated and highest-rated employees.",
+        "Anchor your ratings in the company's performance standards, not your personal feelings.",
+        "Bring data wherever possible."
+      ],
+      "common_mistakes": [
+        "Having no evidence to back up your rating.",
+        "Rating everyone as \"meets expectations\" to avoid difficult conversations.",
+        "Being unprepared to compare your employees to their peers in other teams."
+      ],
+      "example_before": "\"I feel like they are a solid performer.\"",
+      "example_with_prompt": "Creating a structured, evidence-based summary to use in a high-stakes meeting.",
+      "example_result": "Employee: [Name], Rating: Meets Expectations. Summary: [Name] was a reliable contributor this cycle, delivering the data migration project successfully. Key Accomplishments: - Completed the migration 2 days ahead of schedule. - Handled 2 critical incidents with minimal supervision. - Mentored our new hire. Growth Area: Focus on creating more detailed technical documentation for future projects.",
+      "related_prompt_ids": [
+        "pm-6"
+      ],
+      "view_count": 85,
+      "copy_count": 20
+    },
+    {
+      "id": "sp-1",
+      "title": "SWOT Analysis for a New Project",
+      "slug": "swot-analysis-new-project",
+      "category": "strategic-planning",
+      "description": "Guides you through conducting a SWOT analysis for a new project idea.",
+      "prompt_text": "You are a seasoned business strategist. I need to conduct a SWOT analysis for a new project I'm proposing. The project is \"[Project Title]\".\n\nThe core idea is: [Brief Project Description].\nThe primary goal is: [Primary Goal of the Project].\n\nPlease guide me through a SWOT analysis by asking me probing questions for each of the four areas. For each area (Strengths, Weaknesses, Opportunities, Threats), provide 3-4 targeted questions that will help me think critically about the project. After I answer, you will synthesize my responses into a concise SWOT matrix.\n\nStart by asking questions for **Strengths**.",
+      "complexity": "beginner",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "In the early stages of project planning to assess viability and identify potential risks and advantages.",
+      "what_to_customize": [
+        "[Project Title]",
+        "[Brief Project Description]",
+        "[Primary Goal of the Project]"
+      ],
+      "tips": [
+        "Be honest in your assessment, especially with weaknesses and threats.",
+        "Involve other team members to get different perspectives."
+      ],
+      "common_mistakes": [
+        "Confusing strengths with opportunities.",
+        "Being overly optimistic and downplaying threats."
+      ],
+      "example_before": "Just listing a few pros and cons off the top of my head.",
+      "example_with_prompt": "Engaging in a structured dialogue with the AI to uncover deeper insights.",
+      "example_result": "A full SWOT matrix with categorized points, e.g., \"Strength: We have an existing user base of 10,000 to market to.\" \"Threat: A major competitor could launch a similar feature before we do.\"",
+      "related_prompt_ids": [
+        "sp-2"
+      ],
+      "view_count": 180,
+      "copy_count": 60
+    },
+    {
+      "id": "sp-2",
+      "title": "Drafting Quarterly OKRs",
+      "slug": "drafting-quarterly-okrs",
+      "category": "strategic-planning",
+      "description": "Helps you draft Objectives and Key Results (OKRs) for your team for the upcoming quarter.",
+      "prompt_text": "You are an expert in the OKR (Objectives and Key Results) framework. My team is responsible for [Team's Area of Responsibility]. Our company-level objective for this quarter is \"[Company Objective]\".\n\nI need to draft 2-3 team-level Objectives that align with the company objective. For each Objective, I need 3-4 measurable Key Results.\n\n- **Objectives** should be ambitious and qualitative.\n- **Key Results** should be quantitative and measure progress towards the Objective.\n\nGenerate a draft set of OKRs for my team.\n\n**My inputs:**\n*   **Team's Area of Responsibility:** [e.g., Customer Onboarding Experience]\n*   **Company Objective:** [e.g., Increase new user activation by 25%]\n*   **Potential Focus Areas:** [e.g., Redesigning the welcome email sequence, building an in-app tutorial, improving documentation]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 40,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "During the quarterly planning process to set clear and measurable goals for your team.",
+      "what_to_customize": [
+        "[Team's Area of Responsibility]",
+        "[Company Objective]",
+        "[Potential Focus Areas]"
+      ],
+      "tips": [
+        "Key Results should measure outcomes, not outputs (e.g., \"Increase user satisfaction\" not \"Ship 3 new features\").",
+        "Review OKR progress weekly with the team."
+      ],
+      "common_mistakes": [
+        "Setting too many objectives.",
+        "Making Key Results a to-do list.",
+        "Setting OKRs in a silo without team input."
+      ],
+      "example_before": "\"We need to make onboarding better.\"",
+      "example_with_prompt": "Using the prompt to create a structured OKR set.",
+      "example_result": "Objective: Create a World-Class Onboarding Flow. Key Result 1: Increase the percentage of users who complete the setup guide from 40% to 70%. Key Result 2: Reduce onboarding-related support tickets by 50%.",
+      "related_prompt_ids": [
+        "sp-1"
+      ],
+      "view_count": 250,
+      "copy_count": 90
+    },
+    {
+      "id": "sp-3",
+      "title": "V2MOM Framework for Team Alignment",
+      "slug": "v2mom-framework-team-alignment",
+      "category": "strategic-planning",
+      "description": "Create a V2MOM (Vision, Values, Methods, Obstacles, Measures) document to align your team on a key initiative.",
+      "prompt_text": "You are a strategy consultant specializing in the V2MOM framework. I need to create a V2MOM to align my team around our main priority for the year: [Team's Top Priority].\n\nGenerate a V2MOM document based on my inputs. The structure should be:\n- **Vision:** What do we want to achieve? A compelling picture of the future.\n- **Values:** What principles will guide our decisions and actions?\n- **Methods:** What are the key actions we will take to achieve the vision?\n- **Obstacles:** What challenges do we need to overcome?\n- **Measures:** How will we know we are successful? (Quantifiable metrics).\n\n**My inputs:**\n*   **Team's Top Priority:** [e.g., Becoming the leader in the enterprise market segment]\n*   **Vision statement draft:** [e.g., \"To be the go-to solution for Fortune 500 companies in our space.\"]\n*   **Key initiatives:** [e.g., \"Launch enterprise-grade security features\", \"Build a dedicated enterprise sales team\", \"Create a high-touch support model\"]\n*   **Known challenges:** [e.g., \"Long sales cycles\", \"Lack of brand recognition in the enterprise space\", \"Competitors are well-established\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 45,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "At the start of a year or a major new initiative to create a one-page document that clarifies the team's purpose and plan.",
+      "what_to_customize": [
+        "[Team's Top Priority]",
+        "[Vision statement draft]",
+        "[Key initiatives]",
+        "[Known challenges]"
+      ],
+      "tips": [
+        "Involve the entire team in drafting the V2MOM to increase buy-in.",
+        "Keep it to a single page.",
+        "Review and update it quarterly."
+      ],
+      "common_mistakes": [
+        "Making the Vision too generic.",
+        "Listing too many Methods.",
+        "Having Measures that are not actually measurable."
+      ],
+      "example_before": "A 20-page strategy document that nobody reads.",
+      "example_with_prompt": "Condensing a complex strategy into a clear, actionable one-page V2MOM.",
+      "example_result": "A structured V2MOM document. \"Measure: Increase enterprise customer count from 10 to 50 by end of year. Measure: Achieve a 75% win rate against our main competitor in head-to-head deals.\"",
+      "related_prompt_ids": [
+        "sp-2",
+        "sp-4"
+      ],
+      "view_count": 90,
+      "copy_count": 20
+    },
+    {
+      "id": "sp-4",
+      "title": "Brainstorming a 3-Year Team Vision",
+      "slug": "brainstorming-3-year-team-vision",
+      "category": "strategic-planning",
+      "description": "A prompt to facilitate a creative exercise to imagine the future state and identity of your team.",
+      "prompt_text": "You are a futurist and a leadership coach. I want to run a visioning exercise with my team to help us think beyond the next quarter and imagine our future.\n\nMy team is the [Team Name] and our current mission is [Current Mission].\n\nGenerate a set of 3-5 creative and provocative questions to spark a brainstorming session about our team's identity and impact 3 years from now. The questions should encourage bold thinking, not incremental improvements.\n\nExamples of the *type* of questions I'm looking for:\n- \"If our team was on the cover of a magazine in 3 years, what would the headline be?\"\n- \"What is a problem we could solve that seems impossible today?\"\n\n**My inputs:**\n*   **Team Name:** [e.g., The Platform Engineering Team]\n*   **Current Mission:** [e.g., \"To provide reliable and scalable infrastructure for all product teams.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "During a team offsite or a dedicated strategy session to encourage long-term thinking and align on a shared purpose.",
+      "what_to_customize": [
+        "[Team Name]",
+        "[Current Mission]"
+      ],
+      "tips": [
+        "Do this in a collaborative setting, like on a whiteboard.",
+        "There are no bad ideas during the brainstorming phase.",
+        "After the session, synthesize the key themes into a draft vision statement."
+      ],
+      "common_mistakes": [
+        "Getting bogged down in current limitations.",
+        "Thinking too incrementally.",
+        "The conversation being dominated by one or two people."
+      ],
+      "example_before": "\"What should we do next year?\"",
+      "example_with_prompt": "Generating inspiring questions that unlock creative and ambitious thinking.",
+      "example_result": "1. \"In 3 years, what do we want other teams to say about us when we're not in the room?\" 2. \"If we had a $1 million budget and could only build one thing, what would it be?\" 3. \"What is a 'crazy' idea that could make our current mission obsolete?\"",
+      "related_prompt_ids": [
+        "sp-2",
+        "sp-3"
+      ],
+      "view_count": 115,
+      "copy_count": 45
+    },
+    {
+      "id": "sp-5",
+      "title": "Annual Resource Allocation Planning",
+      "slug": "annual-resource-allocation-planning",
+      "category": "strategic-planning",
+      "description": "Structure your team's capacity and budget against strategic bets for the upcoming year.",
+      "prompt_text": "You are a Chief of Staff helping a department head with annual planning. I need to create a resource allocation plan for my team of [Number] people for the upcoming year.\n\nOur three main strategic pillars for the year are:\n1. [Pillar 1]\n2. [Pillar 2]\n3. [Pillar 3]\n\nGenerate a plan that allocates my team's capacity (as a percentage) across these pillars and other categories. The output should be a table with the following rows:\n- Pillar 1\n- Pillar 2\n- Pillar 3\n- Foundational Work / Maintenance (\"Keep the lights on\")\n- Unplanned Work / Contingency Buffer\n\nFor each row, provide a column for the percentage of team effort and a column for a brief description of the type of work involved. Start with a reasonable baseline allocation that I can then adjust.\n\n**My inputs:**\n*   **Team Size:** [e.g., 10 engineers]\n*   **Strategic Pillar 1:** [e.g., \"Launch Product in Europe\"]\n*   **Strategic Pillar 2:** [e.g., \"Improve Application Performance\"]\n*   **Strategic Pillar 3:** [e.g., \"Innovate with AI Features\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "During the annual or bi-annual planning process to translate high-level strategy into a concrete staffing and resource plan.",
+      "what_to_customize": [
+        "[Team Size]",
+        "[Pillar 1]",
+        "[Pillar 2]",
+        "[Pillar 3]"
+      ],
+      "tips": [
+        "Be realistic about the percentage needed for \"keep the lights on\" work; it's often higher than you think.",
+        "Share this with your team to get their input on the estimates.",
+        "This is a guide, not a rigid rule. Be prepared to adapt as the year progresses."
+      ],
+      "common_mistakes": [
+        "Allocating 100% of capacity to new projects with no buffer.",
+        "Underestimating the amount of effort required for maintenance and support.",
+        "Not aligning the resource plan with the stated priorities."
+      ],
+      "example_before": "A vague sense that you have too much to do and not enough people.",
+      "example_with_prompt": "Creating a structured, quantified plan that visualizes trade-offs.",
+      "example_result": "| Category | Allocation | Description |\n|---|---|---|\n| Pillar 1: Launch in Europe | 40% | All work related to localization, compliance, and deployment for EU markets. |\n| Pillar 2: Performance | 20% | Projects focused on reducing latency and error rates. |\n| Pillar 3: AI Features | 15% | R&D and prototyping for new generative AI capabilities. |\n| Foundational Work | 15% | Bug fixes, dependency upgrades, on-call support. |\n| Contingency Buffer | 10% | For unplanned urgent requests and emergent opportunities. |",
+      "related_prompt_ids": [
+        "sp-9",
+        "sp-2"
+      ],
+      "view_count": 80,
+      "copy_count": 15
+    },
+    {
+      "id": "sp-6",
+      "title": "Competitive Landscape Analysis",
+      "slug": "competitive-landscape-analysis",
+      "category": "strategic-planning",
+      "description": "A prompt to structure an analysis of key competitors' strengths, weaknesses, and recent activities.",
+      "prompt_text": "You are a market intelligence analyst. I need to create a competitive analysis summary for my team.\n\nOur product is [Your Product/Service], and our key competitors are [Competitor A] and [Competitor B].\n\nGenerate a report structure that compares our product against each competitor across several dimensions. The output should be a markdown table with the following columns:\n- Feature/Dimension\n- Our Product\n- Competitor A\n- Competitor B\n\nAnd the following rows:\n- Key Product Features\n- Pricing Model\n- Target Audience\n- Recent News/Updates\n- Perceived Strengths\n- Perceived Weaknesses\n\nFill in the table with placeholder text based on the hypothetical scenario I've provided, which I can then replace with real data.\n\n**My inputs:**\n*   **Our Product:** [e.g., A project management tool for small businesses]\n*   **Competitor A:** [e.g., Asana]\n*   **Competitor B:** [e.g., Trello]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 35,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When developing a product strategy, preparing for a product launch, or wanting to better understand your market position.",
+      "what_to_customize": [
+        "[Your Product/Service]",
+        "[Competitor A]",
+        "[Competitor B]"
+      ],
+      "tips": [
+        "Use this framework to organize your research from G2, Capterra, news articles, and competitor websites.",
+        "Focus on what you can learn from competitors, not just on criticizing them.",
+        "Update this analysis at least quarterly."
+      ],
+      "common_mistakes": [
+        "Analysis is just a list of features.",
+        "Ignoring indirect competitors or new entrants.",
+        "The analysis becomes outdated quickly."
+      ],
+      "example_before": "Randomly browsing competitor websites.",
+      "example_with_prompt": "Creating a structured framework to systematically analyze the competitive landscape.",
+      "example_result": "A markdown table showing a side-by-side comparison. Under the \"Pricing Model\" row, it might say \"Freemium with per-seat pricing\" for your product, \"Tiered pricing based on features\" for Competitor A, and \"Simple free tier, paid Power-Ups\" for Competitor B.",
+      "related_prompt_ids": [
+        "sp-1",
+        "sp-8"
+      ],
+      "view_count": 140,
+      "copy_count": 55
+    },
+    {
+      "id": "sp-7",
+      "title": "Defining Team Key Performance Indicators (KPIs)",
+      "slug": "defining-team-kpis",
+      "category": "strategic-planning",
+      "description": "Identify the most important metrics to measure your team's success and contribution to the business.",
+      "prompt_text": "You are a data-driven management consultant. I lead the [Team Name], and we are responsible for [Team's Core Function].\n\nI want to define 3-5 high-level Key Performance Indicators (KPIs) to track our team's effectiveness and impact. I want to avoid vanity metrics.\n\nGenerate a list of suggested KPIs for my team. For each KPI, explain:\n1.  **What it measures:** A clear definition.\n2.  **Why it's important:** How it connects to business value.\n3.  **How to measure it:** The data source or formula.\n\n**My inputs:**\n*   **Team Name:** [e.g., The Customer Support Team]\n*   **Team's Core Function:** [e.g., \"To help users solve their problems quickly and effectively.\"]\n*   **Company Goal:** [e.g., \"Increase customer retention.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you want to move your team from being \"busy\" to being \"impactful\" by focusing on the right metrics.",
+      "what_to_customize": [
+        "[Team Name]",
+        "[Team's Core Function]",
+        "[Company Goal]"
+      ],
+      "tips": [
+        "Choose a mix of leading and lagging indicators.",
+        "Don't choose too many KPIs; focus on the vital few.",
+        "Build a dashboard to track these KPIs and review it with the team regularly."
+      ],
+      "common_mistakes": [
+        "Choosing metrics that are easy to measure but don't reflect true business impact (vanity metrics).",
+        "Tracking outputs (e.g., tickets closed) instead of outcomes (e.g., customer satisfaction).",
+        "Not having a baseline or target for each KPI."
+      ],
+      "example_before": "\"Let's just track how many tickets we close each week.\"",
+      "example_with_prompt": "Generating a thoughtful list of meaningful KPIs that connect team activity to business goals.",
+      "example_result": "KPI: Customer Satisfaction (CSAT). What: The percentage of customers who rate their support experience as \"satisfied\" or \"very satisfied\". Why: Measures the quality of support, which directly impacts retention. How: (Number of satisfied responses / Total responses) from post-interaction surveys.",
+      "related_prompt_ids": [
+        "sp-2"
+      ],
+      "view_count": 160,
+      "copy_count": 60
+    },
+    {
+      "id": "sp-8",
+      "title": "Product Initiative Roadmapping",
+      "slug": "product-initiative-roadmapping",
+      "category": "strategic-planning",
+      "description": "Create a high-level roadmap for a new product or feature, organized by themes and quarters.",
+      "prompt_text": "You are a seasoned product leader. I need to create a high-level product roadmap for our new initiative, \"[Initiative Name]\".\n\nThe goal is to show the sequence of work over the next year, organized by themes, without getting stuck on specific feature details.\n\nGenerate a quarterly roadmap based on the themes I provide. The output should be a markdown list structured by quarter (Q1, Q2, Q3, Q4). Under each quarter, list the primary theme and 2-3 high-level capabilities we aim to deliver.\n\n**My inputs:**\n*   **Initiative Name:** [e.g., \"Self-Service Onboarding Experience\"]\n*   **Roadmap Themes (in rough order of priority):** [\"Activation\", \"User Engagement\", \"Collaboration\", \"Monetization\"]\n*   **Timeframe:** [e.g., Next 4 quarters]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "During strategic planning to communicate the direction of a product or project to stakeholders.",
+      "what_to_customize": [
+        "[Initiative Name]",
+        "[Roadmap Themes]",
+        "[Timeframe]"
+      ],
+      "tips": [
+        "This is a statement of intent, not a commitment. It should be expected to change.",
+        "Focus on the \"why\" (themes) not just the \"what\" (features).",
+        "Use this to facilitate conversations about trade-offs with stakeholders."
+      ],
+      "common_mistakes": [
+        "Creating a feature-list \"Gantt chart\" and calling it a roadmap.",
+        "Not connecting the roadmap to company or product goals.",
+        "Failing to update the roadmap as you learn more."
+      ],
+      "example_before": "A long backlog of user stories with no clear narrative.",
+      "example_with_prompt": "Creating a strategic, theme-based roadmap that tells a story.",
+      "example_result": "**Q1: Activation**\n- Redesigned sign-up and welcome flow.\n- Interactive product tour.\n**Q2: User Engagement**\n- In-app checklists and progress tracking.\n- Weekly summary emails with usage stats.",
+      "related_prompt_ids": [
+        "sp-2",
+        "pmj-5"
+      ],
+      "view_count": 190,
+      "copy_count": 70
+    },
+    {
+      "id": "sp-9",
+      "title": "Business Case for a New Hire",
+      "slug": "business-case-for-new-hire",
+      "category": "strategic-planning",
+      "description": "Justify the need for a new headcount by linking the role to business impact and opportunity cost.",
+      "prompt_text": "You are a department head writing a business case for a new hire to get approval from the CFO. I want to hire for a [Role Title] position on my team.\n\nI need to create a concise but compelling business case to justify the headcount.\n\nGenerate a 1-page document with the following sections:\n1.  **The Ask:** A clear statement of the role, level, and team.\n2.  **The Problem:** What business problem will this person solve? What is the opportunity cost of *not* hiring them?\n3.  **The Impact:** How will this role contribute to our team/company goals? Quantify the expected impact (e.g., in terms of revenue, efficiency, or risk reduction).\n4.  **The Role & Responsibilities:** What will this person do day-to-day?\n5.  **The Ideal Candidate:** What are the key skills and experience required?\n\n**My inputs:**\n*   **Role Title:** [e.g., Senior Data Scientist]\n*   **Team Goal:** [e.g., To improve product personalization and reduce user churn]\n*   **Potential Impact:** [e.g., \"We believe a dedicated data scientist could help us build a recommendation engine that increases user engagement by 15% and reduces churn by 5%.\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 40,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you need to request a new headcount and require formal approval from leadership or finance.",
+      "what_to_customize": [
+        "[Role Title]",
+        "[Team Goal]",
+        "[Potential Impact]"
+      ],
+      "tips": [
+        "Frame the request in terms of an investment, not a cost.",
+        "Focus on the business impact, not just the tasks the person will do.",
+        "Anticipate questions about whether an existing team member could do the job."
+      ],
+      "common_mistakes": [
+        "The justification is just \"my team is overworked\".",
+        "The impact is not quantified or connected to business goals.",
+        "The role and responsibilities are not clearly defined."
+      ],
+      "example_before": "\"I need more people.\"",
+      "example_with_prompt": "Creating a structured business case that speaks the language of leadership.",
+      "example_result": "Section 2: The Problem. \"Currently, our product recommendations are manual and not personalized. We are missing a significant opportunity to increase engagement and are at risk of losing users to competitors with more sophisticated personalization. The opportunity cost of not hiring this role is an estimated $500k in lost revenue from churn over the next year.\"",
+      "related_prompt_ids": [
+        "sp-5"
+      ],
+      "view_count": 125,
+      "copy_count": 40
+    },
+    {
+      "id": "sp-10",
+      "title": "Annual Planning Offsite Agenda Generator",
+      "slug": "annual-planning-offsite-agenda",
+      "category": "strategic-planning",
+      "description": "Structure a multi-day offsite meeting to reflect on the past year and plan for the next.",
+      "prompt_text": "You are an expert facilitator who specializes in team offsites. I am planning a [Number of Days]-day annual planning offsite for my leadership team of [Number] people.\n\nThe goal of the offsite is to reflect on the past year, agree on our strategic priorities for next year, and build team cohesion.\n\nGenerate a detailed, timed agenda for the offsite. The agenda should include a mix of:\n- Icebreakers and team-building activities.\n- Retrospective exercises (e.g., what worked, what didn't).\n- Forward-looking strategy sessions (e.g., brainstorming, visioning).\n- Decision-making and prioritization exercises.\n- Breaks and social time.\n\n**My inputs:**\n*   **Number of Days:** [e.g., 2]\n*   **Number of People:** [e.g., 6]\n*   **Key Desired Outcomes:** [e.g., \"Agreement on our top 3 company goals for next year\", \"A high-level Q1/Q2 roadmap\", \"Improved trust among the leadership team\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 50,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When planning a critical multi-day meeting for annual or strategic planning.",
+      "what_to_customize": [
+        "[Number of Days]",
+        "[Number of People]",
+        "[Key Desired Outcomes]"
+      ],
+      "tips": [
+        "Assign a facilitator for each session.",
+        "Distribute pre-reading materials a week in advance.",
+        "Make the sessions interactive with plenty of whiteboard time."
+      ],
+      "common_mistakes": [
+        "The agenda is all work and no play, leading to burnout.",
+        "The desired outcomes are not clear, so the meeting feels unproductive.",
+        "No one is assigned to document the discussion and key decisions."
+      ],
+      "example_before": "A vague list of topics to discuss over two days.",
+      "example_with_prompt": "Creating a thoughtful, structured, and balanced agenda that maximizes the value of having everyone together.",
+      "example_result": "**Day 1:**\n- 9:00 AM: Welcome & Icebreaker: \"Two truths and a lie\"\n- 9:30 AM: Session 1: \"Past Year Retrospective (Start, Stop, Continue)\"\n- 12:00 PM: Lunch (catered)\n- 1:00 PM: Session 2: \"3-Year Visioning Exercise\"\n...\n**Day 2:**\n- 9:00 AM: Session 4: \"Prioritization: Forced Ranking of Strategic Bets\"",
+      "related_prompt_ids": [
+        "sp-4",
+        "tc-2"
+      ],
+      "view_count": 75,
+      "copy_count": 10
+    },
+    {
+      "id": "tc-1",
+      "title": "Announcing a Change to the Team",
+      "slug": "announcing-a-change",
+      "category": "team-communication",
+      "description": "Craft a clear and empathetic message to announce a significant change to your team.",
+      "prompt_text": "You are a communications expert specializing in change management. I need to announce a change to my team of [Number] people.\n\nThe change is: [Describe the change, e.g., \"We are moving from Jira to Asana for project management, effective next month.\"]\n\nI need to draft a communication (email or Slack post) that does the following:\n1.  **State the change clearly:** What is happening and when.\n2.  **Explain the \"why\":** Briefly explain the reasons behind the change.\n3.  **Acknowledge the impact:** Show empathy for the team and acknowledge this will be an adjustment.\n4.  **Outline the plan:** What are the next steps, training, and support available?\n5.  **Call to action:** What do they need to do next? (e.g., sign up for training, ask questions in a specific channel).\n\nThe tone should be confident, transparent, and supportive.\n\n**My inputs:**\n*   **The Change:** [e.g., Switching project management tools from Jira to Asana]\n*   **The \"Why\":** [e.g., To improve cross-department visibility and reduce tool subscription costs]\n*   **Timeline:** [e.g., The switch will happen on the 1st of next month]\n*   **Support Plan:** [e.g., We will hold two training sessions next week and have dedicated office hours]",
+      "complexity": "beginner",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When you need to communicate any non-trivial change, such as a new process, tool, team structure, or policy.",
+      "what_to_customize": [
+        "[The Change]",
+        "[The \"Why\"]",
+        "[Timeline]",
+        "[Support Plan]"
+      ],
+      "tips": [
+        "Announce the change in a team meeting first if possible, then follow up with this written communication.",
+        "Anticipate questions and prepare answers in advance."
+      ],
+      "common_mistakes": [
+        "Only focusing on the benefits without acknowledging the costs of switching.",
+        "Not providing a clear support plan.",
+        "Sounding overly corporate and lacking empathy."
+      ],
+      "example_before": "\"Team, we're using Asana now. Deal with it.\"",
+      "example_with_prompt": "Generating a structured, empathetic announcement.",
+      "example_result": "A well-structured message that starts with \"Team, I'm writing to share an update about our project management tools...\" and covers all 5 key points.",
+      "related_prompt_ids": [
+        "tc-2"
+      ],
+      "view_count": 190,
+      "copy_count": 65
+    },
+    {
+      "id": "tc-2",
+      "title": "Effective Meeting Agenda",
+      "slug": "effective-meeting-agenda",
+      "category": "team-communication",
+      "description": "Generate a structured agenda for a meeting to ensure it stays on track and is productive.",
+      "prompt_text": "You are an expert facilitator. I need to create an agenda for an upcoming meeting.\n\nThe purpose of the meeting is: [Purpose of Meeting].\nThe desired outcome is: [Desired Outcome].\nThe meeting is [Duration] minutes long and has [Number] attendees.\n\nGenerate a timed agenda for this meeting. For each agenda item, specify:\n- The topic.\n- The goal of that topic (e.g., 'For Discussion', 'For Decision', 'For Information').\n- The allocated time.\n- The person leading that part of the discussion.\n\n**My inputs:**\n*   **Meeting Purpose:** [e.g., To decide on the Q3 marketing campaign]\n*   **Desired Outcome:** [e.g., A final decision on the campaign theme and budget allocation]\n*   **Attendees:** [List of attendees or roles, e.g., 'Marketing team, Head of Sales']\n*   **Key Topics to Cover:** [e.g., Review campaign proposals, budget review, risk assessment]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "Before any meeting with two or more attendees to ensure everyone is prepared and the meeting is effective.",
+      "what_to_customize": [
+        "[Purpose of Meeting]",
+        "[Desired Outcome]",
+        "[Duration]",
+        "[Attendees]",
+        "[Key Topics to Cover]"
+      ],
+      "tips": [
+        "Send the agenda out at least 24 hours in advance.",
+        "Assign time slots realistically.",
+        "The most important topic should be placed early in the agenda."
+      ],
+      "common_mistakes": [
+        "Too many topics for one meeting.",
+        "No clear goal for each agenda item.",
+        "Not allocating time for Q&A or next steps."
+      ],
+      "example_before": "A bulleted list of things to talk about.",
+      "example_with_prompt": "Generating a timed, outcome-oriented agenda.",
+      "example_result": "1. Welcome & Goal Review (5 min, led by You). 2. Review Campaign Proposal A (15 min, for discussion, led by Jane). 3. Final Decision (10 min, for decision, led by You).",
+      "related_prompt_ids": [
+        "tc-1"
+      ],
+      "view_count": 300,
+      "copy_count": 110
+    },
+    {
+      "id": "tc-3",
+      "title": "Writing a Weekly Team Update",
+      "slug": "writing-a-weekly-team-update",
+      "category": "team-communication",
+      "description": "Create a concise and informative weekly update to keep your team and stakeholders aligned.",
+      "prompt_text": "You are a communications specialist. I need to write a weekly update for my team and key stakeholders.\n\nThe goal is to be transparent, celebrate progress, and flag risks.\n\nGenerate a weekly update template using the \"3 Ps\" framework:\n- **Progress:** What did we accomplish this week? (Celebrate wins)\n- **Problems:** What challenges or roadblocks did we hit? (Flag risks)\n- **Plans:** What is our focus for next week? (Create clarity)\n\nFor each section, create 2-3 bullet points based on my input. The tone should be clear and concise.\n\n**My inputs (raw notes for the week):**\n*   **Accomplishments:** [e.g., \"Finished user testing for the new feature. Deployed the hotfix for the login issue.\"]\n*   **Issues:** [e.g., \"The API from the partner team is still not ready, which is blocking our next step. Sarah is out sick.\"]\n*   **Next week's focus:** [e.g., \"Start building the UI for the new feature, assuming the API is ready. Analyze the user testing feedback.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "Every week, to create a regular rhythm of communication and keep everyone on the same page.",
+      "what_to_customize": [
+        "[Accomplishments]",
+        "[Issues]",
+        "[Next week's focus]"
+      ],
+      "tips": [
+        "Be consistent and send it at the same time every week.",
+        "Keep it brief; use bullet points.",
+        "It's okay to say a problem is still being investigated; you don't need to have all the answers."
+      ],
+      "common_mistakes": [
+        "The update is too long and no one reads it.",
+        "Only sharing good news and hiding problems.",
+        "The update is inconsistent or gets forgotten."
+      ],
+      "example_before": "A long, rambling email with no clear structure.",
+      "example_with_prompt": "Transforming weekly notes into a clear, concise, and structured update.",
+      "example_result": "**Progress:**\n- Completed all 5 user testing sessions for the new dashboard.\n- Successfully deployed a hotfix for the critical login bug.\n**Problems:**\n- We are blocked by the partner team's API, which is now 3 days late. This puts the Q2 launch at risk.\n**Plans:**\n- Analyze user testing feedback and create a summary report.\n- Begin UI development with mock data while waiting for the API.",
+      "related_prompt_ids": [
+        "sm-1"
+      ],
+      "view_count": 180,
+      "copy_count": 80
+    },
+    {
+      "id": "tc-4",
+      "title": "Facilitating a Brainstorming Session",
+      "slug": "facilitating-a-brainstorming-session",
+      "category": "team-communication",
+      "description": "Generate a plan and prompts to lead a creative and productive brainstorming meeting.",
+      "prompt_text": "You are an expert meeting facilitator. I need to lead a 60-minute brainstorming session with my team of [Number] people.\n\nThe topic is: [Brainstorming Topic].\nThe desired outcome is: [Desired Outcome, e.g., \"A list of at least 20 potential solutions\"].\n\nGenerate a structured plan for the session, including:\n1.  **Opening (5 min):** How to state the goal and the \"rules\" of brainstorming (e.g., \"defer judgment,\" \"encourage wild ideas\").\n2.  **Warm-up exercise (5 min):** A quick, creative exercise to get people thinking (e.g., \"In 60 seconds, list as many uses for a paperclip as you can\").\n3.  **Silent Brainstorming (10 min):** A prompt for individual idea generation (e.g., \"Everyone take 10 minutes to write down as many ideas as you can on sticky notes\").\n4.  **Group Sharing & Clustering (25 min):** How to have people share their ideas and group similar ones into themes.\n5.  **Closing (15 min):** How to converge the ideas, perhaps through dot voting, and define the next steps.\n\n**My inputs:**\n*   **Brainstorming Topic:** [e.g., \"How can we improve our team's onboarding process for new hires?\"]\n*   **Team size:** [e.g., 8 people]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you need to generate a wide range of ideas to solve a problem or explore an opportunity.",
+      "what_to_customize": [
+        "[Brainstorming Topic]",
+        "[Team size]"
+      ],
+      "tips": [
+        "A diverse group of participants leads to better ideas.",
+        "The facilitator should not contribute ideas but focus on guiding the process.",
+        "Ensure clear next steps are defined for the best ideas."
+      ],
+      "common_mistakes": [
+        "People criticizing ideas as they are suggested.",
+        "The conversation being dominated by the most senior or loudest person in the room.",
+        "The session ends with no clear outcome or follow-up."
+      ],
+      "example_before": "\"Okay team, any ideas?\" followed by awkward silence.",
+      "example_with_prompt": "Creating a structured, multi-stage plan that encourages participation from everyone and leads to a concrete output.",
+      "example_result": "A step-by-step facilitator's guide. For \"Silent Brainstorming\", it might suggest the prompt: \"Imagine you are a new hire on your first day. What would make you feel welcomed, prepared, and excited? Write one idea per sticky note.\"",
+      "related_prompt_ids": [
+        "tc-2",
+        "sp-4"
+      ],
+      "view_count": 150,
+      "copy_count": 50
+    },
+    {
+      "id": "tc-5",
+      "title": "Communicating a Project Delay",
+      "slug": "communicating-a-project-delay",
+      "category": "team-communication",
+      "description": "Craft a professional and transparent message to inform stakeholders about a project delay.",
+      "prompt_text": "You are a senior program manager who is an expert at managing stakeholder expectations. I need to communicate that a project is delayed.\n\nThe project is [Project Name], and it is being delayed by [Duration]. The new estimated completion date is [New Date].\n\nDraft an email to stakeholders that:\n1.  **States the bad news directly and clearly** in the first sentence.\n2.  **Briefly explains the root cause** of the delay in simple terms.\n3.  **Takes ownership** and avoids blaming individuals or other teams.\n4.  **Outlines the updated plan** and the steps being taken to mitigate further delays.\n5.  **Offers to provide more details** in a separate forum.\n\nThe tone should be accountable, transparent, and confident.\n\n**My inputs:**\n*   **Project Name:** [e.g., The \"Everest\" mobile app launch]\n*   **Original & New Dates:** [e.g., Original: Oct 15, New: Nov 5]\n*   **Reason for Delay:** [e.g., \"We discovered a critical security vulnerability during final testing that requires a significant architectural change to fix.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "As soon as you are confident that a significant project milestone or deadline will be missed.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Original & New Dates]",
+        "[Reason for Delay]"
+      ],
+      "tips": [
+        "Communicate delays as early as possible. Bad news does not get better with time.",
+        "Have a clear recovery plan before you communicate the delay.",
+        "Deliver the news verbally to key stakeholders first, if possible."
+      ],
+      "common_mistakes": [
+        "Hiding the delay until the deadline has already passed.",
+        "Blaming other teams or individuals.",
+        "Communicating the problem without a plan to fix it."
+      ],
+      "example_before": "Avoiding the conversation and hoping no one notices.",
+      "example_with_prompt": "Crafting a message that builds trust through transparency and accountability, even when delivering bad news.",
+      "example_result": "Subject: Update on \"Everest\" Launch Timeline. \"Hi Team, I'm writing to let you know that we are moving the launch date for the Everest mobile app to November 5th. This is because we found a critical security issue that we must fix before launch. We have a clear plan to address it and are confident in the new date. Happy to discuss details in our weekly sync.\"",
+      "related_prompt_ids": [
+        "sm-1",
+        "tc-1"
+      ],
+      "view_count": 165,
+      "copy_count": 70
+    },
+    {
+      "id": "tc-6",
+      "title": "Town Hall / AMA Opening Statement",
+      "slug": "town-hall-ama-opening-statement",
+      "category": "team-communication",
+      "description": "Prepare a strong opening for an all-hands meeting or \"Ask Me Anything\" session, especially during uncertain times.",
+      "prompt_text": "You are a CEO's speechwriter. I am a leader who needs to open an all-hands \"Ask Me Anything\" (AMA) session. The company is currently facing [Situation].\n\nThe mood is likely [Mood, e.g., \"anxious,\" \"curious\"]. I need to set the right tone.\n\nGenerate a 3-minute opening statement that:\n1.  **Acknowledges the current situation** and the likely sentiment in the room.\n2.  **Reiterates the company's mission or vision** as a grounding anchor.\n3.  **Frames the session's purpose:** To be transparent, answer questions, and listen.\n4.  **Sets the ground rules** for a respectful and productive conversation.\n\n**My inputs:**\n*   **Situation:** [e.g., \"the recent departure of a key executive\" or \"rumors of a potential acquisition\"]\n*   **Desired Tone:** [e.g., \"Calm, confident, and empathetic\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "Before any all-hands, town hall, or AMA-style meeting, particularly when there is organizational uncertainty or bad news to address.",
+      "what_to_customize": [
+        "[Situation]",
+        "[Desired Tone]"
+      ],
+      "tips": [
+        "Practice the opening statement out loud.",
+        "Anticipate the toughest questions and prepare your key talking points in advance.",
+        "Follow up after the meeting with a summary of what was discussed."
+      ],
+      "common_mistakes": [
+        "Ignoring the \"elephant in the room\".",
+        "Being defensive or evasive.",
+        "Making promises that you cannot keep."
+      ],
+      "example_before": "\"Okay, who has questions?\"",
+      "example_with_prompt": "Crafting a thoughtful, strategic opening that builds trust and sets the stage for a productive dialogue.",
+      "example_result": "\"Thanks for joining, everyone. I know there are a lot of questions following the recent news about [Situation], and I want to address them directly. Our mission to [Mission] hasn't changed. My goal today is to be as transparent as I can be. Let's have an open and respectful conversation. The first question is...\"",
+      "related_prompt_ids": [
+        "tc-1",
+        "sm-1"
+      ],
+      "view_count": 95,
+      "copy_count": 25
+    },
+    {
+      "id": "tc-7",
+      "title": "Creating a New Team Charter",
+      "slug": "creating-a-new-team-charter",
+      "category": "team-communication",
+      "description": "Define and document a new team's purpose, scope, and ways of working.",
+      "prompt_text": "You are a management consultant helping to form a new team. I am the leader of the newly formed \"[Team Name]\".\n\nWe need to create a team charter to establish clarity and alignment from day one.\n\nGenerate a team charter template with the following sections, and provide guiding questions for each section to help my team fill it out.\n1.  **Mission & Purpose:** Why does this team exist? What is our unique contribution?\n2.  **Scope:** What is in our domain? What is explicitly out of our domain?\n3.  **Key Responsibilities & Deliverables:** What are we accountable for?\n4.  **Team Members & Roles:** Who is on the team and what are their roles?\n5.  **Ways of Working (Norms):** How will we communicate? How will we make decisions? What are our meeting cadences?\n6.  **Measures of Success:** How do we know if we are winning? (Our top 2-3 KPIs).\n\n**My inputs:**\n*   **Team Name:** [e.g., \"The AI Innovation Guild\"]\n*   **Initial Reason for Forming:** [e.g., \"To explore and prototype new AI features for our products\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When a new team is formed, or when an existing team is being redefined or re-chartered.",
+      "what_to_customize": [
+        "[Team Name]",
+        "[Initial Reason for Forming]"
+      ],
+      "tips": [
+        "Co-create the charter with the entire team in a workshop setting.",
+        "Keep it to a single page if possible.",
+        "Revisit and update the charter annually or when the team's mission changes."
+      ],
+      "common_mistakes": [
+        "The manager writes the charter alone and dictates it to the team.",
+        "The charter is too vague to be useful.",
+        "It's created once and then forgotten."
+      ],
+      "example_before": "Team members having different ideas about what the team is supposed to do.",
+      "example_with_prompt": "Generating a comprehensive template that forces a conversation about the most important aspects of team alignment.",
+      "example_result": "A structured document template. Under \"Scope\", it asks: \"What are the top 3 things we are responsible for? What are some things we might be asked to do but should say 'no' to?\"",
+      "related_prompt_ids": [
+        "sp-3"
+      ],
+      "view_count": 110,
+      "copy_count": 35
+    },
+    {
+      "id": "tc-8",
+      "title": "New Team Member Introduction",
+      "slug": "new-team-member-introduction",
+      "category": "team-communication",
+      "description": "Write a warm and informative email to introduce a new hire to the team and the company.",
+      "prompt_text": "You are a friendly and welcoming manager. A new team member, [New Hire's Name], is starting on [Start Date] in the role of [Role Title].\n\nI need to write an announcement email to introduce them to our team and key stakeholders.\n\nGenerate an introduction email that includes:\n1.  **A warm welcome:** Announce their arrival, role, and start date.\n2.  **Their background:** Briefly mention their previous company and key experience relevant to their new role.\n3.  **Their responsibilities:** What will they be working on initially?\n4.  **A fun fact:** Include a personal, non-work-related detail to help people connect.\n5.  **A call to action:** Encourage the team to reach out and welcome them.\n\n**My inputs:**\n*   **New Hire's Name:** [e.g., \"Maria Garcia\"]\n*   **Role Title:** [e.g., \"Senior Content Strategist\"]\n*   **Start Date:** [e.g., \"next Monday, October 23rd\"]\n*   **Background Info:** [e.g., \"She comes to us from HubSpot where she led content for their blog. She's an expert in SEO.\"]\n*   **Fun Fact:** [e.g., \"She is training for her first marathon.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 10,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "The week before or the morning a new employee starts.",
+      "what_to_customize": [
+        "[New Hire's Name]",
+        "[Role Title]",
+        "[Start Date]",
+        "[Background Info]",
+        "[Fun Fact]"
+      ],
+      "tips": [
+        "Get the new hire's permission before sharing their fun fact or background.",
+        "Send the email to your immediate team and any cross-functional partners they will be working with.",
+        "Set up a few introductory 1-on-1s for the new hire in their first week."
+      ],
+      "common_mistakes": [
+        "Forgetting to send an announcement at all.",
+        "Sending the announcement after the person has already been there for a week.",
+        "Not explaining what the new person will be working on."
+      ],
+      "example_before": "\"Everyone, this is [Name]. They start today.\"",
+      "example_with_prompt": "Crafting a warm, informative, and well-structured introduction that makes the new hire feel welcome.",
+      "example_result": "Subject: Welcome Maria Garcia to the Team! \"Hi Team, Please join me in giving a warm welcome to Maria Garcia, who is starting as our new Senior Content Strategist on Monday! Maria joins us from HubSpot, where she was an SEO and content expert. She will be focused on growing our blog audience. Fun fact: she's training for a marathon! Please reach out and say hello.\"",
+      "related_prompt_ids": [
+        "pmj-1"
+      ],
+      "view_count": 210,
+      "copy_count": 95
+    },
+    {
+      "id": "tc-9",
+      "title": "Summarizing Meeting Action Items",
+      "slug": "summarizing-meeting-action-items",
+      "category": "team-communication",
+      "description": "Turn messy meeting notes into a clear summary of decisions and action items.",
+      "prompt_text": "You are a highly organized project manager. I just finished a meeting and my notes are a mess.\n\nI need you to take my raw notes and turn them into a clean, concise follow-up email for all attendees.\n\nThe email should have two sections:\n1.  **Key Decisions:** A bulleted list of the most important decisions that were made.\n2.  **Action Items:** A table with three columns: \"Action Item\", \"Owner\", and \"Due Date\".\n\n**My inputs (raw notes):**\n[Paste your messy meeting notes here. e.g., \"Okay so we talked about the marketing campaign. John thinks we should use the 'Future is Now' tagline. Sarah is worried about the budget. We decided to go with John's idea. Sarah needs to check the budget by Friday. I need to send the design team the new tagline by tomorrow. The meeting was about the Q4 campaign.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "Within a few hours after a meeting ends to ensure alignment and accountability.",
+      "what_to_customize": [
+        "[Your messy meeting notes]"
+      ],
+      "tips": [
+        "Send the summary as a reply to the original meeting invitation so it's easy to find.",
+        "Read your summary out loud to check for clarity before sending.",
+        "If you missed capturing an owner or due date, it's okay to put \"TBD\" and ask for clarification."
+      ],
+      "common_mistakes": [
+        "Not sending a summary at all, leading to confusion about what was decided.",
+        "Sending the summary days later when everyone has forgotten the context.",
+        "The summary is just a transcript of the meeting, not a concise list of outcomes."
+      ],
+      "example_before": "Everyone leaves the meeting with a different understanding of the next steps.",
+      "example_with_prompt": "Instantly transforming chaotic notes into a clear, professional summary that drives action.",
+      "example_result": "Subject: Recap & Actions: Q4 Campaign Meeting\n\nHi Team,\n\nHere's a quick summary of our discussion today.\n\n**Key Decisions:**\n*   We have decided to move forward with the \"Future is Now\" tagline for the Q4 campaign.\n\n**Action Items:**\n| Action Item | Owner | Due Date |\n|---|---|---|\n| Finalize the budget for the new campaign tagline | Sarah | EOD Friday |\n| Send the final tagline to the design team | Me | EOD Tomorrow |",
+      "related_prompt_ids": [
+        "tc-2"
+      ],
+      "view_count": 195,
+      "copy_count": 85
+    },
+    {
+      "id": "tc-10",
+      "title": "Public Recognition & Kudos",
+      "slug": "public-recognition-kudos",
+      "category": "team-communication",
+      "description": "Write a specific and motivating kudos message for a team member in a public channel.",
+      "prompt_text": "You are an appreciative manager who loves to celebrate wins. I want to give a public \"kudos\" or \"shout-out\" to [Team Member Name] in our company's #kudos Slack channel.\n\nI want the message to be more meaningful than just \"good job.\"\n\nGenerate a short and impactful kudos message that highlights:\n1.  **The specific situation/project.**\n2.  **The positive behavior or action they took.**\n3.  **The impact it had on the team, customers, or project.**\n\n**My inputs:**\n*   **Team Member:** [e.g., \"David\"]\n*   **Their Action:** [e.g., \"He created a detailed technical document for our new API, even though it wasn't his direct responsibility.\"]\n*   **The Impact:** [e.g., \"It has saved our new hires at least a week of onboarding time and reduced confusion for our external partners.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 5,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When you witness a team member doing great work, helping a colleague, or embodying a company value.",
+      "what_to_customize": [
+        "[Team Member]",
+        "[Their Action]",
+        "[The Impact]"
+      ],
+      "tips": [
+        "Public recognition can be a powerful motivator for the whole team, not just the individual.",
+        "Encourage peer-to-peer kudos, not just manager-to-peer.",
+        "Be timely; give the kudos as soon as possible after the positive action."
+      ],
+      "common_mistakes": [
+        "Praise is too generic to be meaningful.",
+        "Only recognizing the most visible \"hero\" work.",
+        "Creating a culture where people only do things if they get public kudos."
+      ],
+      "example_before": "\"Props to David.\"",
+      "example_with_prompt": "Crafting a specific, heartfelt, and motivating message of recognition.",
+      "example_result": "Huge kudos to David! He took the initiative to write comprehensive documentation for our new API. This is already making a massive difference for our new hires and partners. Thanks for going above and beyond!",
+      "related_prompt_ids": [
+        "pm-5"
+      ],
+      "view_count": 250,
+      "copy_count": 115
+    },
+    {
+      "id": "ds-1",
+      "title": "Pre-Mortem Analysis",
+      "slug": "pre-mortem-analysis",
+      "category": "decision-support",
+      "description": "A prompt to run a \"pre-mortem\" exercise to identify potential risks before starting a project.",
+      "prompt_text": "You are a risk management consultant. I want to run a \"pre-mortem\" exercise for an upcoming project: [Project Name].\n\nThe project's goal is: [Project Goal].\n\nImagine it's six months from now, and the project has failed spectacularly. Your task is to generate a list of 5-7 plausible reasons *why* it failed. For each reason, describe a specific scenario. This will help my team anticipate and mitigate risks.\n\nThink about potential failures in these categories:\n- Technical (e.g., wrong technology choice, scalability issues)\n- People/Team (e.g., burnout, skill gaps, poor communication)\n- Process (e.g., unrealistic timeline, scope creep)\n- External (e.g., market changes, competitor actions)\n\n**My inputs:**\n*   **Project Name:** [e.g., The \"Odyssey\" App Rewrite]\n*   **Project Goal:** [e.g., To rebuild our mobile app from scratch with a new tech stack to improve performance and developer velocity]\n*   **Team Composition:** [e.g., 2 senior engineers, 3 mid-level, 1 designer]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "After a project has been greenlit but before development kicks off. It helps surface risks when everyone is still optimistic.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Project Goal]",
+        "[Team Composition]"
+      ],
+      "tips": [
+        "Run this exercise with your entire team to get diverse perspectives.",
+        "Frame it as a creative exercise, not a negative one.",
+        "Turn the identified risks into a risk mitigation plan."
+      ],
+      "common_mistakes": [
+        "Focusing only on obvious technical risks.",
+        "Blaming individuals instead of identifying systemic issues.",
+        "Not taking the identified risks seriously."
+      ],
+      "example_before": "\"What could go wrong? I guess the server could go down.\"",
+      "example_with_prompt": "Generating a detailed list of specific, plausible failure scenarios.",
+      "example_result": "1. **Scope Creep led to Burnout:** The marketing team requested \"just one more feature\" three times. We tried to accommodate them, the timeline slipped, and the team was working nights and weekends, leading to critical bugs in the final release.",
+      "related_prompt_ids": [
+        "ds-2"
+      ],
+      "view_count": 140,
+      "copy_count": 55
+    },
+    {
+      "id": "ds-2",
+      "title": "Decision-Making Framework (RAPID)",
+      "slug": "decision-making-framework-rapid",
+      "category": "decision-support",
+      "description": "Use the RAPID framework to clarify roles and responsibilities for a key decision.",
+      "prompt_text": "You are a management consultant who uses the RAPID framework to clarify decision-making. I need to make a key decision and want to avoid confusion and delays.\n\nThe decision to be made is: [The Decision].\n\nGenerate a template for me to fill out that assigns roles for this decision according to the RAPID framework:\n- **Recommend:** Who proposes the course of action?\n- **Agree:** Who must agree to the recommendation? (Veto power)\n- **Perform:** Who will execute the decision once it's made?\n- **Input:** Who provides input to the recommender?\n- **Decide:** Who has the final say and commits the organization to action?\n\nFor each role, provide a placeholder for the person's name/title and a brief description of their responsibility for this specific decision.\n\n**My inputs:**\n*   **The Decision:** [e.g., \"Which vendor to choose for our new CRM system\"]\n*   **Key Stakeholders:** [List of people involved, e.g., \"Me (Head of Marketing), Head of Sales, CTO, CFO\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "For complex decisions involving multiple stakeholders where ambiguity about roles could slow things down.",
+      "what_to_customize": [
+        "[The Decision]",
+        "[Key Stakeholders]"
+      ],
+      "tips": [
+        "Share the filled-out RAPID framework with all stakeholders to get their buy-in before the decision process starts.",
+        "The \"Decide\" role should be a single person."
+      ],
+      "common_mistakes": [
+        "Having too many people in the \"Agree\" role, which leads to gridlock.",
+        "Not clearly separating the \"Recommend\" and \"Decide\" roles.",
+        "Ignoring the \"Perform\" role."
+      ],
+      "example_before": "\"Let's just get everyone in a room and hash it out.\"",
+      "example_with_prompt": "Generating a clear, structured framework for roles.",
+      "example_result": "**Decision: Choose a new CRM vendor.**\n* **Recommend:** Head of Sales - Responsible for evaluating 3 vendors and proposing a winner.\n* **Agree:** CFO - Must sign off on the budget and contract terms.\n* **Input:** Marketing team, Sales reps - Will provide feedback on usability during demos.\n* **Decide:** Me (Head of Marketing) - Makes the final call.",
+      "related_prompt_ids": [
+        "ds-1"
+      ],
+      "view_count": 220,
+      "copy_count": 80
+    },
+    {
+      "id": "ds-3",
+      "title": "Cost-Benefit Analysis",
+      "slug": "cost-benefit-analysis",
+      "category": "decision-support",
+      "description": "A structured way to weigh the pros and cons of a decision by evaluating costs and benefits.",
+      "prompt_text": "You are a financial analyst. I need to make a decision about [Decision to be Made] and need to present a clear cost-benefit analysis.\n\nGenerate a structured analysis document. For both Costs and Benefits, break them down into \"Tangible\" (quantifiable in money) and \"Intangible\" (hard to quantify) categories. Provide a template with example items that I can adapt.\n\nThe output should be a markdown document with four sections:\n1.  **Tangible Costs:** (e.g., software licenses, training hours, new hires)\n2.  **Intangible Costs:** (e.g., disruption to team workflow, dip in morale during transition)\n3.  **Tangible Benefits:** (e.g., increased revenue, saved person-hours, reduced error rates)\n4.  **Intangible Benefits:** (e.g., improved team morale, better brand perception, increased innovation)\n\n**My inputs:**\n*   **Decision to be Made:** [e.g., \"Migrating our customer support platform from Zendesk to Intercom\"]\n*   **Known factors:** [e.g., \"Intercom costs $5,000 more per year. It is expected to save each support agent 2 hours per week. Agents are excited about the new tool.\" ]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When evaluating a decision with significant financial or resource implications, such as purchasing new software or launching a new project.",
+      "what_to_customize": [
+        "[Decision to be Made]",
+        "[Known factors]"
+      ],
+      "tips": [
+        "Be as specific as possible when quantifying tangible costs and benefits.",
+        "Don't dismiss intangible factors; they can often be the most important part of a decision.",
+        "Involve different people (e.g., from finance, engineering) to get a more accurate picture."
+      ],
+      "common_mistakes": [
+        "Only considering the immediate, obvious costs.",
+        "Ignoring the intangible costs like team disruption.",
+        "Inflating the potential benefits to make the decision look better."
+      ],
+      "example_before": "\"Is this new tool worth it?\"",
+      "example_with_prompt": "Creating a comprehensive and balanced analysis of a decision's true costs and benefits.",
+      "example_result": "**Tangible Costs:** - $5,000 annual increase in software licensing fees. - Estimated 40 person-hours for data migration and setup. **Intangible Benefits:** - Improved agent morale and reduced burnout. - Better customer experience with a modern chat tool.",
+      "related_prompt_ids": [
+        "ds-9",
+        "sp-9"
+      ],
+      "view_count": 155,
+      "copy_count": 45
+    },
+    {
+      "id": "ds-4",
+      "title": "\"5 Whys\" Root Cause Analysis",
+      "slug": "5-whys-root-cause-analysis",
+      "category": "decision-support",
+      "description": "A prompt to guide you through the \"5 Whys\" technique to uncover the root cause of a problem.",
+      "prompt_text": "You are a process improvement expert. A problem has occurred, and I want to use the \"5 Whys\" technique to understand its root cause, not just the symptoms.\n\nThe problem is: [The Problem].\n\nGuide me through a \"5 Whys\" analysis. Start by asking \"Why did [The Problem] happen?\". Then, for each answer I give, ask \"Why?\" again, for a total of five times. This will create a chain of causality that leads to the root cause.\n\nLet's begin. Why did **[The Problem]** happen?\n\n**My inputs:**\n*   **The Problem:** [e.g., \"The website was down for an hour this morning.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "After an incident, bug, or failure, to ensure you are solving the core problem and not just a surface-level symptom.",
+      "what_to_customize": [
+        "[The Problem]"
+      ],
+      "tips": [
+        "The \"5\" is a guideline; you might find the root cause in 3 whys, or it might take 7.",
+        "The goal is to find a process problem, not to blame a person.",
+        "Involve the people closest to the work in this analysis."
+      ],
+      "common_mistakes": [
+        "Stopping the analysis too early.",
+        "The process turns into blaming an individual.",
+        "The \"root cause\" identified is still a symptom."
+      ],
+      "example_before": "\"The website went down because the server crashed.\"",
+      "example_with_prompt": "Engaging in a guided, iterative questioning process to dig deeper into a problem.",
+      "example_result": "1. **Why was the site down?** A database server ran out of memory.\n2. **Why did it run out of memory?** A background job consumed too many resources.\n3. **Why did the job do that?** It was processing a huge amount of data from an un-throttled API.\n4. **Why was the API un-throttled?** The rate-limiting feature was turned off during a previous incident and never re-enabled.\n5. **Why was it not re-enabled?** There was no checklist for post-incident recovery. (This is the root cause - a process problem).",
+      "related_prompt_ids": [
+        "ds-1",
+        "pmj-7"
+      ],
+      "view_count": 170,
+      "copy_count": 75
+    },
+    {
+      "id": "ds-5",
+      "title": "Eisenhower Matrix for Task Prioritization",
+      "slug": "eisenhower-matrix-prioritization",
+      "category": "decision-support",
+      "description": "Categorize your to-do list into an Eisenhower Matrix to focus on what's truly important.",
+      "prompt_text": "You are a productivity coach. My to-do list is overwhelming, and I'm struggling to prioritize.\n\nI want to use the Eisenhower Matrix to categorize my tasks. Please take my list of tasks and sort them into the four quadrants:\n1.  **Urgent & Important (Do First):** Crises, deadlines, critical problems.\n2.  **Not Urgent & Important (Schedule):** Relationship building, long-term planning, new opportunities.\n3.  **Urgent & Not Important (Delegate):** Some meetings, routine tasks, other people's priorities.\n4.  **Not Urgent & Not Important (Delete):** Time-wasters, distractions.\n\n**My inputs (task list):**\n[Paste your to-do list here. e.g.,\n- \"Finish the presentation for Friday's meeting\"\n- \"Answer my emails\"\n- \"Plan the team offsite for next quarter\"\n- \"Fix the bug in the login page\"\n- \"Read that interesting industry article\"\n- \"Help John with his slides\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When you have a long to-do list and need to quickly identify what to focus on, what to delegate, and what to ignore.",
+      "what_to_customize": [
+        "[Your to-do list]"
+      ],
+      "tips": [
+        "Be honest about what is truly important versus just urgent.",
+        "Spend most of your time in the \"Not Urgent & Important\" quadrant to be effective, not just busy.",
+        "Review your matrix at the start of each day or week."
+      ],
+      "common_mistakes": [
+        "Living entirely in the \"Urgent & Important\" quadrant (firefighting).",
+        "Letting \"Urgent & Not Important\" tasks dictate your day.",
+        "Being unwilling to delegate or delete tasks."
+      ],
+      "example_before": "A single, long, overwhelming list of tasks.",
+      "example_with_prompt": "Automatically sorting a chaotic to-do list into a clear, actionable prioritization framework.",
+      "example_result": "**Urgent & Important (Do First):**\n- Finish the presentation for Friday's meeting\n- Fix the bug in the login page\n**Not Urgent & Important (Schedule):**\n- Plan the team offsite for next quarter\n**Urgent & Not Important (Delegate):**\n- Help John with his slides\n**Not Urgent & Not Important (Delete):**\n- Read that interesting industry article",
+      "related_prompt_ids": [
+        "ds-9"
+      ],
+      "view_count": 210,
+      "copy_count": 90
+    },
+    {
+      "id": "ds-6",
+      "title": "Creating a Decision Log",
+      "slug": "creating-a-decision-log",
+      "category": "decision-support",
+      "description": "Document a key decision to provide clarity, context, and a record for the future.",
+      "prompt_text": "You are an experienced team lead who values clear communication. My team just made a key decision, and I want to document it in a \"decision log\" to avoid future confusion.\n\nThe decision was: [The Decision That Was Made].\n\nGenerate a decision log entry based on my inputs. The entry should be a markdown document with the following sections:\n1.  **Decision:** The final decision, stated clearly.\n2.  **Date:** The date the decision was made.\n3.  **Status:** (e.g., Decided, In Progress, Implemented)\n4.  **Owners:** Who is responsible for this decision? (Using the RAPID framework is a good idea here: Recommend, Agree, Input, Decide, Perform).\n5.  **Context & Problem:** What was the problem or question we were trying to answer?\n6.  **Options Considered:** A brief list of the other options that were discussed.\n7.  **Rationale:** Why did we choose this option over the others? What were the key trade-offs?\n\n**My inputs:**\n*   **The Decision:** [e.g., \"We will use TypeScript for all new front-end projects.\"]\n*   **The \"Why\":** [e.g., \"To improve code quality and reduce bugs, despite a steeper learning curve for some team members.\"]\n*   **Other options considered:** [e.g., \"Continue using JavaScript\", \"Use Flow\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "After any non-trivial decision is made, especially those that are complex, controversial, or have long-term consequences.",
+      "what_to_customize": [
+        "[The Decision That Was Made]",
+        "[The \"Why\"]",
+        "[Other options considered]"
+      ],
+      "tips": [
+        "Keep the decision log in a central, accessible place like a team wiki.",
+        "Write the log entry as soon as possible after the decision is made.",
+        "This log is invaluable for onboarding new team members."
+      ],
+      "common_mistakes": [
+        "Not documenting decisions at all.",
+        "The rationale is not captured, so people re-litigate the decision months later.",
+        "The log is hard to find or not kept up to date."
+      ],
+      "example_before": "Six months later, a new team member asks \"Why did we decide to do it this way?\" and nobody remembers.",
+      "example_with_prompt": "Creating a clear, comprehensive, and durable record of a decision, its context, and its rationale.",
+      "example_result": "A markdown document titled \"Decision Log: TypeScript for New Projects\". Under \"Rationale\", it says: \"We chose TypeScript over plain JavaScript because the benefits of static typing for catching errors early outweigh the short-term cost of training. Flow was considered but has less community support and a smaller ecosystem.\"",
+      "related_prompt_ids": [
+        "ds-2"
+      ],
+      "view_count": 130,
+      "copy_count": 40
+    },
+    {
+      "id": "ds-7",
+      "title": "Role-Playing a Difficult Conversation",
+      "slug": "role-playing-a-difficult-conversation",
+      "category": "decision-support",
+      "description": "Prepare for a high-stakes conversation by role-playing it with an AI.",
+      "prompt_text": "You are a communications and negotiation coach. I need to prepare for a difficult conversation with [Person's Name/Role].\n\nThe topic is: [Topic of Conversation].\nMy desired outcome is: [Your Desired Outcome].\n\nI want you to play the role of [Person's Name/Role]. I will start the conversation, and you will respond as you believe they would, based on the context I provide. Ask clarifying questions, raise objections, and challenge my points so I can practice.\n\nLet's begin. I will go first.\n\n**My inputs:**\n*   **Person/Role to play:** [e.g., \"A senior engineer on my team who is resistant to adopting new processes\"]\n*   **Context:** [e.g., \"Their name is John. He is highly respected but can be cynical about 'management fads'. He believes our current process works fine.\"]\n*   **My Goal:** [e.g., \"To get his buy-in to trial a new code review process for two weeks.\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "Before any high-stakes conversation, such as negotiating a deadline, delivering difficult feedback, or asking for resources.",
+      "what_to_customize": [
+        "[Person's Name/Role]",
+        "[Topic of Conversation]",
+        "[Your Desired Outcome]",
+        "[Context]"
+      ],
+      "tips": [
+        "Try out different opening lines to see what feels most natural.",
+        "Pay attention to how the AI's responses make you feel; this can help you anticipate your own emotional reactions.",
+        "After the role-play, ask the AI for feedback on your approach."
+      ],
+      "common_mistakes": [
+        "Rehearsing only what you will say, not how you will react to what they say.",
+        "Assuming the conversation will go exactly as you planned.",
+        "Getting defensive during the role-play."
+      ],
+      "example_before": "Walking into a difficult conversation unprepared and getting flustered.",
+      "example_with_prompt": "Simulating the conversation in a safe environment to build confidence, refine talking points, and anticipate objections.",
+      "example_result": "A back-and-forth dialogue. You: \"Hi John, I wanted to talk about our code review process.\" AI as John: \"What about it? It works fine. We get code out the door.\" You: \"I agree it works, but I think we can make it even better. I've seen some inconsistencies...\"",
+      "related_prompt_ids": [
+        "pm-1",
+        "pm-7"
+      ],
+      "view_count": 115,
+      "copy_count": 30
+    },
+    {
+      "id": "ds-8",
+      "title": "\"Even Over\" Statements to Clarify Principles",
+      "slug": "even-over-statements",
+      "category": "decision-support",
+      "description": "A prompt to create \"Even Over\" statements to clarify and communicate your team's guiding principles and priorities.",
+      "prompt_text": "You are a strategy consultant. I want to define a set of guiding principles for my team, the [Team Name], using the \"Even Over\" format.\n\nThis format clarifies priorities by forcing a choice between two good things. For example: \"Speed of delivery even over perfection.\"\n\nGenerate a list of 5 \"Even Over\" statements that would be relevant for my team, based on our function. For each statement, provide a brief explanation of what it means in practice.\n\n**My inputs:**\n*   **Team Name:** [e.g., The \"Growth Marketing\" Team]\n*   **Team's Goal:** [e.g., \"To acquire new customers as quickly and efficiently as possible.\"]\n*   **Known Tensions:** [e.g., \"We often debate whether to run a quick, scrappy experiment or a slower, more polished campaign.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When forming a new team, kicking off a new project, or when you notice the team is consistently struggling with the same trade-off decisions.",
+      "what_to_customize": [
+        "[Team Name]",
+        "[Team's Goal]",
+        "[Known Tensions]"
+      ],
+      "tips": [
+        "Workshop these statements with your team to get buy-in.",
+        "These are not absolute rules, but defaults. They clarify which way you should lean when things are ambiguous.",
+        "Post these statements in a visible place."
+      ],
+      "common_mistakes": [
+        "Choosing two things that are not in tension (e.g., \"Excellence even over mediocrity\").",
+        "The statements are too abstract to be useful in day-to-day work.",
+        "The team doesn't actually agree with the principles."
+      ],
+      "example_before": "Team members are misaligned, constantly re-litigating the same philosophical debates.",
+      "example_with_prompt": "Creating a set of clear, memorable principles that make day-to-day decision-making faster and more consistent.",
+      "example_result": "1. **Learning velocity even over campaign perfection.** (Means we prefer to launch a scrappy experiment this week to learn something, rather than spending a month on a perfect campaign.)\n2. **Measurable impact even over creative awards.** (Means we judge our work by the numbers it produces, not by how creative or clever it seems.)",
+      "related_prompt_ids": [
+        "tc-7"
+      ],
+      "view_count": 90,
+      "copy_count": 25
+    },
+    {
+      "id": "ds-9",
+      "title": "Weighted Pros and Cons List",
+      "slug": "weighted-pros-and-cons-list",
+      "category": "decision-support",
+      "description": "Go beyond a simple pros and cons list by adding weights to each factor for a more quantitative decision.",
+      "prompt_text": "You are a rational decision-making expert. I'm trying to make a decision between [Option A] and [Option B]. A simple pros and cons list isn't helping because not all factors are equally important.\n\nI want to use a weighted pros and cons analysis. Please guide me through it.\n\nFirst, help me brainstorm a list of 5-7 decision criteria. These are the factors that matter to me (e.g., cost, ease of use, scalability).\n\nNext, I will assign a \"weight\" to each criterion (e.g., from 1 to 5, where 5 is most important).\n\nThen, we will score Option A and Option B against each criterion (e.g., from 1 to 10).\n\nFinally, you will calculate the total weighted score for each option and declare a winner.\n\nLet's start. Based on my decision, what are some key criteria I should consider?\n\n**My inputs:**\n*   **Decision:** \"Should I hire a freelancer or a full-time employee for our design needs?\"\n*   **Context:** \"We are a startup with a limited budget but growing design needs.\"",
+      "complexity": "advanced",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "For complex decisions with multiple competing factors, where you want to apply a more rigorous and quantitative approach.",
+      "what_to_customize": [
+        "[Decision]",
+        "[Context]"
+      ],
+      "tips": [
+        "Be honest with your weighting and scoring.",
+        "This is a tool to clarify your own thinking; it's not a substitute for judgment.",
+        "Involve another person to challenge your weights and scores."
+      ],
+      "common_mistakes": [
+        "The criteria are too vague.",
+        "The weighting doesn't reflect your true priorities.",
+        "You get a result you don't like and ignore the model completely."
+      ],
+      "example_before": "A gut feeling that is hard to explain or justify.",
+      "example_with_prompt": "A guided process that structures a complex decision, clarifies priorities, and provides a quantitative justification for the final choice.",
+      "example_result": "**Decision Criteria:**\n1.  **Cost:** (Weight: 5)\n2.  **Long-term commitment:** (Weight: 3)\n3.  **Speed to hire:** (Weight: 4)\n... After scoring ...\n**Results:**\n- Freelancer Total Score: 85\n- Full-time Employee Total Score: 72\n**Conclusion:** Based on this analysis, hiring a freelancer is the preferred option, primarily due to the high importance of cost and speed.",
+      "related_prompt_ids": [
+        "ds-3"
+      ],
+      "view_count": 145,
+      "copy_count": 50
+    },
+    {
+      "id": "ds-10",
+      "title": "Synthesizing User Interview Feedback",
+      "slug": "synthesizing-user-interview-feedback",
+      "category": "decision-support",
+      "description": "Turn raw notes from multiple user interviews into a summary of key themes and actionable insights.",
+      "prompt_text": "You are a user research expert. I have just completed several user interviews about [Product/Feature], and my notes are a collection of quotes and observations.\n\nI need you to synthesize these raw notes into a concise, actionable summary.\n\nTake my notes and organize them into the following sections:\n1.  **Executive Summary:** 2-3 sentences summarizing the most important finding.\n2.  **Key Themes:** Identify 3-5 recurring themes or patterns from the interviews. For each theme, include 2-3 supporting quotes from the notes.\n3.  **Actionable Insights:** For each theme, what is a concrete action our product or design team could take?\n4.  **Surprising Findings:** Was there anything that came up that we didn't expect?\n\n**My inputs (raw interview notes):**\n[Paste your raw notes here. e.g.,\n- \"User A: 'I couldn't find the save button, it was really frustrating.'\n- User B: 'I love how colorful the dashboard is.'\n- User A: 'I wish I could share my results with my team.'\n- User C: 'The save button should be at the top, not the bottom.'\n- User B: 'I don't trust it enough to enter my real data yet.'\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 40,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "After conducting user research, customer feedback calls, or usability tests, to make sense of qualitative data.",
+      "what_to_customize": [
+        "[Product/Feature]",
+        "[Raw interview notes]"
+      ],
+      "tips": [
+        "The quality of the output depends on the quality of the input notes.",
+        "Share this summary with your entire team to build empathy for the user.",
+        "Use the direct quotes to make the feedback more powerful and memorable."
+      ],
+      "common_mistakes": [
+        "Simply listing what each user said without identifying patterns.",
+        "The summary lacks clear, actionable next steps.",
+        "Ignoring feedback that contradicts your own assumptions."
+      ],
+      "example_before": "A long document of interview transcripts that no one has time to read.",
+      "example_with_prompt": "Transforming messy qualitative data into a structured report with clear themes and actions.",
+      "example_result": "**Key Themes:**\n1.  **Poor discoverability of core actions:** Users struggled to find the \"save\" button.\n    - Quote: \"I couldn't find the save button, it was really frustrating.\"\n    - Quote: \"The save button should be at the top, not the bottom.\"\n**Actionable Insight:**\n- Redesign the main navigation to make the \"Save\" action a primary, persistent button.",
+      "related_prompt_ids": [
+        "sp-6"
+      ],
+      "view_count": 120,
+      "copy_count": 35
+    },
+    {
+      "id": "pmj-1",
+      "title": "Project Kick-off Checklist",
+      "slug": "project-kick-off-checklist",
+      "category": "project-management",
+      "description": "Generate a comprehensive checklist for a project kick-off meeting.",
+      "prompt_text": "You are a senior project manager. I am preparing for the kick-off meeting of a new project called \"[Project Name]\".\n\nThe goal of the meeting is to align the entire team and stakeholders on the project's objectives, scope, and plan.\n\nGenerate a detailed checklist of topics to cover and questions to answer during the kick-off meeting. Organize the checklist into logical sections like:\n1.  Introductions & Context\n2.  Project Goals & Vision\n3.  Scope & Deliverables\n4.  Roles & Responsibilities\n5.  Timeline & Milestones\n6.  Communication Plan\n7.  Risks & Assumptions\n8.  Next Steps\n\nFor each section, list 3-5 key items or questions.\n\n**My inputs:**\n*   **Project Name:** [e.g., Q4 Website Redesign]\n*   **Project Goal:** [e.g., To launch a redesigned homepage by Dec 1st to improve user engagement]",
+      "complexity": "beginner",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "Before starting any new project with a team of two or more people.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Project Goal]"
+      ],
+      "tips": [
+        "Create a slide deck based on this checklist for the meeting.",
+        "Assign someone to take notes and document all decisions made.",
+        "Keep the meeting as interactive as possible."
+      ],
+      "common_mistakes": [
+        "Skipping the kick-off meeting entirely.",
+        "Not clearly defining what is \"out of scope\".",
+        "Failing to establish a clear communication plan."
+      ],
+      "example_before": "\"Let's just start coding and figure it out as we go.\"",
+      "example_with_prompt": "Generating a structured plan to ensure alignment from day one.",
+      "example_result": "A checklist including items like: \"Scope - What are the must-have features for V1? What is explicitly not included?\" and \"Roles - Who is the project sponsor? Who is the DRI for each major workstream?\"",
+      "related_prompt_ids": [
+        "pmj-2"
+      ],
+      "view_count": 175,
+      "copy_count": 68
+    },
+    {
+      "id": "pmj-2",
+      "title": "Agile Retrospective (Start, Stop, Continue)",
+      "slug": "agile-retrospective-start-stop-continue",
+      "category": "project-management",
+      "description": "Facilitate a \"Start, Stop, Continue\" retrospective to improve team processes.",
+      "prompt_text": "You are an agile coach. I am a manager who wants to facilitate a retrospective for my team after the completion of [Project or Sprint Name].\n\nI want to use the \"Start, Stop, Continue\" framework.\n\nGenerate a set of probing questions for me to ask the team for each of the three categories:\n- **Start:** What are some new things we should start doing to improve?\n- **Stop:** What are we doing that is inefficient, wasteful, or not working well that we should stop?\n- **Continue:** What is working well that we should continue doing?\n\nProvide 3-4 open-ended questions for each category to spark a thoughtful discussion. The goal is to identify actionable improvements for our next work cycle.\n\n**My inputs:**\n*   **Project/Sprint Name:** [e.g., The \"Phoenix\" feature launch]\n*   **Team Context:** [e.g., We struggled with cross-functional communication and had several last-minute changes.]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "At the end of a project, sprint, or any significant work cycle to reflect on the process and identify improvements.",
+      "what_to_customize": [
+        "[Project or Sprint Name]",
+        "[Team Context]"
+      ],
+      "tips": [
+        "Create a psychologically safe environment where team members feel comfortable being honest.",
+        "Focus on processes, not people.",
+        "Ensure the output is a list of concrete action items with owners."
+      ],
+      "common_mistakes": [
+        "The session turns into a blame game.",
+        "The discussion is too general and not actionable.",
+        "No follow-up on the action items from the retrospective."
+      ],
+      "example_before": "\"So, how did everyone feel about that sprint?\"",
+      "example_with_prompt": "Generating specific questions to guide a structured and productive conversation.",
+      "example_result": "For \"Stop\": \"What was the biggest time-waster during this sprint? If you could eliminate one meeting from your calendar, which would it be and why?\"",
+      "related_prompt_ids": [
+        "pmj-1"
+      ],
+      "view_count": 240,
+      "copy_count": 95
+    },
+    {
+      "id": "pmj-3",
+      "title": "Project Communication Plan",
+      "slug": "project-communication-plan",
+      "category": "project-management",
+      "description": "Create a plan to keep all project stakeholders informed and engaged.",
+      "prompt_text": "You are a senior program manager. I need to create a communication plan for my project, [Project Name].\n\nThe goal is to ensure that all stakeholders receive the right information at the right time.\n\nGenerate a communication plan as a markdown table. The table should have the following columns:\n- **What:** The type of communication (e.g., Weekly Update, Steering Committee Deck).\n- **Audience:** Who receives this communication?\n- **Frequency:** How often is it sent?\n- **Channel:** How is it delivered (e.g., Email, Slack, Meeting)?\n- **Owner:** Who is responsible for creating and sending it?\n\nProvide a few example rows based on a typical software project that I can then customize.\n\n**My inputs:**\n*   **Project Name:** [e.g., \"The Q1 Customer Portal Launch\"]\n*   **Key Stakeholders:** [e.g., \"Project Team\", \"Senior Leadership\", \"Sales Team\", \"All Employees\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "At the beginning of any project with multiple stakeholders to proactively manage communication.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Key Stakeholders]"
+      ],
+      "tips": [
+        "Get buy-in on this plan from your key stakeholders.",
+        "It's better to over-communicate than to under-communicate.",
+        "Link to a single source of truth (like a project brief) in your communications whenever possible."
+      ],
+      "common_mistakes": [
+        "Using a one-size-fits-all approach to communication.",
+        "Forgetting to include a key stakeholder group.",
+        "The communication plan is created but not followed."
+      ],
+      "example_before": "Sending ad-hoc updates to different people whenever they ask.",
+      "example_with_prompt": "Creating a structured, strategic plan for keeping everyone in the loop.",
+      "example_result": "| What | Audience | Frequency | Channel | Owner |\n|---|---|---|---|---|\n| Project Status Update | Project Team, Senior Leadership | Weekly | Email | Project Manager |\n| Project Demo | Project Team, Sales Team | Bi-weekly | Meeting | Engineering Lead |\n| Launch Announcement | All Employees | Once | Slack/Email | Marketing Manager |",
+      "related_prompt_ids": [
+        "sm-2",
+        "tc-3"
+      ],
+      "view_count": 140,
+      "copy_count": 50
+    },
+    {
+      "id": "pmj-4",
+      "title": "Risk Register & Mitigation Plan",
+      "slug": "risk-register-mitigation-plan",
+      "category": "project-management",
+      "description": "Identify potential project risks and plan how to address them.",
+      "prompt_text": "You are a seasoned project manager with a knack for sniffing out problems before they happen. For my project, [Project Name], I want to create a risk register.\n\nGenerate a risk register as a markdown table with the following columns:\n- **Risk Description:** A clear statement of the potential problem.\n- **Likelihood:** (High, Medium, Low) - How likely is it to happen?\n- **Impact:** (High, Medium, Low) - If it happens, how bad will it be?\n- **Owner:** Who is responsible for monitoring this risk?\n- **Mitigation Plan:** What steps will we take to reduce the likelihood or impact of this risk?\n\nGenerate 2-3 example risks for a typical project that I can use as a starting point.\n\n**My inputs:**\n*   **Project Name:** [e.g., \"Migrating our database from Postgres to Spanner\"]\n*   **Context:** [e.g., \"This is a complex, 3-month project with a hard deadline.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "During the planning phase of a project, and to review and update it at regular project check-ins.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Context]"
+      ],
+      "tips": [
+        "Use a pre-mortem exercise (see prompt ds-1) to brainstorm potential risks.",
+        "The goal is not to eliminate all risk, but to make informed decisions.",
+        "Assign an owner to each significant risk."
+      ],
+      "common_mistakes": [
+        "The risk register is created at the start of the project and never looked at again.",
+        "The mitigation plans are too vague (\"we will be careful\").",
+        "Only technical risks are considered, ignoring people or process risks."
+      ],
+      "example_before": "Hoping for the best and not thinking about what could go wrong.",
+      "example_with_prompt": "Creating a structured way to identify, assess, and proactively manage project risks.",
+      "example_result": "| Risk Description | Likelihood | Impact | Owner | Mitigation Plan |\n|---|---|---|---|---|\n| Unexpected data corruption during migration. | Medium | High | Engineering Lead | Perform multiple trial migrations in a staging environment. Develop a rollback plan. |\n| Key team member leaves mid-project. | Low | High | Manager | Document all critical processes. Ensure knowledge is shared between at least two people. |",
+      "related_prompt_ids": [
+        "ds-1"
+      ],
+      "view_count": 160,
+      "copy_count": 65
+    },
+    {
+      "id": "pmj-5",
+      "title": "Defining a Minimum Viable Product (MVP)",
+      "slug": "defining-a-minimum-viable-product-mvp",
+      "category": "project-management",
+      "description": "Clarify the smallest possible version of a product that can be launched to get validated learning.",
+      "prompt_text": "You are a product management coach. My team is planning to build a new product, [Product Idea], but we are struggling with scope. We want to define a true Minimum Viable Product (MVP).\n\nAn MVP is the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least effort.\n\nGuide me through defining our MVP by asking me a series of questions:\n1.  **The Core Problem:** What is the #1 problem we are trying to solve for our target user?\n2.  **The Target User:** Who are we solving this for? Be specific.\n3.  **The Core Workflow:** What is the single, critical path a user needs to take to solve that problem?\n4.  **The \"V\" (Viable):** What is the absolute minimum set of features required to make this workflow functional and provide some value? This is the \"What's In\" list.\n5.  **The \"M\" (Minimum):** What are all the features we can cut out for the first version? This is the \"What's Out\" list.\n\nStart by asking me about the core problem.\n\n**My inputs:**\n*   **Product Idea:** [e.g., \"A mobile app that helps people find and book local tennis courts.\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 35,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "In the early stages of a new product or major feature development to prevent scope creep and focus on learning.",
+      "what_to_customize": [
+        "[Product Idea]"
+      ],
+      "tips": [
+        "The \"M\" in MVP is the most important and hardest part.",
+        "If the MVP doesn't feel slightly embarrassing, you probably included too much.",
+        "The goal of the first launch is to learn, not to have a perfect product."
+      ],
+      "common_mistakes": [
+        "The \"MVP\" is just the entire product with a few features removed.",
+        "It's not actually \"Viable\" - it's so minimal that it doesn't solve the core problem for anyone.",
+        "The team is not prepared to learn and iterate after the MVP launch."
+      ],
+      "example_before": "A feature list that is a mile long for version 1.",
+      "example_with_prompt": "A structured, Socratic process that forces you to ruthlessly prioritize and focus on the core user problem.",
+      "example_result": "MVP Definition: In: User can search for courts by location and time, see availability, and book a court. Out: User profiles, ratings, saving favorite courts, paying in the app.",
+      "related_prompt_ids": [
+        "sp-8"
+      ],
+      "view_count": 190,
+      "copy_count": 80
+    },
+    {
+      "id": "pmj-6",
+      "title": "Writing Effective User Stories",
+      "slug": "writing-effective-user-stories",
+      "category": "project-management",
+      "description": "Turn a feature idea into a well-formed user story with clear acceptance criteria.",
+      "prompt_text": "You are an Agile coach. I need help writing a user story for a feature we are planning.\n\nA good user story follows the format: \"As a [type of user], I want [an action] so that [a benefit].\" It should also have clear, testable acceptance criteria.\n\nTake my feature idea and turn it into a well-formed user story.\n\n**My inputs:**\n*   **Feature Idea:** [e.g., \"Users should be able to reset their password if they forget it.\"]\n*   **User type:** [e.g., \"a registered user\"]\n*   **Benefit:** [e.g., \"so I can get back into my account without contacting support.\" ]\n*   **Acceptance Criteria (draft):** [e.g., \"User clicks 'forgot password', enters email, gets a link, creates a new password.\" ]",
+      "complexity": "beginner",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When populating your product backlog with work for the development team.",
+      "what_to_customize": [
+        "[Feature Idea]",
+        "[User type]",
+        "[Benefit]",
+        "[Acceptance Criteria (draft)]"
+      ],
+      "tips": [
+        "Keep user stories small enough to be completed in a single sprint.",
+        "The \"so that\" part is crucial for providing context to the development team.",
+        "Acceptance criteria should be written from the user's perspective and be unambiguous."
+      ],
+      "common_mistakes": [
+        "The story is written from the system's perspective (\"The system shall...\").",
+        "The acceptance criteria are missing or vague.",
+        "The story is too large (it's an \"epic,\" not a \"story\")."
+      ],
+      "example_before": "A ticket in Jira that just says \"password reset\".",
+      "example_with_prompt": "Creating a well-structured story that is ready for development, with a clear user focus and testable criteria.",
+      "example_result": "**User Story:** As a registered user, I want to reset my password so that I can regain access to my account.\n\n**Acceptance Criteria:**\n- Given I am on the login page, when I click the \"Forgot Password\" link, then I am taken to a password reset page.\n- Given I am on the password reset page, when I enter my registered email and click \"Submit\", then I see a confirmation message.\n- Given I have received a password reset email, when I click the link, then I am taken to a page where I can enter and confirm a new password.",
+      "related_prompt_ids": [
+        "pmj-10"
+      ],
+      "view_count": 180,
+      "copy_count": 75
+    },
+    {
+      "id": "pmj-7",
+      "title": "Project Post-Mortem Report",
+      "slug": "project-post-mortem-report",
+      "category": "project-management",
+      "description": "Structure a report to analyze a completed project, capturing lessons learned for the future.",
+      "prompt_text": "You are a senior program manager. My team has just completed [Project Name], and I need to write a post-mortem report to capture what we learned.\n\nThe goal is to analyze the project honestly to improve our processes for the future, not to assign blame.\n\nGenerate a post-mortem report template with the following sections:\n1.  **Project Summary:** What was the project, and what were the goals?\n2.  **Outcomes:** Did we meet our goals? What were the final results (with metrics)?\n3.  **What Went Well:** What were our biggest successes? What should we do again?\n4.  **What Didn't Go Well:** What were our biggest challenges or failures?\n5.  **Lessons Learned & Action Items:** What are the top 2-3 key takeaways? For each, define a concrete action item to improve our process going forward.\n\n**My inputs (raw notes):**\n*   **Project Name:** [e.g., \"The 2023 Re-branding Initiative\"]\n*   **Goals:** [e.g., \"Launch the new brand and website by September 1st.\"]\n*   **Notes:** [e.g., \"We launched on time. The new website looks great. But the engineering team was totally burned out from all the last-minute changes from marketing. Communication between design and engineering was a problem.\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "After a major project is completed, regardless of whether it was a success or a failure.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Goals]",
+        "[Notes]"
+      ],
+      "tips": [
+        "Involve the whole team in gathering input for the post-mortem.",
+        "Focus on process and systems, not on blaming individuals.",
+        "The \"Action Items\" section is the most important part of the document."
+      ],
+      "common_mistakes": [
+        "The post-mortem turns into a blame session.",
+        "The report is a \"watermelon project\" - green on the outside, but red on the inside (it looks successful, but everyone was miserable).",
+        "No concrete action items are generated, so the same mistakes are repeated."
+      ],
+      "example_before": "The team just moves on to the next project without ever talking about what they learned from the last one.",
+      "example_with_prompt": "Transforming messy notes and feelings about a project into a structured, professional report that drives real process improvement.",
+      "example_result": "**What Didn't Go Well:**\n- **Last-minute changes:** We had multiple large design changes requested in the final week, which caused significant rework and team burnout.\n**Lessons Learned & Action Items:**\n- **Lesson:** Our process for handling design changes is broken.\n- **Action Item:** Institute a design freeze two weeks before any future launch deadline. Owner: Project Manager.",
+      "related_prompt_ids": [
+        "ds-4",
+        "pmj-2"
+      ],
+      "view_count": 125,
+      "copy_count": 40
+    },
+    {
+      "id": "pmj-8",
+      "title": "High-Level Project Timeline (Gantt)",
+      "slug": "high-level-project-timeline-gantt",
+      "category": "project-management",
+      "description": "Generate a high-level project plan with phases and dependencies, suitable for a Gantt chart.",
+      "prompt_text": "You are a project management software. I need to create a high-level timeline for a new project, [Project Name].\n\nThe project involves several phases, and I want to visualize them in a way that would be suitable for a Gantt chart.\n\nBased on my list of major workstreams, generate a project plan with start and end dates for each phase. Assume today's date is [Today's Date]. The output should be a markdown table with columns for \"Phase\", \"Start Date\", \"End Date\", and \"Key Dependencies\".\n\n**My inputs:**\n*   **Project Name:** [e.g., \"New Office Build-out\"]\n*   **Today's Date:** [e.g., \"October 1, 2023\"]\n*   **Major Workstreams/Phases (in rough order):**\n    *   \"Finalize architectural designs\" (approx. 4 weeks)\n    *   \"Obtain permits\" (approx. 6 weeks)\n    *   \"Construction\" (approx. 12 weeks)\n    *   \"IT & Network Setup\" (approx. 3 weeks)\n    *   \"Move-in\" (1 week)",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "During the planning phase of a project with multiple sequential or parallel workstreams.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Today's Date]",
+        "[Major Workstreams/Phases]"
+      ],
+      "tips": [
+        "This is a high-level estimate; build in buffer time.",
+        "Identify the \"critical path\" - the sequence of tasks that determines the project's total duration.",
+        "Use a real Gantt chart tool (like Asana, Smartsheet, or MS Project) to visualize and manage the plan."
+      ],
+      "common_mistakes": [
+        "The timeline is too optimistic and has no buffer.",
+        "Dependencies between phases are not identified.",
+        "The timeline is not updated as the project progresses."
+      ],
+      "example_before": "A list of tasks with no sense of duration or sequence.",
+      "example_with_prompt": "Creating a structured, dated project plan that clearly outlines phases and dependencies.",
+      "example_result": "| Phase | Start Date | End Date | Key Dependencies |\n|---|---|---|---|\n| Finalize Designs | 2023-10-01 | 2023-10-29 | - |\n| Obtain Permits | 2023-10-30 | 2023-12-10 | Finalized Designs |\n| Construction | 2023-12-11 | 2024-03-03 | Permits Obtained |\n| IT & Network Setup | 2024-02-12 | 2024-03-03 | Construction near-complete |",
+      "related_prompt_ids": [
+        "sp-8"
+      ],
+      "view_count": 155,
+      "copy_count": 55
+    },
+    {
+      "id": "pmj-9",
+      "title": "Daily Stand-up Meeting Facilitation",
+      "slug": "daily-stand-up-meeting-facilitation",
+      "category": "project-management",
+      "description": "A prompt to keep your daily stand-up meeting short, focused, and effective.",
+      "prompt_text": "You are an Agile scrum master. I run a daily stand-up meeting for my team, but it often runs long and loses focus.\n\nI want a short script to kick off the meeting and a set of guidelines to keep it on track.\n\nGenerate a brief opening script and a list of 5-7 \"Stand-up Rules\" for me to share with the team. The goal is to keep the meeting to 15 minutes or less.\n\nThe script should remind everyone of the three questions to answer:\n1.  What did you do yesterday?\n2.  What will you do today?\n3.  What blockers are in your way?\n\nThe rules should address common problems like problem-solving in the meeting, people not paying attention, etc.\n\n**My inputs:**\n*   **Team Size:** [e.g., 7 people]\n*   **Common Problems:** [e.g., \"People start debugging problems during the meeting\", \"Updates are too long and detailed\", \"Side conversations start\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 10,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "Every day, at the start of your daily stand-up or scrum meeting.",
+      "what_to_customize": [
+        "[Team Size]",
+        "[Common Problems]"
+      ],
+      "tips": [
+        "Actually stand up; it encourages brevity.",
+        "Go in a different order each day to keep people engaged.",
+        "Use a \"parking lot\" to defer longer discussions until after the stand-up."
+      ],
+      "common_mistakes": [
+        "The stand-up turns into a status report for the manager.",
+        "The meeting is used for problem-solving instead of identifying blockers.",
+        "It lasts 30+ minutes."
+      ],
+      "example_before": "A rambling, unfocused meeting that everyone dreads.",
+      "example_with_prompt": "A clear script and set of rules to create a culture of brief, focused, and valuable stand-ups.",
+      "example_result": "**Opening Script:** \"Good morning, everyone. Welcome to our daily stand-up. Let's go around and cover the three questions: What you did yesterday, what you'll do today, and any blockers. Remember to keep your update brief. Let's start with [Name].\"\n\n**Stand-up Rules:**\n1.  **Be on time.** The meeting starts at 9:30 AM sharp.\n2.  **No problem-solving.** We identify blockers here, we solve them after. Use the \"parking lot\".\n3.  **Keep it brief.** Your update should be under 2 minutes.\n4.  **No devices.** Pay attention to your teammates.",
+      "related_prompt_ids": [
+        "tc-2"
+      ],
+      "view_count": 205,
+      "copy_count": 90
+    },
+    {
+      "id": "pmj-10",
+      "title": "Backlog Grooming Session Agenda",
+      "slug": "backlog-grooming-session-agenda",
+      "category": "project-management",
+      "description": "Structure a meeting to refine, estimate, and prioritize your product backlog.",
+      "prompt_text": "You are an Agile product owner. I need to run a backlog grooming (or refinement) session with the engineering team.\n\nThe goal is to prepare user stories for the next sprint. The meeting is [Duration] minutes.\n\nGenerate a timed agenda for the meeting that covers the key activities of backlog grooming:\n1.  **Objective Review (5 min):** Briefly review the goals for the upcoming sprint.\n2.  **Review Top Backlog Items (30 min):** Go through the top 5-10 user stories in the backlog. For each one, the goal is to:\n    - Clarify the requirements and acceptance criteria.\n    - Answer any questions from the team.\n    - Get a rough effort estimate (e.g., using story points).\n3.  **Prioritization (10 min):** Based on the discussion and estimates, re-order the backlog if necessary.\n4.  **Wrap-up & Next Steps (5 min):** Summarize the stories that are now \"sprint-ready\".\n\n**My inputs:**\n*   **Meeting Duration:** [e.g., 50 minutes]\n*   **Sprint Goal (draft):** [e.g., \"To launch the v1 of the social sharing feature.\"]\n*   **Link to backlog (for context):** [e.g., \"Jira backlog link\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "Once per sprint, a few days before your sprint planning meeting.",
+      "what_to_customize": [
+        "[Meeting Duration]",
+        "[Sprint Goal (draft)]"
+      ],
+      "tips": [
+        "The Product Manager should come prepared with a prioritized list of stories to discuss.",
+        "The entire development team should participate to give input on estimates and technical feasibility.",
+        "The goal is refinement, not commitment. The team will commit to the work during sprint planning."
+      ],
+      "common_mistakes": [
+        "The team sees the user stories for the first time in the meeting.",
+        "The discussion gets bogged down on one complex story.",
+        "The session turns into a design or architecture meeting."
+      ],
+      "example_before": "Sprint planning meetings are a mess because user stories are not well-defined or estimated beforehand.",
+      "example_with_prompt": "Creating a structured agenda for a meeting that makes sprint planning faster and more effective.",
+      "example_result": "A clear, timed agenda. For \"Review Top Backlog Items\", it might add: \"Goal: Ensure each story has clear acceptance criteria and a story point estimate. The story should be clear enough that we could start working on it today.\"",
+      "related_prompt_ids": [
+        "pmj-6"
+      ],
+      "view_count": 135,
+      "copy_count": 45
+    },
+    {
+      "id": "sm-1",
+      "title": "Executive Summary (BLUF)",
+      "slug": "executive-summary-bluf",
+      "category": "stakeholder-management",
+      "description": "Structure a project update for a senior leader using the BLUF (Bottom Line Up Front) format.",
+      "prompt_text": "You are an expert at communicating with senior executives. I need to write a brief project update for a senior leader about [Project Name].\n\nThe leader is very busy and prefers the BLUF (Bottom Line Up Front) format.\n\nTake the following detailed project status and transform it into a concise, 4-point email update:\n1.  **Bottom Line:** A one-sentence summary of the current status and whether you are on track.\n2.  **Background:** One or two sentences of essential context.\n3.  **Key Updates:** 2-3 bullet points on recent progress or key data points.\n4.  **Next Steps / Ask:** What happens next, and is there anything you need from the leader?\n\n**My inputs (raw status update):**\n*   **Project Name:** [e.g., The \"Atlas\" International Expansion]\n*   **Detailed Status:** [e.g., \"This week, the engineering team finished the currency localization feature. We are currently on track with our Q2 timeline. However, the legal team in Germany has raised some new questions about data residency which might be a problem. We need to set up a meeting with them. Marketing has prepared the launch campaign drafts, and we're waiting for legal's approval on the copy.\" ]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "For any regular update to senior leadership who do not have time for a detailed report.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Detailed Status]"
+      ],
+      "tips": [
+        "Keep it under 150 words total.",
+        "Use simple, direct language. Avoid jargon.",
+        "If there is a problem, frame it with a proposed solution or next step."
+      ],
+      "common_mistakes": [
+        "Burying the lead (the bottom line) at the end of the email.",
+        "Providing too much unnecessary detail.",
+        "Not having a clear \"ask\" or \"next step\"."
+      ],
+      "example_before": "Forwarding a long chain of emails with \"FYI\".",
+      "example_with_prompt": "Transforming a messy brain dump into a crisp, professional executive summary.",
+      "example_result": "**Subject: BLUF: Atlas Expansion Project is On Track**\n\n**Bottom Line:** The Atlas project is on track for its Q2 launch, with a potential legal risk we are actively mitigating.\n**Background:** This project aims to launch our product in Germany and France.\n**Updates:**\n* Engineering for currency localization is complete.\n* Marketing launch campaigns are drafted.\n**Next Steps:** We are scheduling a meeting with the German legal team to resolve data residency questions. No action is needed from you at this time.",
+      "related_prompt_ids": [
+        "sm-2"
+      ],
+      "view_count": 280,
+      "copy_count": 120
+    },
+    {
+      "id": "sm-2",
+      "title": "Stakeholder Analysis Matrix",
+      "slug": "stakeholder-analysis-matrix",
+      "category": "stakeholder-management",
+      "description": "Categorize project stakeholders to create a tailored communication plan.",
+      "prompt_text": "You are a strategic communications advisor. For my project, [Project Name], I need to create a stakeholder analysis matrix to better manage communication.\n\nI will provide a list of stakeholders and their titles. Please categorize them into a Power/Interest grid:\n- **High Power, High Interest (Manage Closely):** Key players.\n- **High Power, Low Interest (Keep Satisfied):** Don't overwhelm them with details, but keep them happy.\n- **Low Power, High Interest (Keep Informed):** Keep them in the loop and listen to their input.\n- **Low Power, Low Interest (Monitor):** Minimal effort required.\n\nFor each stakeholder, suggest a primary communication method (e.g., 'Weekly 1:1', 'Monthly email summary', 'Team Demo').\n\n**My inputs:**\n*   **Project Name:** [e.g., New Internal HR Portal]\n*   **Stakeholders:**\n    *   [Stakeholder 1 Name, Title, e.g., 'Sarah, CEO']\n    *   [Stakeholder 2 Name, Title, e.g., 'David, Head of Engineering']\n    *   [Stakeholder 3 Name, Title, e.g., 'Maria, Office Manager']\n    *   [Stakeholder 4 Name, Title, e.g., 'All Employees']",
+      "complexity": "intermediate",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "At the beginning of a project to proactively plan your communication strategy and manage relationships effectively.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[List of Stakeholders]"
+      ],
+      "tips": [
+        "This is a living document; stakeholders can shift quadrants as the project evolves.",
+        "Don't share this analysis publicly; it is a tool for you and your core team."
+      ],
+      "common_mistakes": [
+        "Misjudging a stakeholder's power or interest level.",
+        "Using a one-size-fits-all communication approach.",
+        "Forgetting to include a key stakeholder group."
+      ],
+      "example_before": "Sending the same update email to everyone involved in the project.",
+      "example_with_prompt": "Creating a strategic, categorized plan for communication.",
+      "example_result": "**High Power, High Interest:**\n* Sarah, CEO - Action: Weekly 1:1 Update\n**High Power, Low Interest:**\n* David, Head of Engineering - Action: Bi-weekly email summary\n**Low Power, High Interest:**\n* Maria, Office Manager - Action: Invite to user testing sessions",
+      "related_prompt_ids": [
+        "sm-1"
+      ],
+      "view_count": 160,
+      "copy_count": 40
+    },
+    {
+      "id": "sm-3",
+      "title": "Update for a Difficult Stakeholder",
+      "slug": "update-for-a-difficult-stakeholder",
+      "category": "stakeholder-management",
+      "description": "Craft a careful and strategic update for a skeptical, busy, or disengaged stakeholder.",
+      "prompt_text": "You are a master communicator skilled at managing difficult personalities. I need to provide an update on [Project Name] to a particularly difficult stakeholder, [Stakeholder's Name].\n\nThis stakeholder is known for being [Stakeholder's Trait, e.g., \"very busy and direct,\" \"skeptical of new ideas,\" \"micromanager\"].\n\nGenerate an email update that is tailored to this stakeholder's personality. The email should:\n1.  **Get straight to the point** that matters most to *them*.\n2.  **Proactively address their likely concerns** or questions.\n3.  **Frame the update in terms of their goals** and interests, not your team's activities.\n4.  **Have a clear and simple \"ask\"** or call to action, if any.\n\n**My inputs:**\n*   **Project Name:** [e.g., \"The user analytics dashboard project\"]\n*   **Stakeholder's Name & Trait:** [e.g., \"CFO, is highly skeptical of any project that doesn't have a clear ROI.\"]\n*   **Update:** [e.g., \"We have finished the first version of the dashboard, and are now starting user testing.\"]\n*   **Their Goal:** [e.g., \"To ensure any company investment leads to a measurable financial outcome.\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you need to communicate with a stakeholder who requires a special touch to keep them satisfied and supportive.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Stakeholder's Name]",
+        "[Stakeholder's Trait]",
+        "[Update]",
+        "[Their Goal]"
+      ],
+      "tips": [
+        "Think \"What's in it for them?\".",
+        "Use their language.",
+        "Data and facts are more persuasive than stories or feelings for some stakeholders."
+      ],
+      "common_mistakes": [
+        "Using a generic, one-size-fits-all update.",
+        "Ignoring their known concerns, which makes them feel unheard.",
+        "Focusing on your team's problems instead of the project's progress towards their goals."
+      ],
+      "example_before": "Sending the same weekly update to everyone and wondering why the CFO seems annoyed.",
+      "example_with_prompt": "Crafting a politically savvy and effective message tailored to a specific, high-stakes audience.",
+      "example_result": "Subject: ROI estimate from the new analytics dashboard. \"Hi [CFO's Name], Following up on our dashboard project. We are now in user testing and early data suggests this will give us the insights to increase user retention by 3-5%, which would translate to $200k in annual revenue. My ask: could you spare 15 minutes next week for a demo? Thanks.\"",
+      "related_prompt_ids": [
+        "sm-1",
+        "sm-6"
+      ],
+      "view_count": 130,
+      "copy_count": 35
+    },
+    {
+      "id": "sm-4",
+      "title": "Preparing for a Stakeholder Interview",
+      "slug": "preparing-for-stakeholder-interview",
+      "category": "stakeholder-management",
+      "description": "Generate a list of questions to ask a stakeholder to understand their needs and goals for a new project.",
+      "prompt_text": "You are a user researcher and strategist. I am kicking off a new project, [Project Name], and I need to interview a key stakeholder, [Stakeholder's Name], the [Stakeholder's Role].\n\nThe goal of the interview is to understand their perspective, goals, and definition of success for this project.\n\nGenerate a list of 5-7 open-ended questions to ask them. The questions should cover:\n- Their role and how this project relates to their world.\n- Their hopes and fears for the project.\n- How they will measure success.\n- Any potential risks or challenges they foresee.\n- Who else we should talk to.\n\n**My inputs:**\n*   **Project Name:** [e.g., \"A redesign of the employee directory\"]\n*   **Stakeholder's Name & Role:** [e.g., \"Jane, the Head of HR\"]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 15,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "At the very beginning of a project, during the discovery and requirements-gathering phase.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Stakeholder's Name]",
+        "[Stakeholder's Role]"
+      ],
+      "tips": [
+        "Start the meeting by explaining your goals for the project and for the interview itself.",
+        "This is a listening tour. Talk less, listen more.",
+        "Follow up with a brief email summarizing your key takeaways to confirm your understanding."
+      ],
+      "common_mistakes": [
+        "Jumping straight into solutions before understanding the stakeholder's problem and goals.",
+        "Asking leading questions.",
+        "Not asking \"Why?\" enough."
+      ],
+      "example_before": "\"So, what do you want the new directory to look like?\"",
+      "example_with_prompt": "Generating a thoughtful set of questions that will uncover deep insights about a stakeholder's needs and motivations.",
+      "example_result": "1. \"From your perspective as Head of HR, what is the biggest problem with the current employee directory?\"\n2. \"If this project is a huge success a year from now, what does that look like to you? How would you know?\"\n3. \"What is your biggest fear or concern about this project?\"\n4. \"Who else on your team or in the company do you think has a valuable perspective that we should hear?\"",
+      "related_prompt_ids": [
+        "sm-2"
+      ],
+      "view_count": 150,
+      "copy_count": 55
+    },
+    {
+      "id": "sm-5",
+      "title": "Project FAQ Document for Stakeholders",
+      "slug": "project-faq-document",
+      "category": "stakeholder-management",
+      "description": "Proactively answer common stakeholder questions by creating a project FAQ document.",
+      "prompt_text": "You are a senior project manager who believes in proactive communication. For my project, [Project Name], I want to create a Frequently Asked Questions (FAQ) document to share with stakeholders.\n\nThis will help me avoid answering the same questions over and over again.\n\nGenerate a list of 10-12 common questions that stakeholders are likely to have about a new project. The questions should cover topics like:\n- Project goals and scope.\n- Timelines and key milestones.\n- Team members and roles.\n- How to provide feedback or get involved.\n- How success will be measured.\n\nFor each question, provide a placeholder for the answer that I can fill in.\n\n**My inputs:**\n*   **Project Name:** [e.g., \"The 2024 Customer Conference\"]\n*   **Project Goal:** [e.g., \"To host a 2-day virtual conference for 500 customers.\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 20,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "At the beginning of a project, to be included in the kick-off materials. Keep it updated as the project progresses.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Project Goal]"
+      ],
+      "tips": [
+        "Keep the answers concise and easy to understand.",
+        "Post the FAQ in a central, easy-to-find location.",
+        "When someone asks a question that is in the FAQ, answer them but also gently point them to the document."
+      ],
+      "common_mistakes": [
+        "The FAQ is written in technical jargon that stakeholders don't understand.",
+        "The document is created and then never updated.",
+        "The FAQ is hard to find."
+      ],
+      "example_before": "Spending hours each week answering the same questions individually via email or Slack.",
+      "example_with_prompt": "Generating a comprehensive list of potential questions, allowing you to create a scalable and efficient communication tool.",
+      "example_result": "**[Project Name] FAQ**\n1.  **What is this project?**\n    *   [Answer placeholder: Briefly describe the project's goals.]\n2.  **Why are we doing this?**\n    *   [Answer placeholder: Explain the business case and expected benefits.]\n3.  **What is the target launch date?**\n    *   [Answer placeholder: Provide the date or quarter for the launch.]\n4.  **Who is on the project team?**\n    *   [Answer placeholder: List the key roles and individuals.]",
+      "related_prompt_ids": [
+        "pmj-1",
+        "pmj-3"
+      ],
+      "view_count": 110,
+      "copy_count": 40
+    },
+    {
+      "id": "sm-6",
+      "title": "Navigating Conflicting Stakeholder Priorities",
+      "slug": "navigating-conflicting-stakeholder-priorities",
+      "category": "stakeholder-management",
+      "description": "Prepare for a meeting to resolve conflicting priorities between two or more powerful stakeholders.",
+      "prompt_text": "You are a seasoned diplomat and negotiator. I am caught between two stakeholders, [Stakeholder A] and [Stakeholder B], who have conflicting priorities for my project.\n\n- **Stakeholder A wants:** [Stakeholder A's Goal]\n- **Stakeholder B wants:** [Stakeholder B's Goal]\n\nI need to facilitate a meeting between them to find a resolution. Generate a plan and a script for me to use in that meeting. The plan should include:\n1.  **A neutral opening statement:** State the shared goal and the purpose of the meeting.\n2.  **A framework for the conversation:** How to give each stakeholder time to state their case.\n3.  **Guiding questions:** Questions to ask to find common ground or a creative solution (e.g., \"What is the problem you are ultimately trying to solve?\", \"Is there a third option that achieves both of our goals?\").\n4.  **A closing statement:** How to summarize the decision and the agreed-upon next steps.\n\n**My inputs:**\n*   **Shared Goal:** [e.g., \"To launch the new marketing website successfully.\"]\n*   **Stakeholder A's Goal:** [e.g., \"The Head of Brand wants a visually stunning, award-winning design.\"]\n*   **Stakeholder B's Goal:** [e.g., \"The Head of Growth wants the fastest possible page load times and a simple design optimized for lead conversion.\" ]",
+      "complexity": "advanced",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "When a project is blocked or at risk due to disagreement among key stakeholders.",
+      "what_to_customize": [
+        "[Shared Goal]",
+        "[Stakeholder A's Goal]",
+        "[Stakeholder B's Goal]"
+      ],
+      "tips": [
+        "Meet with each stakeholder 1-on-1 beforehand to understand their position fully.",
+        "Frame the situation as a shared problem to be solved, not a battle to be won.",
+        "Your role is to be a neutral facilitator, not to take sides."
+      ],
+      "common_mistakes": [
+        "Trying to solve the problem by talking to each stakeholder separately, also known as \"shuttle diplomacy\".",
+        "Letting the loudest voice in the room win.",
+        "Ending the meeting without a clear decision or next step."
+      ],
+      "example_before": "The project is stuck in limbo while two VPs argue with each other through you.",
+      "example_with_prompt": "Creating a structured, diplomatic approach to turn a conflict into a productive problem-solving session.",
+      "example_result": "Opening script: \"Thanks both for your time. We all want the new website to be a huge success. The purpose of this meeting is to align on the primary goal for the design. [Stakeholder A], could you start by walking us through your vision? Then [Stakeholder B], I'd love to hear yours.\"",
+      "related_prompt_ids": [
+        "ds-7",
+        "sm-3"
+      ],
+      "view_count": 105,
+      "copy_count": 30
+    },
+    {
+      "id": "sm-7",
+      "title": "Writing a Project Charter for Buy-In",
+      "slug": "writing-project-charter-for-buy-in",
+      "category": "stakeholder-management",
+      "description": "Create a short, persuasive document to get official approval and resources for a new project.",
+      "prompt_text": "You are a startup founder pitching a new idea to investors. I need to write a 1-page Project Charter for my new project, [Project Name], to get buy-in and resources from my leadership team.\n\nThe charter needs to be concise, clear, and compelling.\n\nGenerate a 1-page project charter template with the following sections:\n1.  **Problem Statement:** What is the problem we are solving, and for whom? (1-2 sentences)\n2.  **Proposed Solution (Vision):** What is our proposed solution? What is the vision for the project? (2-3 sentences)\n3.  **Business Value & ROI:** How will this project benefit the business? Use data and estimates where possible.\n4.  **Scope (In/Out):** What are the high-level deliverables? What is explicitly out of scope for this phase?\n5.  **Resource Request:** What people and budget are we asking for?\n6.  **Key Risks:** What are the top 1-2 risks we need to be aware of?\n\n**My inputs:**\n*   **Project Name:** [e.g., \"Internal Podcast Program\"]\n*   **Problem:** [e.g., \"As we've grown, employees feel disconnected from leadership and our company strategy.\"]\n*   **Solution Idea:** [e.g., \"A weekly 15-minute internal podcast featuring interviews with leaders and updates on key projects.\"]\n*   **Estimated ROI:** [e.g., \"Improve employee engagement scores by 10% next year.\" ]",
+      "complexity": "intermediate",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "When you have a new project idea and need to secure formal approval and resources to proceed.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Problem]",
+        "[Solution Idea]",
+        "[Estimated ROI]"
+      ],
+      "tips": [
+        "Keep it to one page.",
+        "Focus on the \"why\" and the \"what,\" not the \"how\".",
+        "Socialize the charter with key stakeholders before the formal review meeting."
+      ],
+      "common_mistakes": [
+        "The charter is too long or too detailed.",
+        "The business value is not clear or quantified.",
+        "The resource request is not well-defined."
+      ],
+      "example_before": "Describing a project idea in a long email that gets ignored.",
+      "example_with_prompt": "Creating a sharp, persuasive, and professional document that is formatted for executive review and decision-making.",
+      "example_result": "A structured 1-page document. Under \"Business Value & ROI\", it states: \"This program will increase employee engagement and alignment. We estimate a 10% increase in our annual engagement survey's 'I feel connected to the company mission' score, which has been linked to lower employee turnover.\"",
+      "related_prompt_ids": [
+        "sp-9",
+        "ds-3"
+      ],
+      "view_count": 145,
+      "copy_count": 50
+    },
+    {
+      "id": "sm-8",
+      "title": "\"Working Backwards\" Press Release",
+      "slug": "working-backwards-press-release",
+      "category": "stakeholder-management",
+      "description": "Use Amazon's \"Working Backwards\" method by writing a future press release to clarify a project's vision and customer benefit.",
+      "prompt_text": "You are a product marketing manager at Amazon. I want to use the \"Working Backwards\" process for my new project idea, [Project Idea]. This involves writing a press release for the future launch of the product.\n\nThe goal is to clarify the customer benefit and ensure we are building something truly valuable.\n\nGenerate a press release template for me to fill out. The template should be dated one year in the future and include:\n1.  **Headline:** A compelling headline announcing the launch.\n2.  **Sub-headline:** A brief summary of the product and its main benefit.\n3.  **Dateline:** City, State – Date.\n4.  **Introduction:** A paragraph announcing the product and the problem it solves for customers.\n5.  **Customer Quote:** A quote from a fictional \"happy customer\" explaining how the product has improved their life.\n6.  **Manager Quote:** A quote from me (the manager) explaining the vision behind the product.\n7.  **Call to Action:** How can customers get started?\n\n**My inputs:**\n*   **Project Idea:** [e.g., \"A service that uses AI to summarize long meetings from their transcripts.\"]\n*   **Target Customer:** [e.g., \"Busy managers and team leads\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 25,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "At the very beginning of a new product or feature idea, before any code is written, to align the team and stakeholders around the customer vision.",
+      "what_to_customize": [
+        "[Project Idea]",
+        "[Target Customer]"
+      ],
+      "tips": [
+        "If the press release doesn't sound exciting or valuable, the product idea probably isn't either.",
+        "Keep the language simple and customer-focused. Avoid technical jargon.",
+        "Share this document with your team and stakeholders to get their feedback."
+      ],
+      "common_mistakes": [
+        "The press release is filled with features, not customer benefits.",
+        "The language is bland and doesn't sound like a real press release.",
+        "The customer quote is not believable."
+      ],
+      "example_before": "A vague idea for a product with no clear customer narrative.",
+      "example_with_prompt": "Creating a powerful narrative document that forces you to think from the customer's perspective and clarify your project's core value proposition.",
+      "example_result": "**FOR IMMEDIATE RELEASE**\n\n**AI Meeting Summaries Save Managers 5 Hours a Week**\n\n*New service \"Recap\" uses AI to automatically generate concise summaries and action items from meeting recordings.*\n\nSEATTLE – [Date one year from now] – Today, [Your Company] announced Recap, a new service that helps busy managers reclaim their day... \"With Recap, I can skip a meeting but not miss a decision,\" said Jane Doe, a beta user. \"It gives me back an hour every single day.\"",
+      "related_prompt_ids": [
+        "pmj-5",
+        "sm-7"
+      ],
+      "view_count": 175,
+      "copy_count": 60
+    },
+    {
+      "id": "sm-9",
+      "title": "Building Rapport with a New Stakeholder",
+      "slug": "building-rapport-with-new-stakeholder",
+      "category": "stakeholder-management",
+      "description": "Prepare for an introductory meeting with a new key stakeholder to start the relationship on the right foot.",
+      "prompt_text": "You are a relationship-building expert. I have an introductory 30-minute meeting with a new stakeholder, [Stakeholder's Name], the [Stakeholder's Role].\n\nI want to use this first meeting to build rapport and understand their world, not to ask for anything.\n\nGenerate a simple agenda and a set of opening questions for this meeting. The goal is to make a great first impression. The agenda should be:\n1.  **Introductions (5 min):** Briefly introduce yourself and the purpose of your team.\n2.  **Learning about them (20 min):** Ask open-ended questions about their role, their team, their goals, and their challenges.\n3.  **Wrap-up (5 min):** Thank them for their time and suggest a follow-up.\n\nProvide 3-4 smart, open-ended questions for the \"Learning about them\" section.\n\n**My inputs:**\n*   **Stakeholder's Name & Role:** [e.g., \"Susan, the new VP of Engineering\"]\n*   **My Role:** [e.g., \"Lead Product Manager for the mobile app\"]",
+      "complexity": "beginner",
+      "time_saved_minutes": 10,
+      "compatible_tools": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "when_to_use": "Whenever a new leader or key stakeholder joins the company or your project.",
+      "what_to_customize": [
+        "[Stakeholder's Name]",
+        "[Stakeholder's Role]",
+        "[My Role]"
+      ],
+      "tips": [
+        "Do your homework beforehand: read their LinkedIn profile and any public work they've done.",
+        "This meeting is 90% listening.",
+        "Follow up with a brief email thanking them for their time and mentioning something specific you learned."
+      ],
+      "common_mistakes": [
+        "Jumping straight into your project and what you need from them.",
+        "Talking more than you listen.",
+        "Not scheduling the meeting at all."
+      ],
+      "example_before": "Waiting for the new stakeholder to schedule a meeting with you.",
+      "example_with_prompt": "A proactive, thoughtful, and relationship-oriented plan for a critical first meeting.",
+      "example_result": "**Questions for \"Learning about them\":**\n1. \"Welcome to the team! What are you most excited to tackle in your first few months as VP of Engineering?\"\n2. \"From your perspective, what is the biggest opportunity for the engineering organization right now?\"\n3. \"How do you prefer to stay updated on project progress? What's the best way for me to work with you?\"",
+      "related_prompt_ids": [
+        "sm-4"
+      ],
+      "view_count": 195,
+      "copy_count": 85
+    },
+    {
+      "id": "sm-10",
+      "title": "Steering Committee Update Presentation",
+      "slug": "steering-committee-update-presentation",
+      "category": "stakeholder-management",
+      "description": "Structure a presentation for a formal project update to a group of senior leaders.",
+      "prompt_text": "You are a Chief of Staff who excels at creating presentations for executives. I need to create a 5-slide presentation for our monthly Steering Committee meeting about [Project Name].\n\nThe audience is senior leadership, and I have 15 minutes.\n\nGenerate a 5-slide outline for the presentation. For each slide, provide a title and 3-4 bullet points outlining the key content. The slides should be:\n1.  **Title Slide:** Project name, date, your name.\n2.  **Executive Summary:** BLUF (Bottom Line Up Front) - Are we on track? What's the key message?\n3.  **Progress & Key Metrics:** Show a dashboard or key KPIs. Highlight progress since the last update.\n4.  **Risks & Mitigations:** What are the top 1-2 risks? What are we doing about them?\n5.  **Asks & Next Steps:** What do you need from the committee? What's happening next?\n\n**My inputs:**\n*   **Project Name:** [e.g., \"Project Titan - Data Center Migration\"]\n*   **Current Status:** [e.g., \"We are on schedule but over budget by 5% due to an unexpected hardware cost. We need a decision on whether to de-scope a feature to get back on budget.\"]\n*   **Key Metrics:** [e.g., \"75% of servers migrated\", \"0 hours of unplanned downtime so far\"]",
+      "complexity": "advanced",
+      "time_saved_minutes": 30,
+      "compatible_tools": [
+        "chatgpt",
+        "claude"
+      ],
+      "when_to_use": "For regular, formal updates to a project steering committee or a group of senior executives.",
+      "what_to_customize": [
+        "[Project Name]",
+        "[Current Status]",
+        "[Key Metrics]"
+      ],
+      "tips": [
+        "Keep the text on each slide to a minimum. Use visuals and data.",
+        "Anticipate questions and prepare answers in an appendix.",
+        "Rehearse your presentation to ensure you can deliver it within the allotted time."
+      ],
+      "common_mistakes": [
+        "The presentation is a long list of activities, not a summary of outcomes.",
+        "Risks are hidden or downplayed.",
+        "There is no clear \"ask\" for the committee."
+      ],
+      "example_before": "A 20-slide presentation that is too detailed and runs over time.",
+      "example_with_prompt": "A concise, executive-level presentation outline that focuses on the most important information.",
+      "example_result": "**Slide 4: Risks & Mitigations**\n- **Risk: 5% Budget Overrun**\n  - **Cause:** Unexpected increase in hardware vendor costs.\n  - **Mitigation/Ask:** We have two options to get back on budget: 1) De-scope the \"Advanced Monitoring\" feature, or 2) Approve a 5% budget increase. We recommend Option 1.\n- **Risk: Potential holiday code freeze.**\n  - **Mitigation:** We are accelerating testing to complete it before the holiday freeze begins.",
+      "related_prompt_ids": [
+        "sm-1"
+      ],
+      "view_count": 140,
+      "copy_count": 50
+    }
+  ],
+  "resources": {
+    "website": "https://www.thehumanco.org/",
+    "linkedin": "https://www.linkedin.com/in/paulsimonthomas/",
+    "newsletter": "https://thehumanco.substack.com/subscribe",
+    "ai_readiness": "https://studio--studio-8588638100-2e95e.us-central1.hosted.app/",
+    "consultation": "https://calendar.app.google/QRc7TKhz29JdTcZeA"
+  }
+}

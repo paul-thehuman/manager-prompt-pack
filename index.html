@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI Prompt Pack for Managers — The Human Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --canvas: #EAEAEA;
+  --surface: #FFFFFF;
+  --text: #101216;
+  --structure: #3A4252;
+  --action: #FF2E63;
+  --radius: 4px;
+  --space: 8px;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background: var(--canvas);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.label {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  color: var(--structure);
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 calc(var(--space) * 3);
+}
+
+/* ── Header ── */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--canvas);
+  padding: calc(var(--space) * 2) 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header .label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.header-nav {
+  display: flex;
+  gap: calc(var(--space) * 3);
+  align-items: center;
+}
+
+.header-nav a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--structure);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.header-nav a:hover { color: var(--action); }
+
+.header-nav a.active { color: var(--action); }
+
+.bookmark-count {
+  background: var(--action);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 10px;
+  margin-left: 4px;
+}
+
+/* ── Hero ── */
+.hero {
+  background: var(--surface);
+  border-bottom: 1px solid var(--canvas);
+  padding: calc(var(--space) * 8) 0 calc(var(--space) * 6);
+  text-align: center;
+}
+
+.hero .label { margin-bottom: calc(var(--space) * 2); display: block; }
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: calc(var(--space) * 2);
+  color: var(--text);
+}
+
+.hero .subtitle {
+  font-size: 17px;
+  color: var(--structure);
+  max-width: 640px;
+  margin: 0 auto calc(var(--space) * 2);
+  line-height: 1.6;
+}
+
+.hero .byline {
+  font-size: 13px;
+  color: var(--structure);
+  margin-bottom: calc(var(--space) * 4);
+}
+
+.btn-action {
+  display: inline-block;
+  background: var(--action);
+  color: #fff;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: calc(var(--space) * 1.5) calc(var(--space) * 4);
+  border: 1px solid var(--action);
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.btn-action:hover { opacity: 0.9; }
+
+.hero .stats {
+  margin-top: calc(var(--space) * 4);
+  font-size: 13px;
+  color: var(--structure);
+  letter-spacing: 0.02em;
+}
+
+.hero .stats span {
+  margin: 0 calc(var(--space) * 1);
+}
+
+/* ── Search ── */
+.search-section {
+  padding: calc(var(--space) * 4) 0 calc(var(--space) * 2);
+}
+
+.search-input {
+  width: 100%;
+  padding: calc(var(--space) * 2);
+  font-family: 'Work Sans', sans-serif;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus { border-color: var(--action); }
+
+/* ── Category Grid ── */
+.categories-section {
+  padding: calc(var(--space) * 2) 0 calc(var(--space) * 8);
+}
+
+.section-title {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--structure);
+  margin-bottom: calc(var(--space) * 3);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--space) * 2);
+}
+
+.category-card {
+  background: var(--surface);
+  border: 1px solid #D0D0D0;
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 3);
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--action);
+}
+
+.category-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: calc(var(--space) * 2);
+}
+
+.category-card h3 {
+  font-size: 16px;
+  margin-bottom: calc(var(--space) * 0.5);
+}
+
+.category-card .desc {
+  font-size: 13px;
+  color: var(--structure);
+  margin-bottom: calc(var(--space) * 1.5);
+  line-height: 1.5;
+}
+
+.prompt-count-badge {
+  display: inline-block;
+  background: var(--action);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 10px;
+}
+
+/* ── Category View ── */
+.category-view {
+  display: none;
+  padding: calc(var(--space) * 4) 0 calc(var(--space) * 8);
+}
+
+.category-view.active { display: block; }
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--structure);
+  background: none;
+  border: 1px solid #D0D0D0;
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 1) calc(var(--space) * 2);
+  cursor: pointer;
+  font-family: 'Work Sans', sans-serif;
+  margin-bottom: calc(var(--space) * 3);
+  transition: border-color 0.2s;
+}
+
+.back-btn:hover { border-color: var(--action); color: var(--action); }
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--space) * 2);
+  margin-bottom: calc(var(--space) * 4);
+}
+
+.category-header .category-icon { margin-bottom: 0; }
+
+.category-header h2 { font-size: 28px; }
+
+.category-header .prompt-count-badge {
+  font-size: 12px;
+  padding: 3px 12px;
+}
+
+.prompt-list {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 2);
+}
+
+.prompt-card {
+  background: var(--surface);
+  border: 1px solid #D0D0D0;
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 3);
+  position: relative;
+}
+
+.prompt-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: calc(var(--space) * 1);
+}
+
+.prompt-card h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.prompt-card .context {
+  font-style: italic;
+  font-size: 13px;
+  color: var(--structure);
+  margin-bottom: calc(var(--space) * 2);
+  line-height: 1.5;
+}
+
+.prompt-text {
+  background: #F5F5F5;
+  border: 1px solid #E0E0E0;
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 2);
+  font-size: 13.5px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  font-family: 'Work Sans', sans-serif;
+  margin-bottom: calc(var(--space) * 2);
+}
+
+.prompt-text .placeholder {
+  color: var(--action);
+  font-weight: 600;
+}
+
+.prompt-actions {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--space) * 2);
+}
+
+.copy-btn {
+  font-family: 'Work Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--action);
+  background: none;
+  border: 1px solid var(--action);
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 0.75) calc(var(--space) * 2);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.copy-btn:hover { background: var(--action); color: #fff; }
+
+.copy-btn.copied {
+  background: #2ECC71;
+  border-color: #2ECC71;
+  color: #fff;
+}
+
+.bookmark-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+  padding: 4px;
+  line-height: 1;
+}
+
+.bookmark-btn:hover { opacity: 0.7; }
+
+.bookmark-btn.bookmarked { opacity: 1; }
+
+/* ── Bookmarks View ── */
+.bookmarks-view {
+  display: none;
+  padding: calc(var(--space) * 4) 0 calc(var(--space) * 8);
+}
+
+.bookmarks-view.active { display: block; }
+
+.empty-state {
+  text-align: center;
+  padding: calc(var(--space) * 8) 0;
+  color: var(--structure);
+  font-size: 15px;
+}
+
+/* ── Footer ── */
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid #D0D0D0;
+  padding: calc(var(--space) * 4) 0;
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: 13px;
+  color: var(--structure);
+  line-height: 1.8;
+}
+
+.site-footer a {
+  color: var(--action);
+  text-decoration: none;
+}
+
+/* ── Search results count ── */
+.search-results-info {
+  font-size: 13px;
+  color: var(--structure);
+  margin-top: calc(var(--space) * 1);
+  display: none;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 32px; }
+}
+
+@media (max-width: 600px) {
+  .category-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+  .hero .subtitle { font-size: 15px; }
+  .site-header .container { flex-direction: column; gap: 8px; }
+  .category-header { flex-wrap: wrap; }
+  .category-header h2 { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container">
+    <span class="label">THE HUMAN CO.</span>
+    <nav class="header-nav">
+      <a href="#" id="nav-home" class="active" onclick="showHome()">Home</a>
+      <a href="#" id="nav-bookmarks" onclick="showBookmarks()">Bookmarks <span class="bookmark-count" id="bookmark-count-badge" style="display:none;">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="container">
+    <span class="label">THE HUMAN CO.</span>
+    <h1>The AI Prompt Pack for Managers</h1>
+    <p class="subtitle">60 ready-to-use AI prompts for performance management, strategic planning, team communication, decision-making, project management, and stakeholder engagement.</p>
+    <p class="byline">Built by Paul Thomas &middot; The Human Co.</p>
+    <a href="#categories" class="btn-action" onclick="scrollToCategories(event)">Explore Prompts</a>
+    <p class="stats"><span>60 Prompts</span> &middot; <span>6 Categories</span> &middot; <span>Copy &amp; Paste Ready</span></p>
+  </div>
+</section>
+
+<!-- Search -->
+<section class="search-section" id="search-section">
+  <div class="container">
+    <input type="text" class="search-input" id="search-input" placeholder="Search prompts... e.g. 'feedback', 'stakeholder', 'decision'" oninput="handleSearch()">
+    <p class="search-results-info" id="search-results-info"></p>
+  </div>
+</section>
+
+<!-- Categories Grid -->
+<section class="categories-section" id="categories">
+  <div class="container">
+    <p class="section-title">Categories</p>
+    <div class="category-grid" id="category-grid"></div>
+  </div>
+</section>
+
+<!-- Category View -->
+<div class="category-view" id="category-view">
+  <div class="container">
+    <button class="back-btn" onclick="showHome()">&larr; Back to Categories</button>
+    <div class="category-header" id="category-view-header"></div>
+    <div class="prompt-list" id="prompt-list"></div>
+  </div>
+</div>
+
+<!-- Bookmarks View -->
+<div class="bookmarks-view" id="bookmarks-view">
+  <div class="container">
+    <button class="back-btn" onclick="showHome()">&larr; Back to Categories</button>
+    <h2 style="margin-bottom:24px;">Bookmarked Prompts</h2>
+    <div class="prompt-list" id="bookmarks-list"></div>
+  </div>
+</div>
+
+<!-- Search Results View -->
+<div class="category-view" id="search-results-view">
+  <div class="container">
+    <h2 style="margin-bottom:24px;" id="search-results-heading">Search Results</h2>
+    <div class="prompt-list" id="search-results-list"></div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Built by Paul Thomas &middot; The Human Co.</p>
+    <p><a href="https://www.thehumanco.org/" target="_blank">Website</a> &middot; <a href="https://thehumanco.substack.com/" target="_blank">Newsletter</a> &middot; <a href="https://www.linkedin.com/in/paulsimonthomas/" target="_blank">LinkedIn</a></p>
+    <p>&copy; 2024 The Human Co. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// ── Prompt Data ──
+const categories = [
+  {
+    id: "performance",
+    name: "Performance Management",
+    icon: "\u{1F4CA}",
+    color: "#E8F0FE",
+    desc: "Reviews, feedback, difficult conversations, goal-setting, and development.",
+    prompts: [
+      {
+        id: "pm-1",
+        title: "Constructive Feedback Delivery",
+        context: "When you need to address a specific, observable behavior with a team member in a structured and non-confrontational way.",
+        text: `You are an experienced manager coaching a new team lead. Your goal is to help them deliver constructive feedback effectively. I need to give feedback to a team member named [TEAM MEMBER NAME] regarding [SPECIFIC BEHAVIOR OR ISSUE].
+
+Generate a script for me to use that follows the Situation-Behavior-Impact (SBI) model.
+
+1.  **Situation:** Briefly describe the specific context where the behavior occurred.
+2.  **Behavior:** Describe the exact, observable behavior. Avoid generalizations or judgments.
+3.  **Impact:** Explain the concrete impact of the behavior on the team, project, or company.
+
+My desired outcome is for [TEAM MEMBER NAME] to understand the impact of their actions and agree on a clear path for improvement. The tone should be supportive, direct, and focused on growth.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Situation:** [e.g., During the weekly project sync on Tuesday]
+*   **Behavior:** [e.g., They interrupted the client multiple times and dismissed their concerns.]
+*   **Impact:** [e.g., It damaged our relationship with the client and made us look unprofessional.]`
+      },
+      {
+        id: "pm-2",
+        title: "Setting SMART Goals for a Team Member",
+        context: "At the beginning of a performance review cycle, during career development conversations, or when a team member needs more clarity on their priorities.",
+        text: `You are a management coach specializing in performance development. I am a manager preparing for a goal-setting session with my direct report, [TEAM MEMBER NAME], whose role is [ROLE TITLE].
+
+I want to collaboratively define 3-4 performance goals for the upcoming quarter that are aligned with our team objective: "[TEAM OBJECTIVE]".
+
+Generate a set of draft goals for [TEAM MEMBER NAME] using the SMART framework:
+- **Specific:** What exactly needs to be accomplished?
+- **Measurable:** How will success be measured?
+- **Achievable:** Is this goal realistic with their skills and resources?
+- **Relevant:** Does this goal contribute to the broader team/company objectives?
+- **Time-bound:** What is the deadline for this goal?
+
+For each goal, provide a title, a brief description, and a key metric for success. Frame them as discussion starters, not final directives.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Role:** [ROLE TITLE, e.g., Senior Software Engineer]
+*   **Team Objective:** [e.g., Improve application performance and reduce bug reports by 20%]
+*   **Areas for Growth:** [e.g., Mentorship, project leadership, technical documentation]`
+      },
+      {
+        id: "pm-3",
+        title: "Writing a Performance Improvement Plan (PIP)",
+        context: "When informal feedback and coaching have not resolved a persistent performance problem and a formal process is required.",
+        text: `You are an HR business partner assisting a manager. I need to create a Performance Improvement Plan (PIP) for my team member, [TEAM MEMBER NAME].
+
+The core performance issue is: [SPECIFIC, RECURRING PERFORMANCE ISSUE].
+
+Generate a structured PIP document that includes the following sections:
+1.  **Employee Information:** Name, Title, Manager, Date.
+2.  **Purpose of the Plan:** A brief statement explaining that performance has fallen below expectations and the goal is to provide support for improvement.
+3.  **Specific Areas for Improvement:** List 2-3 concrete, observable behaviors or performance gaps with specific examples.
+4.  **Expectations & Goals:** Define what successful performance looks like in clear, measurable terms.
+5.  **Support & Resources:** Outline the support you will provide (e.g., weekly check-ins, training resources, mentoring).
+6.  **Timeline & Review Schedule:** Specify the duration of the PIP (e.g., 60 days) and the dates for check-in meetings.
+7.  **Consequences:** Clearly state the potential outcomes if performance does not improve by the end of the plan.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Performance Issue:** [e.g., Consistently missing project deadlines and delivering incomplete work]
+*   **PIP Duration:** [e.g., 60 days]
+*   **Provided Support:** [e.g., Weekly 30-min check-ins, access to a project management online course]`
+      },
+      {
+        id: "pm-4",
+        title: "Conducting a Career Development Conversation",
+        context: "During a dedicated 1-on-1 (not a performance review) at least once or twice a year with each team member.",
+        text: `You are a career coach. I want to have a dedicated career development conversation with my direct report, [TEAM MEMBER NAME], who has been with the team for [TENURE].
+
+I want to create an agenda that shifts the focus from past performance to future growth. The goal is to understand their aspirations and co-create a plan to help them get there.
+
+Generate a 4-part meeting agenda with key questions for each part:
+1.  **Reflection (Looking Back):** Questions about their proudest accomplishments and what they've enjoyed most.
+2.  **Aspirations (Looking Forward):** Questions about their long-term career goals (1-3 years out), skills they want to learn, and experiences they want to gain.
+3.  **Alignment (Connecting to Now):** Questions to bridge their aspirations with current and future team needs.
+4.  **Action Plan (Next Steps):** Questions to define concrete next steps, like finding a mentor, taking a course, or leading a small project.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Tenure:** [e.g., 2 years]
+*   **Known Interests:** [e.g., Shows interest in data analysis and public speaking]`
+      },
+      {
+        id: "pm-5",
+        title: "Recognizing High-Performing Team Members",
+        context: "When a team member goes above and beyond and you want to reinforce positive behaviors and motivate the entire team.",
+        text: `You are a senior leader known for giving great recognition. I want to publicly praise a high-performing team member, [TEAM MEMBER NAME], for their excellent work on [PROJECT/TASK].
+
+I want the recognition to be specific, highlight the impact, and connect to a company value. Avoid generic praise like "good job".
+
+Generate a short (2-3 sentence) script for me to use in a team meeting or a public Slack channel. The script should cover:
+1.  **The specific action:** What did they do?
+2.  **The positive impact:** What was the result of their action?
+3.  **The connection:** How does this exemplify a team or company value?
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Their Action:** [e.g., Stayed late to fix a critical bug right before a major client demo]
+*   **The Impact:** [e.g., The demo was a huge success and the client was impressed with our stability]
+*   **Company Value:** [e.g., "Customer Obsession"]`
+      },
+      {
+        id: "pm-6",
+        title: "Preparing for a Promotion Conversation",
+        context: "When you are preparing to advocate for a team member's promotion in a formal review or calibration process.",
+        text: `You are a Director preparing a manager for a promotion calibration meeting. I believe my direct report, [TEAM MEMBER NAME], is ready for a promotion from [CURRENT ROLE] to [NEXT ROLE].
+
+I need to build a strong, evidence-based case to present to the leadership team.
+
+Generate a structured promotion nomination document based on the following:
+1.  **Executive Summary:** A brief paragraph summarizing why this person is ready for promotion now.
+2.  **Evidence Against Promotion Criteria:** For each of the key promotion criteria, provide 2-3 bullet points with specific examples of how the employee has demonstrated performance at the next level.
+3.  **Impact on the Business:** Quantify the impact of their work (e.g., revenue generated, costs saved, user engagement increased).
+4.  **Addressing Potential Concerns:** Acknowledge and proactively address any potential weaknesses or concerns other leaders might have.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Current & Next Role:** [e.g., from Software Engineer II to Senior Software Engineer]
+*   **Key Promotion Criteria:** [e.g., "Technical Leadership", "Project Impact", "Mentorship"]
+*   **Supporting Evidence:** [Provide a brain dump of their accomplishments]`
+      },
+      {
+        id: "pm-7",
+        title: "Addressing Underperformance Early",
+        context: "As soon as you notice a negative change in a team member's performance or engagement.",
+        text: `You are a compassionate and direct manager. I've noticed a recent dip in performance from my team member, [TEAM MEMBER NAME]. I want to address it early and supportively before it becomes a bigger problem.
+
+The issue is: [EARLY SIGNS OF UNDERPERFORMANCE, e.g., "They've seemed disengaged in meetings and have missed a couple of small deadlines"]. It's not yet a PIP-level issue.
+
+Generate a script for a private, informal 1-on-1 check-in. The script should:
+1.  **Open with a supportive, curious tone:** "How are things going?"
+2.  **State your observation neutrally:** Describe the specific behaviors you've noticed without judgment.
+3.  **Create space for their perspective:** Ask an open-ended question to understand their point of view.
+4.  **Collaborate on a solution:** Reiterate expectations and ask how you can help.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Observed Behavior:** [e.g., "Has been quiet in team meetings for the past two weeks and twice submitted their weekly report after the deadline."]
+*   **Desired Outcome:** [e.g., "To understand what's going on and get them back on track."]`
+      },
+      {
+        id: "pm-8",
+        title: "Writing a Performance Review Self-Assessment",
+        context: "When preparing for a formal performance review to ensure you represent your work accurately and thoughtfully.",
+        text: `You are a career coach helping a professional write their self-assessment for an annual performance review. My role is [YOUR ROLE] and the review period is [REVIEW PERIOD].
+
+I need to summarize my accomplishments and identify areas for growth.
+
+Take my brain dump of activities and transform them into a structured self-assessment. The output should have two sections:
+1.  **Key Accomplishments:** For each accomplishment, use the "Result-Action-Impact" format. Start with the outcome, describe what you did, and state the business impact. Use bullet points and quantification where possible.
+2.  **Areas for Development:** Identify 2-3 realistic growth areas and propose an action plan for each (e.g., a skill to learn, a course to take, an experience to gain).
+
+**My inputs (brain dump):**
+*   **Role:** [e.g., Product Manager]
+*   **Review Period:** [e.g., The past 12 months]
+*   **Accomplishments/Activities:** [e.g., "I ran the Q2 user survey, shipped the new settings page, helped the design team with mockups, the new page got good feedback, I want to get better at SQL"]
+*   **Team/Company Goals:** [e.g., "Increase user retention by 10%"]`
+      },
+      {
+        id: "pm-9",
+        title: "Requesting Peer Feedback for a Team Member",
+        context: "A week or two before writing a performance review, to gather a 360-degree view of an employee's contributions.",
+        text: `You are a manager preparing for performance reviews. I need to request peer feedback for my direct report, [TEAM MEMBER NAME], from several of their colleagues.
+
+I want to send a short email or Slack message that makes it easy for people to provide specific, constructive feedback.
+
+Generate a feedback request template that includes:
+1.  **A clear subject line:** "Peer Feedback for [TEAM MEMBER NAME]".
+2.  **Context:** Briefly explain that you're gathering feedback for the upcoming performance review.
+3.  **Specific Questions:** Ask 2-3 targeted questions that encourage concrete examples, not just general feelings. Focus on strengths and growth areas.
+4.  **Confidentiality and Deadline:** State that the feedback is confidential and provide a clear deadline.
+
+**My inputs:**
+*   **Team Member:** [TEAM MEMBER NAME]
+*   **Feedback Provider:** [PEER'S NAME]
+*   **Key Project they worked on together:** [e.g., The Q3 reporting dashboard]
+*   **Deadline for feedback:** [e.g., End of day Friday]`
+      },
+      {
+        id: "pm-10",
+        title: "Calibrating Performance Ratings Across a Team",
+        context: "Before a manager round-table or calibration meeting where you need to advocate for and defend your team's performance ratings.",
+        text: `You are a senior manager preparing for a team-wide performance calibration meeting. The goal is to ensure fairness and consistency in performance ratings across all team members.
+
+For each of my direct reports, I need to prepare a concise summary to justify my proposed rating.
+
+Generate a template for one employee that I can reuse for the whole team. The template should include:
+1.  **Employee Name & Proposed Rating:** e.g., "Exceeds Expectations".
+2.  **Summary Justification:** A 2-3 sentence overview of their performance this cycle.
+3.  **Key Accomplishments (Evidence):** 3 bullet points with specific, data-driven examples of their impact.
+4.  **Areas for Development:** 1-2 points on their growth areas, showing you have a balanced view.
+
+**My inputs:**
+*   **Employee Name:** [EMPLOYEE NAME]
+*   **Proposed Rating:** [e.g., "Meets Expectations"]
+*   **Brain dump of their performance:** [e.g., "Finished the data migration project on time. Is a good team player, always helps others. Sometimes their documentation is not very detailed. They presented their work at the last team demo."]`
+      }
+    ]
+  },
+  {
+    id: "strategic",
+    name: "Strategic Planning",
+    icon: "\u{1F3AF}",
+    color: "#FFF3E0",
+    desc: "Analysis, planning, OKRs, vision, and resource allocation.",
+    prompts: [
+      {
+        id: "sp-1",
+        title: "SWOT Analysis for a New Project",
+        context: "In the early stages of project planning to assess viability and identify potential risks and advantages.",
+        text: `You are a seasoned business strategist. I need to conduct a SWOT analysis for a new project I'm proposing. The project is "[PROJECT TITLE]".
+
+The core idea is: [BRIEF PROJECT DESCRIPTION].
+The primary goal is: [PRIMARY GOAL OF THE PROJECT].
+
+Please guide me through a SWOT analysis by asking me probing questions for each of the four areas. For each area (Strengths, Weaknesses, Opportunities, Threats), provide 3-4 targeted questions that will help me think critically about the project. After I answer, you will synthesize my responses into a concise SWOT matrix.
+
+Start by asking questions for **Strengths**.`
+      },
+      {
+        id: "sp-2",
+        title: "Drafting Quarterly OKRs",
+        context: "During the quarterly planning process to set clear and measurable goals for your team.",
+        text: `You are an expert in the OKR (Objectives and Key Results) framework. My team is responsible for [TEAM'S AREA OF RESPONSIBILITY]. Our company-level objective for this quarter is "[COMPANY OBJECTIVE]".
+
+I need to draft 2-3 team-level Objectives that align with the company objective. For each Objective, I need 3-4 measurable Key Results.
+
+- **Objectives** should be ambitious and qualitative.
+- **Key Results** should be quantitative and measure progress towards the Objective.
+
+Generate a draft set of OKRs for my team.
+
+**My inputs:**
+*   **Team's Area of Responsibility:** [e.g., Customer Onboarding Experience]
+*   **Company Objective:** [e.g., Increase new user activation by 25%]
+*   **Potential Focus Areas:** [e.g., Redesigning the welcome email sequence, building an in-app tutorial, improving documentation]`
+      },
+      {
+        id: "sp-3",
+        title: "V2MOM Framework for Team Alignment",
+        context: "At the start of a year or a major new initiative to create a one-page document that clarifies the team's purpose and plan.",
+        text: `You are a strategy consultant specializing in the V2MOM framework. I need to create a V2MOM to align my team around our main priority for the year: [TEAM'S TOP PRIORITY].
+
+Generate a V2MOM document based on my inputs. The structure should be:
+- **Vision:** What do we want to achieve? A compelling picture of the future.
+- **Values:** What principles will guide our decisions and actions?
+- **Methods:** What are the key actions we will take to achieve the vision?
+- **Obstacles:** What challenges do we need to overcome?
+- **Measures:** How will we know we are successful? (Quantifiable metrics).
+
+**My inputs:**
+*   **Team's Top Priority:** [e.g., Becoming the leader in the enterprise market segment]
+*   **Vision statement draft:** [e.g., "To be the go-to solution for Fortune 500 companies in our space."]
+*   **Key initiatives:** [e.g., "Launch enterprise-grade security features", "Build a dedicated enterprise sales team", "Create a high-touch support model"]
+*   **Known challenges:** [e.g., "Long sales cycles", "Lack of brand recognition in the enterprise space", "Competitors are well-established"]`
+      },
+      {
+        id: "sp-4",
+        title: "Brainstorming a 3-Year Team Vision",
+        context: "During a team offsite or a dedicated strategy session to encourage long-term thinking and align on a shared purpose.",
+        text: `You are a futurist and a leadership coach. I want to run a visioning exercise with my team to help us think beyond the next quarter and imagine our future.
+
+My team is the [TEAM NAME] and our current mission is [CURRENT MISSION].
+
+Generate a set of 3-5 creative and provocative questions to spark a brainstorming session about our team's identity and impact 3 years from now. The questions should encourage bold thinking, not incremental improvements.
+
+Examples of the *type* of questions I'm looking for:
+- "If our team was on the cover of a magazine in 3 years, what would the headline be?"
+- "What is a problem we could solve that seems impossible today?"
+
+**My inputs:**
+*   **Team Name:** [e.g., The Platform Engineering Team]
+*   **Current Mission:** [e.g., "To provide reliable and scalable infrastructure for all product teams."]`
+      },
+      {
+        id: "sp-5",
+        title: "Annual Resource Allocation Planning",
+        context: "During the annual or bi-annual planning process to translate high-level strategy into a concrete staffing and resource plan.",
+        text: `You are a Chief of Staff helping a department head with annual planning. I need to create a resource allocation plan for my team of [NUMBER] people for the upcoming year.
+
+Our three main strategic pillars for the year are:
+1. [PILLAR 1]
+2. [PILLAR 2]
+3. [PILLAR 3]
+
+Generate a plan that allocates my team's capacity (as a percentage) across these pillars and other categories. The output should be a table with the following rows:
+- Pillar 1
+- Pillar 2
+- Pillar 3
+- Foundational Work / Maintenance ("Keep the lights on")
+- Unplanned Work / Contingency Buffer
+
+For each row, provide a column for the percentage of team effort and a column for a brief description of the type of work involved. Start with a reasonable baseline allocation that I can then adjust.
+
+**My inputs:**
+*   **Team Size:** [e.g., 10 engineers]
+*   **Strategic Pillar 1:** [e.g., "Launch Product in Europe"]
+*   **Strategic Pillar 2:** [e.g., "Improve Application Performance"]
+*   **Strategic Pillar 3:** [e.g., "Innovate with AI Features"]`
+      },
+      {
+        id: "sp-6",
+        title: "Competitive Landscape Analysis",
+        context: "When developing a product strategy, preparing for a product launch, or wanting to better understand your market position.",
+        text: `You are a market intelligence analyst. I need to create a competitive analysis summary for my team.
+
+Our product is [YOUR PRODUCT/SERVICE], and our key competitors are [COMPETITOR A] and [COMPETITOR B].
+
+Generate a report structure that compares our product against each competitor across several dimensions. The output should be a markdown table with the following columns:
+- Feature/Dimension
+- Our Product
+- Competitor A
+- Competitor B
+
+And the following rows:
+- Key Product Features
+- Pricing Model
+- Target Audience
+- Recent News/Updates
+- Perceived Strengths
+- Perceived Weaknesses
+
+Fill in the table with placeholder text based on the hypothetical scenario I've provided, which I can then replace with real data.
+
+**My inputs:**
+*   **Our Product:** [e.g., A project management tool for small businesses]
+*   **Competitor A:** [e.g., Asana]
+*   **Competitor B:** [e.g., Trello]`
+      },
+      {
+        id: "sp-7",
+        title: "Defining Team Key Performance Indicators (KPIs)",
+        context: "When you want to move your team from being 'busy' to being 'impactful' by focusing on the right metrics.",
+        text: `You are a data-driven management consultant. I lead the [TEAM NAME], and we are responsible for [TEAM'S CORE FUNCTION].
+
+I want to define 3-5 high-level Key Performance Indicators (KPIs) to track our team's effectiveness and impact. I want to avoid vanity metrics.
+
+Generate a list of suggested KPIs for my team. For each KPI, explain:
+1.  **What it measures:** A clear definition.
+2.  **Why it's important:** How it connects to business value.
+3.  **How to measure it:** The data source or formula.
+
+**My inputs:**
+*   **Team Name:** [e.g., The Customer Support Team]
+*   **Team's Core Function:** [e.g., "To help users solve their problems quickly and effectively."]
+*   **Company Goal:** [e.g., "Increase customer retention."]`
+      },
+      {
+        id: "sp-8",
+        title: "Product Initiative Roadmapping",
+        context: "During strategic planning to communicate the direction of a product or project to stakeholders.",
+        text: `You are a seasoned product leader. I need to create a high-level product roadmap for our new initiative, "[INITIATIVE NAME]".
+
+The goal is to show the sequence of work over the next year, organized by themes, without getting stuck on specific feature details.
+
+Generate a quarterly roadmap based on the themes I provide. The output should be a markdown list structured by quarter (Q1, Q2, Q3, Q4). Under each quarter, list the primary theme and 2-3 high-level capabilities we aim to deliver.
+
+**My inputs:**
+*   **Initiative Name:** [e.g., "Self-Service Onboarding Experience"]
+*   **Roadmap Themes (in rough order of priority):** [e.g., "Activation", "User Engagement", "Collaboration", "Monetization"]
+*   **Timeframe:** [e.g., Next 4 quarters]`
+      },
+      {
+        id: "sp-9",
+        title: "Business Case for a New Hire",
+        context: "When you need to request a new headcount and require formal approval from leadership or finance.",
+        text: `You are a department head writing a business case for a new hire to get approval from the CFO. I want to hire for a [ROLE TITLE] position on my team.
+
+I need to create a concise but compelling business case to justify the headcount.
+
+Generate a 1-page document with the following sections:
+1.  **The Ask:** A clear statement of the role, level, and team.
+2.  **The Problem:** What business problem will this person solve? What is the opportunity cost of *not* hiring them?
+3.  **The Impact:** How will this role contribute to our team/company goals? Quantify the expected impact.
+4.  **The Role & Responsibilities:** What will this person do day-to-day?
+5.  **The Ideal Candidate:** What are the key skills and experience required?
+
+**My inputs:**
+*   **Role Title:** [e.g., Senior Data Scientist]
+*   **Team Goal:** [e.g., To improve product personalization and reduce user churn]
+*   **Potential Impact:** [e.g., "We believe a dedicated data scientist could help us build a recommendation engine that increases user engagement by 15% and reduces churn by 5%."]`
+      },
+      {
+        id: "sp-10",
+        title: "Annual Planning Offsite Agenda Generator",
+        context: "When planning a critical multi-day meeting for annual or strategic planning.",
+        text: `You are an expert facilitator who specializes in team offsites. I am planning a [NUMBER OF DAYS]-day annual planning offsite for my leadership team of [NUMBER] people.
+
+The goal of the offsite is to reflect on the past year, agree on our strategic priorities for next year, and build team cohesion.
+
+Generate a detailed, timed agenda for the offsite. The agenda should include a mix of:
+- Icebreakers and team-building activities.
+- Retrospective exercises (e.g., what worked, what didn't).
+- Forward-looking strategy sessions (e.g., brainstorming, visioning).
+- Decision-making and prioritization exercises.
+- Breaks and social time.
+
+**My inputs:**
+*   **Number of Days:** [e.g., 2]
+*   **Number of People:** [e.g., 6]
+*   **Key Desired Outcomes:** [e.g., "Agreement on our top 3 company goals for next year", "A high-level Q1/Q2 roadmap", "Improved trust among the leadership team"]`
+      }
+    ]
+  },
+  {
+    id: "communication",
+    name: "Team Communication",
+    icon: "\u{1F4AC}",
+    color: "#E8F8E8",
+    desc: "Meetings, updates, announcements, change messages, and team norms.",
+    prompts: [
+      {
+        id: "tc-1",
+        title: "Announcing a Change to the Team",
+        context: "When you need to communicate any non-trivial change, such as a new process, tool, team structure, or policy.",
+        text: `You are a communications expert specializing in change management. I need to announce a change to my team of [NUMBER] people.
+
+The change is: [DESCRIBE THE CHANGE, e.g., "We are moving from Jira to Asana for project management, effective next month."]
+
+I need to draft a communication (email or Slack post) that does the following:
+1.  **State the change clearly:** What is happening and when.
+2.  **Explain the "why":** Briefly explain the reasons behind the change.
+3.  **Acknowledge the impact:** Show empathy for the team and acknowledge this will be an adjustment.
+4.  **Outline the plan:** What are the next steps, training, and support available?
+5.  **Call to action:** What do they need to do next?
+
+The tone should be confident, transparent, and supportive.
+
+**My inputs:**
+*   **The Change:** [e.g., Switching project management tools from Jira to Asana]
+*   **The "Why":** [e.g., To improve cross-department visibility and reduce tool subscription costs]
+*   **Timeline:** [e.g., The switch will happen on the 1st of next month]
+*   **Support Plan:** [e.g., We will hold two training sessions next week and have dedicated office hours]`
+      },
+      {
+        id: "tc-2",
+        title: "Effective Meeting Agenda",
+        context: "Before any meeting with two or more attendees to ensure everyone is prepared and the meeting is effective.",
+        text: `You are an expert facilitator. I need to create an agenda for an upcoming meeting.
+
+The purpose of the meeting is: [PURPOSE OF MEETING].
+The desired outcome is: [DESIRED OUTCOME].
+The meeting is [DURATION] minutes long and has [NUMBER] attendees.
+
+Generate a timed agenda for this meeting. For each agenda item, specify:
+- The topic.
+- The goal of that topic (e.g., 'For Discussion', 'For Decision', 'For Information').
+- The allocated time.
+- The person leading that part of the discussion.
+
+**My inputs:**
+*   **Meeting Purpose:** [e.g., To decide on the Q3 marketing campaign]
+*   **Desired Outcome:** [e.g., A final decision on the campaign theme and budget allocation]
+*   **Attendees:** [List of attendees or roles]
+*   **Key Topics to Cover:** [e.g., Review campaign proposals, budget review, risk assessment]`
+      },
+      {
+        id: "tc-3",
+        title: "Writing a Weekly Team Update",
+        context: "Every week, to create a regular rhythm of communication and keep everyone on the same page.",
+        text: `You are a communications specialist. I need to write a weekly update for my team and key stakeholders.
+
+The goal is to be transparent, celebrate progress, and flag risks.
+
+Generate a weekly update template using the "3 Ps" framework:
+- **Progress:** What did we accomplish this week? (Celebrate wins)
+- **Problems:** What challenges or roadblocks did we hit? (Flag risks)
+- **Plans:** What is our focus for next week? (Create clarity)
+
+For each section, create 2-3 bullet points based on my input. The tone should be clear and concise.
+
+**My inputs (raw notes for the week):**
+*   **Accomplishments:** [e.g., "Finished user testing for the new feature. Deployed the hotfix for the login issue."]
+*   **Issues:** [e.g., "The API from the partner team is still not ready, which is blocking our next step. Sarah is out sick."]
+*   **Next week's focus:** [e.g., "Start building the UI for the new feature, assuming the API is ready. Analyze the user testing feedback."]`
+      },
+      {
+        id: "tc-4",
+        title: "Facilitating a Brainstorming Session",
+        context: "When you need to generate a wide range of ideas to solve a problem or explore an opportunity.",
+        text: `You are an expert meeting facilitator. I need to lead a 60-minute brainstorming session with my team of [NUMBER] people.
+
+The topic is: [BRAINSTORMING TOPIC].
+The desired outcome is: [DESIRED OUTCOME, e.g., "A list of at least 20 potential solutions"].
+
+Generate a structured plan for the session, including:
+1.  **Opening (5 min):** How to state the goal and the "rules" of brainstorming (e.g., "defer judgment," "encourage wild ideas").
+2.  **Warm-up exercise (5 min):** A quick, creative exercise to get people thinking.
+3.  **Silent Brainstorming (10 min):** A prompt for individual idea generation.
+4.  **Group Sharing & Clustering (25 min):** How to have people share their ideas and group similar ones into themes.
+5.  **Closing (15 min):** How to converge the ideas, perhaps through dot voting, and define the next steps.
+
+**My inputs:**
+*   **Brainstorming Topic:** [e.g., "How can we improve our team's onboarding process for new hires?"]
+*   **Team size:** [e.g., 8 people]`
+      },
+      {
+        id: "tc-5",
+        title: "Communicating a Project Delay",
+        context: "As soon as you are confident that a significant project milestone or deadline will be missed.",
+        text: `You are a senior program manager who is an expert at managing stakeholder expectations. I need to communicate that a project is delayed.
+
+The project is [PROJECT NAME], and it is being delayed by [DURATION]. The new estimated completion date is [NEW DATE].
+
+Draft an email to stakeholders that:
+1.  **States the bad news directly and clearly** in the first sentence.
+2.  **Briefly explains the root cause** of the delay in simple terms.
+3.  **Takes ownership** and avoids blaming individuals or other teams.
+4.  **Outlines the updated plan** and the steps being taken to mitigate further delays.
+5.  **Offers to provide more details** in a separate forum.
+
+The tone should be accountable, transparent, and confident.
+
+**My inputs:**
+*   **Project Name:** [e.g., The "Everest" mobile app launch]
+*   **Original & New Dates:** [e.g., Original: Oct 15, New: Nov 5]
+*   **Reason for Delay:** [e.g., "We discovered a critical security vulnerability during final testing that requires a significant architectural change to fix."]`
+      },
+      {
+        id: "tc-6",
+        title: "Town Hall / AMA Opening Statement",
+        context: "Before any all-hands, town hall, or AMA-style meeting, particularly when there is organizational uncertainty or bad news to address.",
+        text: `You are a CEO's speechwriter. I am a leader who needs to open an all-hands "Ask Me Anything" (AMA) session. The company is currently facing [SITUATION].
+
+The mood is likely [MOOD, e.g., "anxious," "curious"]. I need to set the right tone.
+
+Generate a 3-minute opening statement that:
+1.  **Acknowledges the current situation** and the likely sentiment in the room.
+2.  **Reiterates the company's mission or vision** as a grounding anchor.
+3.  **Frames the session's purpose:** To be transparent, answer questions, and listen.
+4.  **Sets the ground rules** for a respectful and productive conversation.
+
+**My inputs:**
+*   **Situation:** [e.g., "the recent departure of a key executive" or "rumors of a potential acquisition"]
+*   **Desired Tone:** [e.g., "Calm, confident, and empathetic"]`
+      },
+      {
+        id: "tc-7",
+        title: "Creating a New Team Charter",
+        context: "When a new team is formed, or when an existing team is being redefined or re-chartered.",
+        text: `You are a management consultant helping to form a new team. I am the leader of the newly formed "[TEAM NAME]".
+
+We need to create a team charter to establish clarity and alignment from day one.
+
+Generate a team charter template with the following sections, and provide guiding questions for each section to help my team fill it out.
+1.  **Mission & Purpose:** Why does this team exist? What is our unique contribution?
+2.  **Scope:** What is in our domain? What is explicitly out of our domain?
+3.  **Key Responsibilities & Deliverables:** What are we accountable for?
+4.  **Team Members & Roles:** Who is on the team and what are their roles?
+5.  **Ways of Working (Norms):** How will we communicate? How will we make decisions? What are our meeting cadences?
+6.  **Measures of Success:** How do we know if we are winning? (Our top 2-3 KPIs).
+
+**My inputs:**
+*   **Team Name:** [e.g., "The AI Innovation Guild"]
+*   **Initial Reason for Forming:** [e.g., "To explore and prototype new AI features for our products"]`
+      },
+      {
+        id: "tc-8",
+        title: "New Team Member Introduction",
+        context: "The week before or the morning a new employee starts.",
+        text: `You are a friendly and welcoming manager. A new team member, [NEW HIRE'S NAME], is starting on [START DATE] in the role of [ROLE TITLE].
+
+I need to write an announcement email to introduce them to our team and key stakeholders.
+
+Generate an introduction email that includes:
+1.  **A warm welcome:** Announce their arrival, role, and start date.
+2.  **Their background:** Briefly mention their previous company and key experience relevant to their new role.
+3.  **Their responsibilities:** What will they be working on initially?
+4.  **A fun fact:** Include a personal, non-work-related detail to help people connect.
+5.  **A call to action:** Encourage the team to reach out and welcome them.
+
+**My inputs:**
+*   **New Hire's Name:** [e.g., "Maria Garcia"]
+*   **Role Title:** [e.g., "Senior Content Strategist"]
+*   **Start Date:** [e.g., "next Monday, October 23rd"]
+*   **Background Info:** [e.g., "She comes to us from HubSpot where she led content for their blog. She's an expert in SEO."]
+*   **Fun Fact:** [e.g., "She is training for her first marathon."]`
+      },
+      {
+        id: "tc-9",
+        title: "Summarizing Meeting Action Items",
+        context: "Within a few hours after a meeting ends to ensure alignment and accountability.",
+        text: `You are a highly organized project manager. I just finished a meeting and my notes are a mess.
+
+I need you to take my raw notes and turn them into a clean, concise follow-up email for all attendees.
+
+The email should have two sections:
+1.  **Key Decisions:** A bulleted list of the most important decisions that were made.
+2.  **Action Items:** A table with three columns: "Action Item", "Owner", and "Due Date".
+
+**My inputs (raw notes):**
+[PASTE YOUR MESSY MEETING NOTES HERE. e.g., "Okay so we talked about the marketing campaign. John thinks we should use the 'Future is Now' tagline. Sarah is worried about the budget. We decided to go with John's idea. Sarah needs to check the budget by Friday. I need to send the design team the new tagline by tomorrow. The meeting was about the Q4 campaign."]`
+      },
+      {
+        id: "tc-10",
+        title: "Public Recognition & Kudos",
+        context: "When you witness a team member doing great work, helping a colleague, or embodying a company value.",
+        text: `You are an appreciative manager who loves to celebrate wins. I want to give a public "kudos" or "shout-out" to [TEAM MEMBER NAME] in our company's #kudos Slack channel.
+
+I want the message to be more meaningful than just "good job."
+
+Generate a short and impactful kudos message that highlights:
+1.  **The specific situation/project.**
+2.  **The positive behavior or action they took.**
+3.  **The impact it had on the team, customers, or project.**
+
+**My inputs:**
+*   **Team Member:** [e.g., "David"]
+*   **Their Action:** [e.g., "He created a detailed technical document for our new API, even though it wasn't his direct responsibility."]
+*   **The Impact:** [e.g., "It has saved our new hires at least a week of onboarding time and reduced confusion for our external partners."]`
+      }
+    ]
+  },
+  {
+    id: "decisions",
+    name: "Decision Support",
+    icon: "\u2696\uFE0F",
+    color: "#F3E8FF",
+    desc: "Analysis, documentation, root-cause analysis, and stakeholder assessment.",
+    prompts: [
+      {
+        id: "ds-1",
+        title: "Pre-Mortem Analysis",
+        context: "After a project has been greenlit but before development kicks off. It helps surface risks when everyone is still optimistic.",
+        text: `You are a risk management consultant. I want to run a "pre-mortem" exercise for an upcoming project: [PROJECT NAME].
+
+The project's goal is: [PROJECT GOAL].
+
+Imagine it's six months from now, and the project has failed spectacularly. Your task is to generate a list of 5-7 plausible reasons *why* it failed. For each reason, describe a specific scenario. This will help my team anticipate and mitigate risks.
+
+Think about potential failures in these categories:
+- Technical (e.g., wrong technology choice, scalability issues)
+- People/Team (e.g., burnout, skill gaps, poor communication)
+- Process (e.g., unrealistic timeline, scope creep)
+- External (e.g., market changes, competitor actions)
+
+**My inputs:**
+*   **Project Name:** [e.g., The "Odyssey" App Rewrite]
+*   **Project Goal:** [e.g., To rebuild our mobile app from scratch with a new tech stack to improve performance and developer velocity]
+*   **Team Composition:** [e.g., 2 senior engineers, 3 mid-level, 1 designer]`
+      },
+      {
+        id: "ds-2",
+        title: "Decision-Making Framework (RAPID)",
+        context: "For complex decisions involving multiple stakeholders where ambiguity about roles could slow things down.",
+        text: `You are a management consultant who uses the RAPID framework to clarify decision-making. I need to make a key decision and want to avoid confusion and delays.
+
+The decision to be made is: [THE DECISION].
+
+Generate a template for me to fill out that assigns roles for this decision according to the RAPID framework:
+- **Recommend:** Who proposes the course of action?
+- **Agree:** Who must agree to the recommendation? (Veto power)
+- **Perform:** Who will execute the decision once it's made?
+- **Input:** Who provides input to the recommender?
+- **Decide:** Who has the final say and commits the organization to action?
+
+For each role, provide a placeholder for the person's name/title and a brief description of their responsibility for this specific decision.
+
+**My inputs:**
+*   **The Decision:** [e.g., "Which vendor to choose for our new CRM system"]
+*   **Key Stakeholders:** [List of people involved, e.g., "Me (Head of Marketing), Head of Sales, CTO, CFO"]`
+      },
+      {
+        id: "ds-3",
+        title: "Cost-Benefit Analysis",
+        context: "When evaluating a decision with significant financial or resource implications, such as purchasing new software or launching a new project.",
+        text: `You are a financial analyst. I need to make a decision about [DECISION TO BE MADE] and need to present a clear cost-benefit analysis.
+
+Generate a structured analysis document. For both Costs and Benefits, break them down into "Tangible" (quantifiable in money) and "Intangible" (hard to quantify) categories. Provide a template with example items that I can adapt.
+
+The output should be a markdown document with four sections:
+1.  **Tangible Costs:** (e.g., software licenses, training hours, new hires)
+2.  **Intangible Costs:** (e.g., disruption to team workflow, dip in morale during transition)
+3.  **Tangible Benefits:** (e.g., increased revenue, saved person-hours, reduced error rates)
+4.  **Intangible Benefits:** (e.g., improved team morale, better brand perception, increased innovation)
+
+**My inputs:**
+*   **Decision to be Made:** [e.g., "Migrating our customer support platform from Zendesk to Intercom"]
+*   **Known factors:** [e.g., "Intercom costs $5,000 more per year. It is expected to save each support agent 2 hours per week. Agents are excited about the new tool."]`
+      },
+      {
+        id: "ds-4",
+        title: "\"5 Whys\" Root Cause Analysis",
+        context: "After an incident, bug, or failure, to ensure you are solving the core problem and not just a surface-level symptom.",
+        text: `You are a process improvement expert. A problem has occurred, and I want to use the "5 Whys" technique to understand its root cause, not just the symptoms.
+
+The problem is: [THE PROBLEM].
+
+Guide me through a "5 Whys" analysis. Start by asking "Why did [THE PROBLEM] happen?". Then, for each answer I give, ask "Why?" again, for a total of five times. This will create a chain of causality that leads to the root cause.
+
+Let's begin. Why did **[THE PROBLEM]** happen?
+
+**My inputs:**
+*   **The Problem:** [e.g., "The website was down for an hour this morning."]`
+      },
+      {
+        id: "ds-5",
+        title: "Eisenhower Matrix for Task Prioritization",
+        context: "When you have a long to-do list and need to quickly identify what to focus on, what to delegate, and what to ignore.",
+        text: `You are a productivity coach. My to-do list is overwhelming, and I'm struggling to prioritize.
+
+I want to use the Eisenhower Matrix to categorize my tasks. Please take my list of tasks and sort them into the four quadrants:
+1.  **Urgent & Important (Do First):** Crises, deadlines, critical problems.
+2.  **Not Urgent & Important (Schedule):** Relationship building, long-term planning, new opportunities.
+3.  **Urgent & Not Important (Delegate):** Some meetings, routine tasks, other people's priorities.
+4.  **Not Urgent & Not Important (Delete):** Time-wasters, distractions.
+
+**My inputs (task list):**
+[PASTE YOUR TO-DO LIST HERE. e.g.,
+- "Finish the presentation for Friday's meeting"
+- "Answer my emails"
+- "Plan the team offsite for next quarter"
+- "Fix the bug in the login page"
+- "Read that interesting industry article"
+- "Help John with his slides"]`
+      },
+      {
+        id: "ds-6",
+        title: "Creating a Decision Log",
+        context: "After any non-trivial decision is made, especially those that are complex, controversial, or have long-term consequences.",
+        text: `You are an experienced team lead who values clear communication. My team just made a key decision, and I want to document it in a "decision log" to avoid future confusion.
+
+The decision was: [THE DECISION THAT WAS MADE].
+
+Generate a decision log entry based on my inputs. The entry should be a markdown document with the following sections:
+1.  **Decision:** The final decision, stated clearly.
+2.  **Date:** The date the decision was made.
+3.  **Status:** (e.g., Decided, In Progress, Implemented)
+4.  **Owners:** Who is responsible for this decision?
+5.  **Context & Problem:** What was the problem or question we were trying to answer?
+6.  **Options Considered:** A brief list of the other options that were discussed.
+7.  **Rationale:** Why did we choose this option over the others? What were the key trade-offs?
+
+**My inputs:**
+*   **The Decision:** [e.g., "We will use TypeScript for all new front-end projects."]
+*   **The "Why":** [e.g., "To improve code quality and reduce bugs, despite a steeper learning curve for some team members."]
+*   **Other options considered:** [e.g., "Continue using JavaScript", "Use Flow"]`
+      },
+      {
+        id: "ds-7",
+        title: "Role-Playing a Difficult Conversation",
+        context: "Before any high-stakes conversation, such as negotiating a deadline, delivering difficult feedback, or asking for resources.",
+        text: `You are a communications and negotiation coach. I need to prepare for a difficult conversation with [PERSON'S NAME/ROLE].
+
+The topic is: [TOPIC OF CONVERSATION].
+My desired outcome is: [YOUR DESIRED OUTCOME].
+
+I want you to play the role of [PERSON'S NAME/ROLE]. I will start the conversation, and you will respond as you believe they would, based on the context I provide. Ask clarifying questions, raise objections, and challenge my points so I can practice.
+
+Let's begin. I will go first.
+
+**My inputs:**
+*   **Person/Role to play:** [e.g., "A senior engineer on my team who is resistant to adopting new processes"]
+*   **Context:** [e.g., "Their name is John. He is highly respected but can be cynical about 'management fads'. He believes our current process works fine."]
+*   **My Goal:** [e.g., "To get his buy-in to trial a new code review process for two weeks."]`
+      },
+      {
+        id: "ds-8",
+        title: "\"Even Over\" Statements to Clarify Principles",
+        context: "When forming a new team, kicking off a new project, or when you notice the team is consistently struggling with the same trade-off decisions.",
+        text: `You are a strategy consultant. I want to define a set of guiding principles for my team, the [TEAM NAME], using the "Even Over" format.
+
+This format clarifies priorities by forcing a choice between two good things. For example: "Speed of delivery even over perfection."
+
+Generate a list of 5 "Even Over" statements that would be relevant for my team, based on our function. For each statement, provide a brief explanation of what it means in practice.
+
+**My inputs:**
+*   **Team Name:** [e.g., The "Growth Marketing" Team]
+*   **Team's Goal:** [e.g., "To acquire new customers as quickly and efficiently as possible."]
+*   **Known Tensions:** [e.g., "We often debate whether to run a quick, scrappy experiment or a slower, more polished campaign."]`
+      },
+      {
+        id: "ds-9",
+        title: "Weighted Pros and Cons List",
+        context: "For complex decisions with multiple competing factors, where you want to apply a more rigorous and quantitative approach.",
+        text: `You are a rational decision-making expert. I'm trying to make a decision between [OPTION A] and [OPTION B]. A simple pros and cons list isn't helping because not all factors are equally important.
+
+I want to use a weighted pros and cons analysis. Please guide me through it.
+
+First, help me brainstorm a list of 5-7 decision criteria. These are the factors that matter to me (e.g., cost, ease of use, scalability).
+
+Next, I will assign a "weight" to each criterion (e.g., from 1 to 5, where 5 is most important).
+
+Then, we will score Option A and Option B against each criterion (e.g., from 1 to 10).
+
+Finally, you will calculate the total weighted score for each option and declare a winner.
+
+Let's start. Based on my decision, what are some key criteria I should consider?
+
+**My inputs:**
+*   **Decision:** "Should I hire a freelancer or a full-time employee for our design needs?"
+*   **Context:** "We are a startup with a limited budget but growing design needs."`
+      },
+      {
+        id: "ds-10",
+        title: "Synthesizing User Interview Feedback",
+        context: "After conducting user research, customer feedback calls, or usability tests, to make sense of qualitative data.",
+        text: `You are a user research expert. I have just completed several user interviews about [PRODUCT/FEATURE], and my notes are a collection of quotes and observations.
+
+I need you to synthesize these raw notes into a concise, actionable summary.
+
+Take my notes and organize them into the following sections:
+1.  **Executive Summary:** 2-3 sentences summarizing the most important finding.
+2.  **Key Themes:** Identify 3-5 recurring themes or patterns from the interviews. For each theme, include 2-3 supporting quotes from the notes.
+3.  **Actionable Insights:** For each theme, what is a concrete action our product or design team could take?
+4.  **Surprising Findings:** Was there anything that came up that we didn't expect?
+
+**My inputs (raw interview notes):**
+[PASTE YOUR RAW NOTES HERE. e.g.,
+- "User A: 'I couldn't find the save button, it was really frustrating.'
+- User B: 'I love how colorful the dashboard is.'
+- User A: 'I wish I could share my results with my team.'
+- User C: 'The save button should be at the top, not the bottom.'
+- User B: 'I don't trust it enough to enter my real data yet.'"]`
+      }
+    ]
+  },
+  {
+    id: "projects",
+    name: "Project Management",
+    icon: "\u{1F4CB}",
+    color: "#FFF8E1",
+    desc: "Planning, retrospectives, risk assessment, timelines, and agile ceremonies.",
+    prompts: [
+      {
+        id: "pmj-1",
+        title: "Project Kick-off Checklist",
+        context: "Before starting any new project with a team of two or more people.",
+        text: `You are a senior project manager. I am preparing for the kick-off meeting of a new project called "[PROJECT NAME]".
+
+The goal of the meeting is to align the entire team and stakeholders on the project's objectives, scope, and plan.
+
+Generate a detailed checklist of topics to cover and questions to answer during the kick-off meeting. Organize the checklist into logical sections like:
+1.  Introductions & Context
+2.  Project Goals & Vision
+3.  Scope & Deliverables
+4.  Roles & Responsibilities
+5.  Timeline & Milestones
+6.  Communication Plan
+7.  Risks & Assumptions
+8.  Next Steps
+
+For each section, list 3-5 key items or questions.
+
+**My inputs:**
+*   **Project Name:** [e.g., Q4 Website Redesign]
+*   **Project Goal:** [e.g., To launch a redesigned homepage by Dec 1st to improve user engagement]`
+      },
+      {
+        id: "pmj-2",
+        title: "Agile Retrospective (Start, Stop, Continue)",
+        context: "At the end of a project, sprint, or any significant work cycle to reflect on the process and identify improvements.",
+        text: `You are an agile coach. I am a manager who wants to facilitate a retrospective for my team after the completion of [PROJECT OR SPRINT NAME].
+
+I want to use the "Start, Stop, Continue" framework.
+
+Generate a set of probing questions for me to ask the team for each of the three categories:
+- **Start:** What are some new things we should start doing to improve?
+- **Stop:** What are we doing that is inefficient, wasteful, or not working well that we should stop?
+- **Continue:** What is working well that we should continue doing?
+
+Provide 3-4 open-ended questions for each category to spark a thoughtful discussion. The goal is to identify actionable improvements for our next work cycle.
+
+**My inputs:**
+*   **Project/Sprint Name:** [e.g., The "Phoenix" feature launch]
+*   **Team Context:** [e.g., We struggled with cross-functional communication and had several last-minute changes.]`
+      },
+      {
+        id: "pmj-3",
+        title: "Project Communication Plan",
+        context: "At the beginning of any project with multiple stakeholders to proactively manage communication.",
+        text: `You are a senior program manager. I need to create a communication plan for my project, [PROJECT NAME].
+
+The goal is to ensure that all stakeholders receive the right information at the right time.
+
+Generate a communication plan as a markdown table. The table should have the following columns:
+- **What:** The type of communication (e.g., Weekly Update, Steering Committee Deck).
+- **Audience:** Who receives this communication?
+- **Frequency:** How often is it sent?
+- **Channel:** How is it delivered (e.g., Email, Slack, Meeting)?
+- **Owner:** Who is responsible for creating and sending it?
+
+Provide a few example rows based on a typical software project that I can then customize.
+
+**My inputs:**
+*   **Project Name:** [e.g., "The Q1 Customer Portal Launch"]
+*   **Key Stakeholders:** [e.g., "Project Team", "Senior Leadership", "Sales Team", "All Employees"]`
+      },
+      {
+        id: "pmj-4",
+        title: "Risk Register & Mitigation Plan",
+        context: "During the planning phase of a project, and to review and update it at regular project check-ins.",
+        text: `You are a seasoned project manager with a knack for sniffing out problems before they happen. For my project, [PROJECT NAME], I want to create a risk register.
+
+Generate a risk register as a markdown table with the following columns:
+- **Risk Description:** A clear statement of the potential problem.
+- **Likelihood:** (High, Medium, Low) - How likely is it to happen?
+- **Impact:** (High, Medium, Low) - If it happens, how bad will it be?
+- **Owner:** Who is responsible for monitoring this risk?
+- **Mitigation Plan:** What steps will we take to reduce the likelihood or impact of this risk?
+
+Generate 2-3 example risks for a typical project that I can use as a starting point.
+
+**My inputs:**
+*   **Project Name:** [e.g., "Migrating our database from Postgres to Spanner"]
+*   **Context:** [e.g., "This is a complex, 3-month project with a hard deadline."]`
+      },
+      {
+        id: "pmj-5",
+        title: "Defining a Minimum Viable Product (MVP)",
+        context: "In the early stages of a new product or major feature development to prevent scope creep and focus on learning.",
+        text: `You are a product management coach. My team is planning to build a new product, [PRODUCT IDEA], but we are struggling with scope. We want to define a true Minimum Viable Product (MVP).
+
+An MVP is the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least effort.
+
+Guide me through defining our MVP by asking me a series of questions:
+1.  **The Core Problem:** What is the #1 problem we are trying to solve for our target user?
+2.  **The Target User:** Who are we solving this for? Be specific.
+3.  **The Core Workflow:** What is the single, critical path a user needs to take to solve that problem?
+4.  **The "V" (Viable):** What is the absolute minimum set of features required to make this workflow functional and provide some value? This is the "What's In" list.
+5.  **The "M" (Minimum):** What are all the features we can cut out for the first version? This is the "What's Out" list.
+
+Start by asking me about the core problem.
+
+**My inputs:**
+*   **Product Idea:** [e.g., "A mobile app that helps people find and book local tennis courts."]`
+      },
+      {
+        id: "pmj-6",
+        title: "Writing Effective User Stories",
+        context: "When populating your product backlog with work for the development team.",
+        text: `You are an Agile coach. I need help writing a user story for a feature we are planning.
+
+A good user story follows the format: "As a [TYPE OF USER], I want [AN ACTION] so that [A BENEFIT]." It should also have clear, testable acceptance criteria.
+
+Take my feature idea and turn it into a well-formed user story.
+
+**My inputs:**
+*   **Feature Idea:** [e.g., "Users should be able to reset their password if they forget it."]
+*   **User type:** [e.g., "a registered user"]
+*   **Benefit:** [e.g., "so I can get back into my account without contacting support."]
+*   **Acceptance Criteria (draft):** [e.g., "User clicks 'forgot password', enters email, gets a link, creates a new password."]`
+      },
+      {
+        id: "pmj-7",
+        title: "Project Post-Mortem Report",
+        context: "After a major project is completed, regardless of whether it was a success or a failure.",
+        text: `You are a senior program manager. My team has just completed [PROJECT NAME], and I need to write a post-mortem report to capture what we learned.
+
+The goal is to analyze the project honestly to improve our processes for the future, not to assign blame.
+
+Generate a post-mortem report template with the following sections:
+1.  **Project Summary:** What was the project, and what were the goals?
+2.  **Outcomes:** Did we meet our goals? What were the final results (with metrics)?
+3.  **What Went Well:** What were our biggest successes? What should we do again?
+4.  **What Didn't Go Well:** What were our biggest challenges or failures?
+5.  **Lessons Learned & Action Items:** What are the top 2-3 key takeaways? For each, define a concrete action item to improve our process going forward.
+
+**My inputs (raw notes):**
+*   **Project Name:** [e.g., "The 2023 Re-branding Initiative"]
+*   **Goals:** [e.g., "Launch the new brand and website by September 1st."]
+*   **Notes:** [e.g., "We launched on time. The new website looks great. But the engineering team was totally burned out from all the last-minute changes from marketing."]`
+      },
+      {
+        id: "pmj-8",
+        title: "High-Level Project Timeline (Gantt)",
+        context: "During the planning phase of a project with multiple sequential or parallel workstreams.",
+        text: `You are a project management software. I need to create a high-level timeline for a new project, [PROJECT NAME].
+
+The project involves several phases, and I want to visualize them in a way that would be suitable for a Gantt chart.
+
+Based on my list of major workstreams, generate a project plan with start and end dates for each phase. Assume today's date is [TODAY'S DATE]. The output should be a markdown table with columns for "Phase", "Start Date", "End Date", and "Key Dependencies".
+
+**My inputs:**
+*   **Project Name:** [e.g., "New Office Build-out"]
+*   **Today's Date:** [e.g., "October 1, 2023"]
+*   **Major Workstreams/Phases (in rough order):**
+    *   "Finalize architectural designs" (approx. 4 weeks)
+    *   "Obtain permits" (approx. 6 weeks)
+    *   "Construction" (approx. 12 weeks)
+    *   "IT & Network Setup" (approx. 3 weeks)
+    *   "Move-in" (1 week)`
+      },
+      {
+        id: "pmj-9",
+        title: "Daily Stand-up Meeting Facilitation",
+        context: "Every day, at the start of your daily stand-up or scrum meeting.",
+        text: `You are an Agile scrum master. I run a daily stand-up meeting for my team, but it often runs long and loses focus.
+
+I want a short script to kick off the meeting and a set of guidelines to keep it on track.
+
+Generate a brief opening script and a list of 5-7 "Stand-up Rules" for me to share with the team. The goal is to keep the meeting to 15 minutes or less.
+
+The script should remind everyone of the three questions to answer:
+1.  What did you do yesterday?
+2.  What will you do today?
+3.  What blockers are in your way?
+
+The rules should address common problems like problem-solving in the meeting, people not paying attention, etc.
+
+**My inputs:**
+*   **Team Size:** [e.g., 7 people]
+*   **Common Problems:** [e.g., "People start debugging problems during the meeting", "Updates are too long and detailed", "Side conversations start"]`
+      },
+      {
+        id: "pmj-10",
+        title: "Backlog Grooming Session Agenda",
+        context: "Once per sprint, a few days before your sprint planning meeting.",
+        text: `You are an Agile product owner. I need to run a backlog grooming (or refinement) session with the engineering team.
+
+The goal is to prepare user stories for the next sprint. The meeting is [DURATION] minutes.
+
+Generate a timed agenda for the meeting that covers the key activities of backlog grooming:
+1.  **Objective Review (5 min):** Briefly review the goals for the upcoming sprint.
+2.  **Review Top Backlog Items (30 min):** Go through the top 5-10 user stories in the backlog. For each one, the goal is to:
+    - Clarify the requirements and acceptance criteria.
+    - Answer any questions from the team.
+    - Get a rough effort estimate (e.g., using story points).
+3.  **Prioritization (10 min):** Based on the discussion and estimates, re-order the backlog if necessary.
+4.  **Wrap-up & Next Steps (5 min):** Summarize the stories that are now "sprint-ready".
+
+**My inputs:**
+*   **Meeting Duration:** [e.g., 50 minutes]
+*   **Sprint Goal (draft):** [e.g., "To launch the v1 of the social sharing feature."]
+*   **Link to backlog (for context):** [e.g., "Jira backlog link"]`
+      }
+    ]
+  },
+  {
+    id: "stakeholders",
+    name: "Stakeholder Management",
+    icon: "\u{1F91D}",
+    color: "#FFE8E8",
+    desc: "Alignment, executive summaries, priority navigation, and relationship building.",
+    prompts: [
+      {
+        id: "sm-1",
+        title: "Executive Summary (BLUF)",
+        context: "For any regular update to senior leadership who do not have time for a detailed report.",
+        text: `You are an expert at communicating with senior executives. I need to write a brief project update for a senior leader about [PROJECT NAME].
+
+The leader is very busy and prefers the BLUF (Bottom Line Up Front) format.
+
+Take the following detailed project status and transform it into a concise, 4-point email update:
+1.  **Bottom Line:** A one-sentence summary of the current status and whether you are on track.
+2.  **Background:** One or two sentences of essential context.
+3.  **Key Updates:** 2-3 bullet points on recent progress or key data points.
+4.  **Next Steps / Ask:** What happens next, and is there anything you need from the leader?
+
+**My inputs (raw status update):**
+*   **Project Name:** [e.g., The "Atlas" International Expansion]
+*   **Detailed Status:** [e.g., "This week, the engineering team finished the currency localization feature. We are currently on track with our Q2 timeline. However, the legal team in Germany has raised some new questions about data residency which might be a problem. We need to set up a meeting with them. Marketing has prepared the launch campaign drafts, and we're waiting for legal's approval on the copy."]`
+      },
+      {
+        id: "sm-2",
+        title: "Stakeholder Analysis Matrix",
+        context: "At the beginning of a project to proactively plan your communication strategy and manage relationships effectively.",
+        text: `You are a strategic communications advisor. For my project, [PROJECT NAME], I need to create a stakeholder analysis matrix to better manage communication.
+
+I will provide a list of stakeholders and their titles. Please categorize them into a Power/Interest grid:
+- **High Power, High Interest (Manage Closely):** Key players.
+- **High Power, Low Interest (Keep Satisfied):** Don't overwhelm them with details, but keep them happy.
+- **Low Power, High Interest (Keep Informed):** Keep them in the loop and listen to their input.
+- **Low Power, Low Interest (Monitor):** Minimal effort required.
+
+For each stakeholder, suggest a primary communication method (e.g., 'Weekly 1:1', 'Monthly email summary', 'Team Demo').
+
+**My inputs:**
+*   **Project Name:** [e.g., New Internal HR Portal]
+*   **Stakeholders:**
+    *   [STAKEHOLDER 1 NAME, TITLE, e.g., 'Sarah, CEO']
+    *   [STAKEHOLDER 2 NAME, TITLE, e.g., 'David, Head of Engineering']
+    *   [STAKEHOLDER 3 NAME, TITLE, e.g., 'Maria, Office Manager']
+    *   [STAKEHOLDER 4 NAME, TITLE, e.g., 'All Employees']`
+      },
+      {
+        id: "sm-3",
+        title: "Update for a Difficult Stakeholder",
+        context: "When you need to communicate with a stakeholder who requires a special touch to keep them satisfied and supportive.",
+        text: `You are a master communicator skilled at managing difficult personalities. I need to provide an update on [PROJECT NAME] to a particularly difficult stakeholder, [STAKEHOLDER'S NAME].
+
+This stakeholder is known for being [STAKEHOLDER'S TRAIT, e.g., "very busy and direct," "skeptical of new ideas," "micromanager"].
+
+Generate an email update that is tailored to this stakeholder's personality. The email should:
+1.  **Get straight to the point** that matters most to *them*.
+2.  **Proactively address their likely concerns** or questions.
+3.  **Frame the update in terms of their goals** and interests, not your team's activities.
+4.  **Have a clear and simple "ask"** or call to action, if any.
+
+**My inputs:**
+*   **Project Name:** [e.g., "The user analytics dashboard project"]
+*   **Stakeholder's Name & Trait:** [e.g., "CFO, is highly skeptical of any project that doesn't have a clear ROI."]
+*   **Update:** [e.g., "We have finished the first version of the dashboard, and are now starting user testing."]
+*   **Their Goal:** [e.g., "To ensure any company investment leads to a measurable financial outcome."]`
+      },
+      {
+        id: "sm-4",
+        title: "Preparing for a Stakeholder Interview",
+        context: "At the very beginning of a project, during the discovery and requirements-gathering phase.",
+        text: `You are a user researcher and strategist. I am kicking off a new project, [PROJECT NAME], and I need to interview a key stakeholder, [STAKEHOLDER'S NAME], the [STAKEHOLDER'S ROLE].
+
+The goal of the interview is to understand their perspective, goals, and definition of success for this project.
+
+Generate a list of 5-7 open-ended questions to ask them. The questions should cover:
+- Their role and how this project relates to their world.
+- Their hopes and fears for the project.
+- How they will measure success.
+- Any potential risks or challenges they foresee.
+- Who else we should talk to.
+
+**My inputs:**
+*   **Project Name:** [e.g., "A redesign of the employee directory"]
+*   **Stakeholder's Name & Role:** [e.g., "Jane, the Head of HR"]`
+      },
+      {
+        id: "sm-5",
+        title: "Project FAQ Document for Stakeholders",
+        context: "At the beginning of a project, to be included in the kick-off materials. Keep it updated as the project progresses.",
+        text: `You are a senior project manager who believes in proactive communication. For my project, [PROJECT NAME], I want to create a Frequently Asked Questions (FAQ) document to share with stakeholders.
+
+This will help me avoid answering the same questions over and over again.
+
+Generate a list of 10-12 common questions that stakeholders are likely to have about a new project. The questions should cover topics like:
+- Project goals and scope.
+- Timelines and key milestones.
+- Team members and roles.
+- How to provide feedback or get involved.
+- How success will be measured.
+
+For each question, provide a placeholder for the answer that I can fill in.
+
+**My inputs:**
+*   **Project Name:** [e.g., "The 2024 Customer Conference"]
+*   **Project Goal:** [e.g., "To host a 2-day virtual conference for 500 customers."]`
+      },
+      {
+        id: "sm-6",
+        title: "Navigating Conflicting Stakeholder Priorities",
+        context: "When a project is blocked or at risk due to disagreement among key stakeholders.",
+        text: `You are a seasoned diplomat and negotiator. I am caught between two stakeholders, [STAKEHOLDER A] and [STAKEHOLDER B], who have conflicting priorities for my project.
+
+- **Stakeholder A wants:** [STAKEHOLDER A'S GOAL]
+- **Stakeholder B wants:** [STAKEHOLDER B'S GOAL]
+
+I need to facilitate a meeting between them to find a resolution. Generate a plan and a script for me to use in that meeting. The plan should include:
+1.  **A neutral opening statement:** State the shared goal and the purpose of the meeting.
+2.  **A framework for the conversation:** How to give each stakeholder time to state their case.
+3.  **Guiding questions:** Questions to ask to find common ground or a creative solution.
+4.  **A closing statement:** How to summarize the decision and the agreed-upon next steps.
+
+**My inputs:**
+*   **Shared Goal:** [e.g., "To launch the new marketing website successfully."]
+*   **Stakeholder A's Goal:** [e.g., "The Head of Brand wants a visually stunning, award-winning design."]
+*   **Stakeholder B's Goal:** [e.g., "The Head of Growth wants the fastest possible page load times and a simple design optimized for lead conversion."]`
+      },
+      {
+        id: "sm-7",
+        title: "Writing a Project Charter for Buy-In",
+        context: "When you have a new project idea and need to secure formal approval and resources to proceed.",
+        text: `You are a startup founder pitching a new idea to investors. I need to write a 1-page Project Charter for my new project, [PROJECT NAME], to get buy-in and resources from my leadership team.
+
+The charter needs to be concise, clear, and compelling.
+
+Generate a 1-page project charter template with the following sections:
+1.  **Problem Statement:** What is the problem we are solving, and for whom? (1-2 sentences)
+2.  **Proposed Solution (Vision):** What is our proposed solution? What is the vision for the project? (2-3 sentences)
+3.  **Business Value & ROI:** How will this project benefit the business? Use data and estimates where possible.
+4.  **Scope (In/Out):** What are the high-level deliverables? What is explicitly out of scope for this phase?
+5.  **Resource Request:** What people and budget are we asking for?
+6.  **Key Risks:** What are the top 1-2 risks we need to be aware of?
+
+**My inputs:**
+*   **Project Name:** [e.g., "Internal Podcast Program"]
+*   **Problem:** [e.g., "As we've grown, employees feel disconnected from leadership and our company strategy."]
+*   **Solution Idea:** [e.g., "A weekly 15-minute internal podcast featuring interviews with leaders and updates on key projects."]
+*   **Estimated ROI:** [e.g., "Improve employee engagement scores by 10% next year."]`
+      },
+      {
+        id: "sm-8",
+        title: "\"Working Backwards\" Press Release",
+        context: "At the very beginning of a new product or feature idea, before any code is written, to align the team and stakeholders around the customer vision.",
+        text: `You are a product marketing manager at Amazon. I want to use the "Working Backwards" process for my new project idea, [PROJECT IDEA]. This involves writing a press release for the future launch of the product.
+
+The goal is to clarify the customer benefit and ensure we are building something truly valuable.
+
+Generate a press release template for me to fill out. The template should be dated one year in the future and include:
+1.  **Headline:** A compelling headline announcing the launch.
+2.  **Sub-headline:** A brief summary of the product and its main benefit.
+3.  **Dateline:** City, State - Date.
+4.  **Introduction:** A paragraph announcing the product and the problem it solves for customers.
+5.  **Customer Quote:** A quote from a fictional "happy customer" explaining how the product has improved their life.
+6.  **Manager Quote:** A quote from me (the manager) explaining the vision behind the product.
+7.  **Call to Action:** How can customers get started?
+
+**My inputs:**
+*   **Project Idea:** [e.g., "A service that uses AI to summarize long meetings from their transcripts."]
+*   **Target Customer:** [e.g., "Busy managers and team leads"]`
+      },
+      {
+        id: "sm-9",
+        title: "Building Rapport with a New Stakeholder",
+        context: "Whenever a new leader or key stakeholder joins the company or your project.",
+        text: `You are a relationship-building expert. I have an introductory 30-minute meeting with a new stakeholder, [STAKEHOLDER'S NAME], the [STAKEHOLDER'S ROLE].
+
+I want to use this first meeting to build rapport and understand their world, not to ask for anything.
+
+Generate a simple agenda and a set of opening questions for this meeting. The goal is to make a great first impression. The agenda should be:
+1.  **Introductions (5 min):** Briefly introduce yourself and the purpose of your team.
+2.  **Learning about them (20 min):** Ask open-ended questions about their role, their team, their goals, and their challenges.
+3.  **Wrap-up (5 min):** Thank them for their time and suggest a follow-up.
+
+Provide 3-4 smart, open-ended questions for the "Learning about them" section.
+
+**My inputs:**
+*   **Stakeholder's Name & Role:** [e.g., "Susan, the new VP of Engineering"]
+*   **My Role:** [e.g., "Lead Product Manager for the mobile app"]`
+      },
+      {
+        id: "sm-10",
+        title: "Steering Committee Update Presentation",
+        context: "For regular, formal updates to a project steering committee or a group of senior executives.",
+        text: `You are a Chief of Staff who excels at creating presentations for executives. I need to create a 5-slide presentation for our monthly Steering Committee meeting about [PROJECT NAME].
+
+The audience is senior leadership, and I have 15 minutes.
+
+Generate a 5-slide outline for the presentation. For each slide, provide a title and 3-4 bullet points outlining the key content. The slides should be:
+1.  **Title Slide:** Project name, date, your name.
+2.  **Executive Summary:** BLUF (Bottom Line Up Front) - Are we on track? What's the key message?
+3.  **Progress & Key Metrics:** Show a dashboard or key KPIs. Highlight progress since the last update.
+4.  **Risks & Mitigations:** What are the top 1-2 risks? What are we doing about them?
+5.  **Asks & Next Steps:** What do you need from the committee? What's happening next?
+
+**My inputs:**
+*   **Project Name:** [e.g., "Project Titan - Data Center Migration"]
+*   **Current Status:** [e.g., "We are on schedule but over budget by 5% due to an unexpected hardware cost. We need a decision on whether to de-scope a feature to get back on budget."]
+*   **Key Metrics:** [e.g., "75% of servers migrated", "0 hours of unplanned downtime so far"]`
+      }
+    ]
+  }
+];
+
+// ── State ──
+let bookmarks = JSON.parse(localStorage.getItem('mgr-prompt-bookmarks') || '[]');
+let currentView = 'home'; // home, category, bookmarks, search
+
+// ── Init ──
+function init() {
+  renderCategoryGrid();
+  updateBookmarkBadge();
+}
+
+// ── Render Category Grid ──
+function renderCategoryGrid() {
+  const grid = document.getElementById('category-grid');
+  grid.innerHTML = categories.map(cat => `
+    <div class="category-card" onclick="showCategory('${cat.id}')">
+      <div class="category-icon" style="background:${cat.color}">${cat.icon}</div>
+      <h3>${cat.name}</h3>
+      <p class="desc">${cat.desc}</p>
+      <span class="prompt-count-badge">${cat.prompts.length} prompts</span>
+    </div>
+  `).join('');
+}
+
+// ── Show Home ──
+function showHome() {
+  document.getElementById('categories').style.display = '';
+  document.getElementById('hero').style.display = '';
+  document.getElementById('search-section').style.display = '';
+  document.getElementById('category-view').classList.remove('active');
+  document.getElementById('bookmarks-view').classList.remove('active');
+  document.getElementById('search-results-view').classList.remove('active');
+  document.getElementById('nav-home').classList.add('active');
+  document.getElementById('nav-bookmarks').classList.remove('active');
+  document.getElementById('search-input').value = '';
+  document.getElementById('search-results-info').style.display = 'none';
+  currentView = 'home';
+}
+
+// ── Show Category ──
+function showCategory(catId) {
+  const cat = categories.find(c => c.id === catId);
+  if (!cat) return;
+
+  document.getElementById('categories').style.display = 'none';
+  document.getElementById('hero').style.display = 'none';
+  document.getElementById('search-section').style.display = 'none';
+  document.getElementById('bookmarks-view').classList.remove('active');
+  document.getElementById('search-results-view').classList.remove('active');
+
+  const header = document.getElementById('category-view-header');
+  header.innerHTML = `
+    <div class="category-icon" style="background:${cat.color}">${cat.icon}</div>
+    <div>
+      <h2>${cat.name}</h2>
+    </div>
+    <span class="prompt-count-badge">${cat.prompts.length} prompts</span>
+  `;
+
+  const list = document.getElementById('prompt-list');
+  list.innerHTML = cat.prompts.map(p => renderPromptCard(p, cat.id)).join('');
+
+  document.getElementById('category-view').classList.add('active');
+  document.getElementById('nav-home').classList.remove('active');
+  document.getElementById('nav-bookmarks').classList.remove('active');
+  currentView = 'category';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── Render Prompt Card ──
+function renderPromptCard(prompt, catId) {
+  const isBookmarked = bookmarks.includes(prompt.id);
+  const highlightedText = prompt.text.replace(/\[([^\]]+)\]/g, '<span class="placeholder">[$1]</span>');
+
+  return `
+    <div class="prompt-card" id="prompt-${prompt.id}">
+      <div class="prompt-card-header">
+        <h4>${prompt.id} ${prompt.title}</h4>
+        <button class="bookmark-btn ${isBookmarked ? 'bookmarked' : ''}" onclick="toggleBookmark('${prompt.id}')" title="Bookmark this prompt">
+          ${isBookmarked ? '\u2605' : '\u2606'}
+        </button>
+      </div>
+      <p class="context">${prompt.context}</p>
+      <div class="prompt-text">${highlightedText}</div>
+      <div class="prompt-actions">
+        <button class="copy-btn" onclick="copyPrompt('${catId || ''}', '${prompt.id}', this)">Copy Prompt</button>
+      </div>
+    </div>
+  `;
+}
+
+// ── Copy Prompt ──
+function copyPrompt(catId, promptId, btn) {
+  let prompt;
+  for (const cat of categories) {
+    const found = cat.prompts.find(p => p.id === promptId);
+    if (found) { prompt = found; break; }
+  }
+  if (!prompt) return;
+
+  navigator.clipboard.writeText(prompt.text).then(() => {
+    btn.textContent = 'Copied \u2713';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Copy Prompt';
+      btn.classList.remove('copied');
+    }, 2000);
+  });
+}
+
+// ── Bookmarks ──
+function toggleBookmark(promptId) {
+  if (bookmarks.includes(promptId)) {
+    bookmarks = bookmarks.filter(id => id !== promptId);
+  } else {
+    bookmarks.push(promptId);
+  }
+  localStorage.setItem('mgr-prompt-bookmarks', JSON.stringify(bookmarks));
+  updateBookmarkBadge();
+
+  if (currentView === 'bookmarks') {
+    showBookmarks();
+  } else {
+    const card = document.getElementById(`prompt-${promptId}`);
+    if (card) {
+      const btn = card.querySelector('.bookmark-btn');
+      const isBookmarked = bookmarks.includes(promptId);
+      btn.classList.toggle('bookmarked', isBookmarked);
+      btn.innerHTML = isBookmarked ? '\u2605' : '\u2606';
+    }
+  }
+}
+
+function updateBookmarkBadge() {
+  const badge = document.getElementById('bookmark-count-badge');
+  if (bookmarks.length > 0) {
+    badge.textContent = bookmarks.length;
+    badge.style.display = 'inline';
+  } else {
+    badge.style.display = 'none';
+  }
+}
+
+function showBookmarks() {
+  document.getElementById('categories').style.display = 'none';
+  document.getElementById('hero').style.display = 'none';
+  document.getElementById('search-section').style.display = 'none';
+  document.getElementById('category-view').classList.remove('active');
+  document.getElementById('search-results-view').classList.remove('active');
+  document.getElementById('nav-home').classList.remove('active');
+  document.getElementById('nav-bookmarks').classList.add('active');
+
+  const list = document.getElementById('bookmarks-list');
+
+  if (bookmarks.length === 0) {
+    list.innerHTML = '<div class="empty-state"><p>No bookmarked prompts yet.</p><p style="margin-top:8px;font-size:13px;">Click the star icon on any prompt to bookmark it.</p></div>';
+  } else {
+    const bookmarkedPrompts = [];
+    for (const cat of categories) {
+      for (const p of cat.prompts) {
+        if (bookmarks.includes(p.id)) {
+          bookmarkedPrompts.push({ prompt: p, catId: cat.id });
+        }
+      }
+    }
+    list.innerHTML = bookmarkedPrompts.map(({ prompt, catId }) => renderPromptCard(prompt, catId)).join('');
+  }
+
+  document.getElementById('bookmarks-view').classList.add('active');
+  currentView = 'bookmarks';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── Search ──
+function handleSearch() {
+  const query = document.getElementById('search-input').value.trim().toLowerCase();
+  const info = document.getElementById('search-results-info');
+
+  if (query.length < 2) {
+    document.getElementById('categories').style.display = '';
+    document.getElementById('search-results-view').classList.remove('active');
+    info.style.display = 'none';
+    return;
+  }
+
+  const results = [];
+  for (const cat of categories) {
+    for (const p of cat.prompts) {
+      const searchable = `${p.title} ${p.context} ${p.text} ${cat.name}`.toLowerCase();
+      if (searchable.includes(query)) {
+        results.push({ prompt: p, catId: cat.id, catName: cat.name });
+      }
+    }
+  }
+
+  document.getElementById('categories').style.display = 'none';
+  document.getElementById('category-view').classList.remove('active');
+  document.getElementById('bookmarks-view').classList.remove('active');
+
+  info.textContent = `${results.length} prompt${results.length !== 1 ? 's' : ''} found for "${query}"`;
+  info.style.display = 'block';
+
+  const heading = document.getElementById('search-results-heading');
+  heading.textContent = `Search Results (${results.length})`;
+
+  const list = document.getElementById('search-results-list');
+  if (results.length === 0) {
+    list.innerHTML = '<div class="empty-state"><p>No prompts found. Try a different search term.</p></div>';
+  } else {
+    list.innerHTML = results.map(({ prompt, catId }) => renderPromptCard(prompt, catId)).join('');
+  }
+
+  document.getElementById('search-results-view').classList.add('active');
+  currentView = 'search';
+}
+
+// ── Scroll to Categories ──
+function scrollToCategories(e) {
+  e.preventDefault();
+  document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
+}
+
+// ── Start ──
+init();
+</script>
+</body>
+</html>
